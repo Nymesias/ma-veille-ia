@@ -1,6 +1,6 @@
 {
-  "mis_a_jour": "2026-11-28T05:40:14",
-  "date_cible": "2026-11-26",
+  "mis_a_jour": "2026-11-29T04:38:45",
+  "date_cible": "2026-11-27",
   "total": 1,
   "source": "https://opendata.justice-administrative.fr/recherche",
   "juridiction": "toutes",
@@ -15,19 +15,19 @@
   },
   "decisions": [
     {
-      "id": "DCE_516463_20261126.xml",
-      "date": "2026-11-26",
-      "numero": "516463",
+      "id": "DCE_519471_20261127.xml",
+      "date": "2026-11-27",
+      "numero": "519471",
       "juridiction": "Section du Contentieux",
-      "formation": "8ème et 3ème chambres réunies",
+      "formation": "10ème et 9ème chambres réunies",
       "type": "Décision",
-      "ecli": "ECLI:FR:CECHR:2026:516463.20261126",
+      "ecli": "ECLI:FR:CECHR:2026:519471.20261127",
       "publication": "Mentionné aux tables du recueil Lebon",
       "code_publication": "B",
       "code_juridiction": "CE",
-      "mis_en_ligne": "2026-11-27",
+      "mis_en_ligne": "2026-11-28",
       "resume": "",
-      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_516463_20261126.xml_CE"
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_519471_20261127.xml_CE"
     }
   ]
 }

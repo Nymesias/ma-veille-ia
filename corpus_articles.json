@@ -1,5 +1,677 @@
 [
   {
+    "categorie": "news",
+    "source": "Pour la Science",
+    "titre": "Jev : une IA plus rapide, moins chère… et plus sobre ?",
+    "lien": "https://www.pourlascience.fr/sr/redresseur-de-code/jev-une-ia-plus-rapide-moins-chere-et-plus-sobre-29829.php",
+    "date": "2026-11-28",
+    "resume": "Surdimensionnés pour des tâches simples, les grands modèles de langage ne sont pas toujours nécessaires. Avec son modèle Jev, la start-up TypeSafe AI propose un système spécialisé qui répond à des questions précises, supposé moins gourmand et plus rapide. Ces promesses seront-elles tenues ?",
+    "categories": [
+      "Redresseur de code"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "CAC 40, SBF 120 : la France en crise, la Bourse en fête",
+    "lien": "https://www.lerevenu.com/reussir-bourse/cac-40-sbf-120-la-france-en-crise-la-bourse-en-fete",
+    "date": "2026-11-28",
+    "resume": "La France entre en récession, les trois grandes agences de notation menacent de dégrader sa dette et l’État emprunte à près de 4,7 %. Pendant ce temps, le CAC 40 gagne près de 3 % sur la semaine et les moyennes…",
+    "categories": [
+      "Réussir en Bourse"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Trêve hivernale : les locataires doivent-ils continuer à payer leur loyer ?",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/treve-hivernale-les-locataires-doivent-ils-continuer-a-payer-leur-loyer",
+    "date": "2026-11-28",
+    "resume": "La trêve hivernale, qui s’étend du 1er novembre 2026 au 31 mars 2027, suspend en principe les expulsions locatives, mais elle ne dispense pas les locataires de payer leur loyer. Les loyers et les charges resten…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Monténégro : un marché immobilier de plus en plus inaccessible aux habitants",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/montenegro-un-marche-immobilier-de-plus-en-plus-inaccessible-aux-habitants",
+    "date": "2026-11-28",
+    "resume": "Le Monténégro connaît une forte hausse des prix immobiliers, portée notamment par les investissements étrangers et le développement de résidences haut de gamme sur le littoral. Selon l’office national de statis…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier : pourquoi les prix résistent malgré la baisse du pouvoir d’achat des acheteurs",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-pourquoi-les-prix-resistent-malgre-la-baisse-du-pouvoir-d-achat-des-acheteurs",
+    "date": "2026-11-28",
+    "resume": "Malgré le ralentissement des ventes et la perte de pouvoir d’achat immobilier des ménages, les prix des logements en France résistent. Plusieurs facteurs expliquent cette inertie : des vendeurs qui préfèrent re…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Wall Street : quand la croissance devient l’ennemie des investisseurs",
+    "lien": "https://www.lerevenu.com/actualite-economique/wall-street-quand-la-croissance-devient-l-ennemie-des-investisseurs",
+    "date": "2026-11-28",
+    "resume": "L’économie américaine affiche sa plus forte croissance depuis trois ans, mais Wall Street aurait préféré une moins bonne nouvelle. Avec un PIB en hausse de 4,3 % en rythme annualisé et une inflation qui atteint…",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Soupçonné d'avoir subi une cyberattaque, le Pentagone défend la sécurité de ses réseaux",
+    "lien": "https://www.latribune.fr/article/tech/informatique/20472130926683/soupconne-davoir-subi-une-cyberattaque-le-pentagone-defend-la-securite-de-ses-reseaux",
+    "date": "2026-11-28",
+    "resume": "Plusieurs médias américains font état d'un piratage du cloud de l'armée de l'air ayant pu exposer des données sensibles. Mais le ministère de la Défense assure que ses systèmes restent « sûrs et sécurisés ».",
+    "categories": [
+      "Tech & IA"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Pratiques anticoncurrentielles, pressions sur les fournisseurs : OpenAI riposte en justice face à Apple",
+    "lien": "https://www.latribune.fr/article/tech/21867898501804/pratiques-anticoncurrentielles-pressions-sur-les-fournisseurs-openai-riposte-en-justice-face-a-apple",
+    "date": "2026-11-28",
+    "resume": "Longtemps alliés, les deux géants américains s'affrontent désormais sur le marché des objets connectés. Accusé de vol de secrets industriels depuis juillet, le créateur de ChatGPT contre-attaque devant un tribunal californien en dénonçant des manœuvres supposées anticoncurrentielles de la firme à la pomme.",
+    "categories": [
+      "Tech & IA"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Le XV de France ou l’art de résister au rouleau compresseur",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/23534545756335/le-xv-de-france-ou-l-art-de-resister-au-rouleau-compresseur",
+    "date": "2026-11-28",
+    "resume": "Concassés en mêlée par les Springboks il y a deux semaines, les Bleus disposent de leviers pour mieux résister aujourd’hui, selon l’ancien sélectionneur Philippe Saint-André.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "France-Afrique du sud : Fabien Galthié et Rassie Erasmus, itinéraire de deux coachs qui marquent leur époque",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/13456691838100/france-afrique-du-sud-fabien-galthie-et-rassie-erasmus-itineraire-de-deux-coachs-qui-marquent-leur-epoque",
+    "date": "2026-11-28",
+    "resume": "Leur rivalité incarne celle entre leurs sélections, qui se retrouvent en finale du Championnat des nations, ce dimanche 29 novembre (17 h 40, TF1).",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Yonathan Arfi, président du CRIF : « Le RN continue d’accueillir des antisémites »",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/66564382162990/yonathan-arfi-president-du-crif-ce-parti-continue-d-accueillir-des-antisemites",
+    "date": "2026-11-28",
+    "resume": "Le président du Conseil représentatif des institutions juives de France estime qu’il n’y a aucun doute sur la réalité des propos attribués à Jordan Bardella.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Une manifestation contre le banquet du Canon français à Biarritz tourne à l'affrontement",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/22291511327577/une-manifestation-contre-le-banquet-du-canon-francais-a-biarritz-tourne-a-laffrontement",
+    "date": "2026-11-28",
+    "resume": "Alors que les opposants au mouvement du Canon français avaient annoncé « un rempart humain », le rassemblement a viré à l'affrontement entre des manifestants et les forces de l'ordre, ce samedi 28 novembre, à Biarritz.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Antisémitisme, ambiguïtés géopolitiques, fragilités économiques... Le RN, ce parti qui ne change pas",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/64365406725254/antisemitisme-ambiguites-geopolitiques-fragilites-economiques-le-rn-ce-parti-qui-ne-change-pas",
+    "date": "2026-11-28",
+    "resume": "Le parti de Marine Le Pen, soupçonné d’avoir bénéficié de fuites émanant de la haute fonction publique, est aussi éclaboussé par les nouvelles révélations sur le passé antisémite de Jordan Bardella.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "OPINION. « À quoi ressemble le pouvoir en France ? », par Arnaud Ngatcha, ancien adjoint au maire de Paris en charge des Relations internationales",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/48960404038983/opinion-a-quoi-ressemble-le-pouvoir-en-france-par-arnaud-ngatcha-ancien-adjoint-au-maire-de-paris-en-charge-des-relations-internationales",
+    "date": "2026-11-28",
+    "resume": "L’ancien adjoint au maire de Paris en charge des Relations internationales, né à Tourcoing d’un père camerounais s’interroge à l’orée de cette campagne présidentielle sur la place des minorités dans le débat citoyen.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Serge Papin ministre du Commerce : « L’inflation dans l’alimentaire est inévitable »",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/70589419024697/serge-papin-ministre-des-pme-du-commerce-de-l-artisanat-du-tourisme-et-du-pouvoir-d-achat-l-inflation-dans-l-alimentaire-est-inevitable",
+    "date": "2026-11-28",
+    "resume": "ENTRETIEN — L’ancien PDG de Système U veut protéger les petites entreprises, alors que démarrent les négociations commerciales.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Thierry Breton, ex-Commissaire européen : « La discipline protège de l’austérité »",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/58428604504403/thierry-breton-ex-commissaire-europeen-la-discipline-protege-de-l-austerite",
+    "date": "2026-11-28",
+    "resume": "ENTRETIEN — Pour l’ancien ministre des Finances, la France paie le prix de son incapacité à tenir une trajectoire budgétaire. D’où son plaidoyer pour l’adoption d’une « règle d’or ».",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "En Géorgie, la résistance en marche pour dénoncer le rapprochement du gouvernement et de Moscou",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/63330699636906/en-georgie-la-resistance-en-marche-pour-denoncer-le-rapprochement-du-gouvernement-et-de-moscou",
+    "date": "2026-11-28",
+    "resume": "REPORTAGE — La société civile pro-européenne était dans la rue hier pour dénoncer les dérives autoritaires d’un gouvernement devenu proche de Moscou.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "À la veille des législatives, la gauche espagnole ne rend pas les armes",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/55243528275099/a-la-veille-des-legislatives-la-gauche-espagnole-ne-rend-pas-les-armes",
+    "date": "2026-11-28",
+    "resume": "Auteur d’une remontada dans les sondages, le Premier ministre, Pedro Sánchez, assure qu’il va remporter les législatives organisées demain. Mais le dégagisme ambiant et le manque d’alliés solides pourraient le priver d’un nouveau mandat.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Bérénice Bejo : « Je soutiens Raphaël Glucksmann »",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/42399673891355/berenice-bejo-je-soutiens-raphael-glucksmann-la-premiere-fois-que-je-l-ai-rencontre-c-etait-sur-le-tournage-d-oss-117",
+    "date": "2026-11-28",
+    "resume": "ENTRETIEN — La comédienne est à l’affiche de la série « Alice » (HBO Max), consacrée à la première réalisatrice de fiction de l’histoire du cinéma. Rencontre garantie 0 % langue de bois.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Pétrole : la menace d'une offre excédentaire fait reculer les cours malgré les tensions au Moyen-Orient",
+    "lien": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/29787161946587/petrole-la-menace-dune-offre-excedentaire-fait-reculer-les-cours-malgre-les-tensions-au-moyen-orient",
+    "date": "2026-11-28",
+    "resume": "Le conflit a beau se poursuivre dans le Golfe, les investisseurs anticipe une offre excédant la demande dès la fin d'année ce qui fait baisser les prix. Tous les regards se tournent désormais vers la réunion ce dimance de l'Opep+ sur ses quotas pour 2027.",
+    "categories": [
+      "Energie et Industrie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Climat : le transport maritime joue sa transition écologique à Londres",
+    "lien": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/28938517659012/climat-le-transport-maritime-joue-sa-transition-ecologique-a-londres",
+    "date": "2026-11-28",
+    "resume": "L'Organisation maritime internationale se réunit à partir de lundi pour tenter de réduire les émissions des navires et adopter une feuille de route climatique. Un bras de fer diplomatique après une COP31 déjà marquée par l'échec.",
+    "categories": [
+      "Energie et Industrie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Dette française : la Banque centrale européenne écarte un scénario « à la grecque »",
+    "lien": "https://www.latribune.fr/article/banques-finance/41972142461997/dette-francaise-la-banque-centrale-europeenne-ecarte-une-scenario-a-la-grecque",
+    "date": "2026-11-28",
+    "resume": "Au lendemain de l'avertissement lancé par l'agence S&P Global sur la note souveraine de la France, le vice-président de la Banque centrale européenne Boris Vujcic juge le parallèle avec la crise grecque infondé.",
+    "categories": [
+      "Finance"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Budget 2027 : le Sénat vote une taxe de cinq euros par jour pour les détenus solvables",
+    "lien": "https://www.latribune.fr/article/banques-finance/32930611705287/budget-2027-le-senat-vote-une-taxe-de-cinq-euros-par-jour-pour-les-detenus-solvables",
+    "date": "2026-11-28",
+    "resume": "Les sénateurs ont adopté à main levée une proposition des Républicains pour faire participer financièrement les prisonniers à leurs frais d'incarcération. Un dispositif qui avait déjà existé jusqu'en 2003 et qui suscite l'opposition de la gauche.",
+    "categories": [
+      "Finance"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "BCE|Politique monétaire",
+    "titre": "Boris Vujčić: Interview with Kurier",
+    "lien": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+    "date": "2026-11-28",
+    "resume": "",
+    "categories": []
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "“WhimZ” : après les midterms, la Gen Z américaine est nostalgique de l’optimisme des années 2010",
+    "lien": "https://www.courrierinternational.com/video/video-whimz-apres-les-midterms-la-gen-z-americaine-est-nostalgique-de-l-optimisme-des-annees-2010_290922",
+    "date": "2026-11-28",
+    "resume": "Dans des photomontages postés sur les réseaux sociaux, les jeunes électeurs progressistes reprennent les codes du début des années 2010 pour célébrer la victoire des démocrates. Mais contrairement aux milléniaux, leur optimisme reste teinté de scepticisme.",
+    "categories": [
+      "Vidéo"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Est-ce que coucher dans “GTA VI”, c’est tromper ?",
+    "lien": "https://www.courrierinternational.com/stories/love-etc-est-ce-que-coucher-dans-gta-vi-c-est-tromper_290647",
+    "date": "2026-11-28",
+    "resume": "Le jeu dont tout le monde parle ne se résume pas à des courses-poursuites et des actions violentes. Il y a aussi cette histoire d’amour torride entre les deux personnages principaux, Lucia Caminos et Jason Duval. Et le jeu permet de la rendre tout à fait explicite. Est-ce que nouer une relation romantico-charnelle fictive avec un personnage fictif dans un monde tout aussi fictif relève de l’infidélité ? s’interroge la presse britannique.",
+    "categories": [
+      "Love, etc"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Entrée en récession, la France a vécu un “vendredi noir”",
+    "lien": "https://www.courrierinternational.com/article/vu-de-l-etranger-entree-en-recession-la-france-a-vecu-un-vendredi-noir_291096",
+    "date": "2026-11-28",
+    "resume": "Dans un contexte économique déjà délicat, la France se trouve désormais en récession technique, après un nouveau recul de son PIB au troisième trimestre. Une mauvaise nouvelle supplémentaire qui a de quoi inquiéter les marchés financiers et l’Europe, observe la presse étrangère.",
+    "categories": [
+      "Vu de l’étranger"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Langues : la Chine ouvre des cursus, le Royaume-Uni ferme des départements",
+    "lien": "https://www.courrierinternational.com/article/universites-langues-la-chine-ouvre-des-cursus-le-royaume-uni-ferme-des-departements_286751",
+    "date": "2026-11-28",
+    "resume": "Selon le “China Daily”, Pékin a ouvert une école des écritures anciennes, non sans arrière-pensées politiques. Au même moment, rapporte “The Tab”, trois universités britanniques ferment leurs cursus de langues.",
+    "categories": [
+      "Universités"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Le sommeil, nouvelle obsession des jeunes Sud-Coréens",
+    "lien": "https://www.courrierinternational.com/article/tendances-le-sommeil-nouvelle-obsession-des-jeunes-sud-coreens_289916",
+    "date": "2026-11-28",
+    "resume": "Dans une société sud-coréenne ultraproductive, où le sommeil a longtemps été relégué au second plan, bien dormir devient une préoccupation croissante. Ces nouvelles habitudes alimentent un marché du sommeil en plein essor.",
+    "categories": [
+      "Tendances"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Ventotene, l’île italienne qui a voulu régler tous ses conflits autour d’un dîner",
+    "lien": "https://www.courrierinternational.com/article/societe-ventotene-l-ile-italienne-qui-a-voulu-regler-tous-ses-conflits-autour-d-un-diner_285457",
+    "date": "2026-11-28",
+    "resume": "Sur ce petit bout de terre situé au large de la côte ouest de l’Italie, la paisible vie insulaire est minée par des conflits de voisinages qui empoisonnent le quotidien des quelque trois cents habitants. Pour y remédier, l’un d’eux a eu une idée, réunir tout le monde pour un “dîner de la paix”, raconte le journal catholique italien “Avvenire”.",
+    "categories": [
+      "Société"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Au secours, mon ado est narcissique !",
+    "lien": "https://www.courrierinternational.com/article/sante-mentale-au-secours-mon-ado-est-narcissique_246557",
+    "date": "2026-11-28",
+    "resume": "Caractérisé par une intolérance à toute forme de critique, le narcissisme est souvent renvoyé à un caprice, conséquence d’une éducation laxiste. Pourtant, les dernières études démontrent qu’il s’agit d’une vraie pathologie. Témoignage, dans la “Frankfurter Allgemeine Zeitung”, d’une adolescente qui aimerait que son trouble soit pris au sérieux.",
+    "categories": [
+      "Santé mentale"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "France-Afrique du Sud, plus qu’un simple match pour des Springboks “en rédemption”",
+    "lien": "https://www.courrierinternational.com/article/rugby-france-afrique-du-sud-plus-qu-un-simple-match-pour-des-springboks-en-redemption_291129",
+    "date": "2026-11-28",
+    "resume": "La première finale du Championnat des Nations, nouvelle compétition de rugby lancée cette année pour faire évoluer les traditionnelles tournées d’été et d’automne, met aux prises le XV de France aux Springboks, dimanche 29 novembre à Londres. Un match dont les enjeux vont au-delà du terrain, selon la presse sud-africaine.",
+    "categories": [
+      "Rugby"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "En Ukraine, une nouvelle génération d’écrivains revenus du front",
+    "lien": "https://www.courrierinternational.com/article/reportage-en-ukraine-une-nouvelle-generation-d-ecrivains-revenus-du-front_281567",
+    "date": "2026-11-28",
+    "resume": "Une nouvelle génération d’auteurs ukrainiens ayant l’expérience des combats réinvente la littérature de guerre, explique le magazine autrichien “Falter”. Loin du pacifisme désabusé de Hemingway ou de Remarque, ces poètes au corps parfois mutilé entendent raconter la violence du conflit contre la Russie, sans pour autant critiquer l’armée et le sacrifice de ses soldats.",
+    "categories": [
+      "Reportage"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Au Portugal, la fête se vit désormais en plein jour",
+    "lien": "https://www.courrierinternational.com/article/reportage-au-portugal-la-fete-se-vit-desormais-en-plein-jour_278387",
+    "date": "2026-11-28",
+    "resume": "Et si on pouvait danser sans sacrifier sa nuit de sommeil ? Au Portugal, les fêtes organisées en journée séduisent de plus en plus de monde, explique “Notícias Magazine”. “Rodas de samba”, soirées électro dès 17 heures : les quadragénaires et quinquagénaires retrouvent le plaisir de sortir, avec l’intention d’être au lit à 22 heures.",
+    "categories": [
+      "Reportage"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Messieurs, arrêtez de vous vexer quand on parle de violences faites aux femmes",
+    "lien": "https://www.courrierinternational.com/article/opinion-messieurs-arretez-de-vous-vexer-quand-on-parle-de-violences-faites-aux-femmes_222112_1",
+    "date": "2026-11-28",
+    "resume": "À chaque fois qu’une femme prend la parole sur les réseaux sociaux pour dénoncer un féminicide, des utilisateurs masculins débarquent pour lui faire remarquer qu’il ne faut pas mettre tous les hommes dans le même sac. Une manière de nier le caractère structurel des violences faites aux femmes pour cette chroniqueuse du journal allemand de gauche “Der Spiegel”.",
+    "categories": [
+      "Opinion"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Un semestre à apprendre la vie à la ferme, la voie secrète pour accéder aux meilleures universités ?",
+    "lien": "https://www.courrierinternational.com/article/etats-unis-un-semestre-a-apprendre-la-vie-a-la-ferme-la-voie-secrete-pour-acceder-aux-meilleures-universites_272062",
+    "date": "2026-11-28",
+    "resume": "Dans les collines du Vermont se niche une école pas comme les autres, où durant un semestre, les lycéens apprennent les joies des tâches ménagères et de la vie à la ferme. Pour mieux intégrer ensuite les plus prestigieuses universités américaines, souligne ce reportage du journaliste Roshan Fernandez publié par le “Wall Street Journal”.",
+    "categories": [
+      "États-Unis"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Entre suprémacistes blancs américains et sud-africains, plus qu’une convergence des haines",
+    "lien": "https://www.courrierinternational.com/article/enquete-entre-supremacistes-blancs-americains-et-sud-africains-plus-qu-une-convergence-des-haines_279818",
+    "date": "2026-11-28",
+    "resume": "C’est une plongée exceptionnelle dans l’internationale raciste que propose cette enquête fouillée du “Daily Maverick”. Le quotidien sud-africain documente les liens entre le Ku Klux Klan américain, les extrêmes droites européennes et la mouvance blanche sud-africaine pro-apartheid. Se dessine alors une architecture internationale du suprémacisme blanc.",
+    "categories": [
+      "Enquête"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Notre nouveau hors-série : “Les plus beaux récits de 2026”",
+    "lien": "https://www.courrierinternational.com/article/en-vente-notre-nouveau-hors-serie-les-plus-beaux-recits-de-2026_285128_1",
+    "date": "2026-11-28",
+    "resume": "Conflits meurtriers, montée des populismes et des inégalités… : l’année a été marquée par une actualité difficile. Pour notre dernier hors-série de 2026, en vente chez votre marchand de journaux depuis le mercredi 25 novembre, nous vous proposons un pas de côté en vous donnant à lire des reportages, des réflexions, des histoires qui font du bien.",
+    "categories": [
+      "En vente"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Owen Chow : treize ans de prison, le prix de la démocratie à Hong Kong",
+    "lien": "https://www.courrierinternational.com/article/droits-humains-owen-chow-treize-ans-de-prison-le-prix-de-la-democratie-a-hong-kong_285298",
+    "date": "2026-11-28",
+    "resume": "Le jeune infirmier croupit en prison pour avoir tenté d’organiser des élections primaires à Hong Kong afin de présenter des candidats indépendants aux législatives de 2021. Problème, le pouvoir chinois a une tout autre interprétation de la démocratie.",
+    "categories": [
+      "Droits humains"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Au Pakistan, les avocats des déshérités qui défient l’armée",
+    "lien": "https://www.courrierinternational.com/article/droits-humains-au-pakistan-les-avocats-des-desherites-qui-defient-l-armee_279824",
+    "date": "2026-11-28",
+    "resume": "Les avocats Imaan Mazari-Hazir et Hadi Ali Chattha sont la cible d’un harcèlement persistant, l’institution judiciaire étant toujours largement sous la coupe de l’armée pakistanaise. Jetés en prison début 2026, ils essaient de se battre avec les outils du droit contre l’arbitraire de l’État et des généraux.",
+    "categories": [
+      "Droits humains"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "En Équateur et au Pérou, des inondations meurtrières alourdissent le bilan d’El Niño",
+    "lien": "https://www.courrierinternational.com/article/climat-en-equateur-et-au-perou-des-inondations-meurtrieres-alourdissent-le-bilan-d-el-nino_291030",
+    "date": "2026-11-28",
+    "resume": "De nouveaux décès sont à déplorer en Équateur après les inondations de ces derniers jours. Le pays sud-américain, qui recense déjà des dizaines de morts provoquées par les intempéries depuis la fin de l’été, tout comme son voisin péruvien au sud, subissent de plein fouet les effets d’un phénomène Niño exceptionnel cette année, souligne la presse de la région.",
+    "categories": [
+      "Climat"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Nétanyahou, en passe d’être remplacé, pousse Trump à relancer la guerre contre l’Iran",
+    "lien": "https://www.courrierinternational.com/article/analyse-netanyahou-en-passe-d-etre-remplace-pousse-trump-a-relancer-la-guerre-contre-l-iran_290635",
+    "date": "2026-11-28",
+    "resume": "Alors qu’un gouvernement présidé par Gadi Eisenkot est en train de prendre forme en Israël, le Premier ministre israélien sortant cherche à convaincre le président américain de reprendre le conflit avec la République islamique en pointant la menace qu’elle représente pour l’État hébreu. Et ce, dans une tentative désespérée de rester au pouvoir, analyse le quotidien israélien “Haaretz”.",
+    "categories": [
+      "Analyse"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Législatives en Espagne : et si Pedro Sánchez concrétisait sa “prophétie de la remontada” ?",
+    "lien": "https://www.courrierinternational.com/article/analyse-legislatives-en-espagne-et-si-pedro-sanchez-concretisait-sa-prophetie-de-la-remontada_289941",
+    "date": "2026-11-28",
+    "resume": "Les Espagnols sont appelés aux urnes ce dimanche 29 novembre pour décider du destin politique de l’actuel Premier ministre, en grande difficulté dans les sondages. En 2023, le dirigeant socialiste était pourtant parvenu à rester au pouvoir malgré un Parlement fragmenté. Alors qu’il espère être en mesure de renouveler cet exploit, la presse espagnole est dubitative.",
+    "categories": [
+      "Analyse"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Marc Márquez, légende cabossée de la moto, prend sa retraite à cause de “la peur” de se blesser, encore",
+    "lien": "https://www.courrierinternational.com/article/adieux-marc-marquez-legende-cabossee-de-la-moto-prend-sa-retraite-a-cause-de-la-peur-de-se-blesser-encore_290997",
+    "date": "2026-11-28",
+    "resume": "Huit fois champion de MotoGP, le pilote espagnol a annoncé vendredi la fin de sa carrière. Une surprise, alors qu’il est encore au sommet, à 33 ans. Le Grand Prix de Valence ce week-end sera son dernier.",
+    "categories": [
+      "Adieux"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« L’égalité salariale doit être une des priorités » : des cortèges à Paris et en France contre les violences faites aux femmes",
+    "lien": "https://www.challenges.fr/politique/legalite-salariale-doit-etre-une-des-priorites-des-corteges-a-paris-et-en-france-contre-les-violences-faites-aux-femmes_647275",
+    "date": "2026-11-28",
+    "resume": "Des dizaines de rassemblements étaient convoqués dans toute la France ce samedi 28 novembre, pour un acte VII du mouvement social qui secoue le pays depuis fin septembre. À Paris, deux cortèges étaient convoqués, dont un pour dénoncer les violences faites aux femmes.",
+    "categories": [
+      "Politique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Les gens veulent dépenser leur argent dans des expériences » : l’indice rouge à lèvres a fait son temps, surveillez plutôt l’indice spa",
+    "lien": "https://www.challenges.fr/monde/les-gens-veulent-depenser-leur-argent-dans-des-experiences-lindice-rouge-a-levres-a-fait-son-temps-surveillez-plutot-lindice-spa_647274",
+    "date": "2026-11-28",
+    "resume": "Théorisé il y a 25 ans pour identifier les moments de récession, l'« indice rouge à lèvres » est désormais obsolète, en raison de la généralisation du maquillage. Les dépenses en prestation de spa sont le nouvel indicateur de la santé économique d’un pays.",
+    "categories": [
+      "Monde"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Je ne vois pas le bout du tunnel » : en Espagne, la crise du logement s’impose comme un enjeu-clé des législatives",
+    "lien": "https://www.challenges.fr/monde/je-ne-vois-pas-le-bout-du-tunnel-en-espagne-la-crise-du-logement-simpose-comme-un-enjeu-cle-des-legislatives_647141",
+    "date": "2026-11-28",
+    "resume": "À la veille d’élections anticipées, le Premier ministre Pedro Sanchez pourrait payer vingt ans de politique de l’habitat à l’arrêt. Les manifestations s’enchaînent contre les loyers élevés et un déficit record de logements sociaux.",
+    "categories": [
+      "Monde"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« L’IA a appris ma manière de faire, comme un stagiaire » : comment ces acheteurs utilisent l’intelligence artificielle pour dénicher leur logement",
+    "lien": "https://www.challenges.fr/immobilier/lia-a-appris-ma-maniere-de-faire-comme-un-stagiaire-comment-ces-acheteurs-utilisent-lintelligence-artificielle-pour-denicher-leur-logement_647259",
+    "date": "2026-11-28",
+    "resume": "TÉMOIGNAGES - Affiner ses critères de recherche, sonder le marché, voire déléguer la prise de rendez-vous avec les agents immobiliers… De plus en plus de particuliers se tournent vers l’intelligence artificielle pour concrétiser leur projet d’achat. Trois d’entre eux racontent comment ils s’en servent, non sans susciter quelques réserves chez les professionnels du secteur.",
+    "categories": [
+      "Immobilier"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Antibiotiques : longtemps parmi les mauvais élèves européens, la France réduit enfin sa consommation mais reste loin de ses objectifs",
+    "lien": "https://www.challenges.fr/entreprise/sante/antibiotiques-longtemps-parmi-les-mauvais-eleves-europeens-la-france-reduit-enfin-sa-consommation-mais-reste-loin-de-ses-objectifs_647198",
+    "date": "2026-11-28",
+    "resume": "La consommation d’antibiotiques en France a reculé de 9,6 % en 2025, permettant à l’Hexagone de quitter le podium des plus gros consommateurs européens. Malgré ces progrès, les prescriptions restent trop nombreuses et la menace de l’antibiorésistance persiste.",
+    "categories": [
+      "Santé"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "​​​​​​​De Bernard Arnault à Patrick Pouyanné, les quatre profils de grands patrons français qui cherchent à peser sur le débat public",
+    "lien": "https://www.challenges.fr/entreprise/de-bernard-arnault-a-patrick-pouyanne-les-quatre-profils-de-grands-patrons-francais-qui-cherchent-a-peser-sur-le-debat-public_647189",
+    "date": "2026-11-28",
+    "resume": "Les dirigeants du CAC 40 ne font pas tous entendre leur voix de la même façon. Certains misent sur l’expertise ou les réseaux, quand d’autres interviennent sans retenue ou, à l’inverse, à bas bruit. Tour d’horizon d’une influence plurielle.",
+    "categories": [
+      "Entreprise"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« La dette publique continuera d’augmenter » : S&P maintient la note de la France mais abaisse la perspective de stable à négative",
+    "lien": "https://www.challenges.fr/economie/la-dette-publique-continuera-daugmenter-sp-maintient-la-note-de-la-france-mais-abaisse-la-perspective-de-stable-a-negative_647273",
+    "date": "2026-11-28",
+    "resume": "L’agence de notation S&P Global a maintenu vendredi 27 novembre la note de la France à A +, mais a abaissé la perspective de stable à négative, la menaçant donc d’une éventuelle dégradation à l’avenir, en raison des difficultés du pays à réduire son déficit.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Kia EV2 : pourquoi son entrée éclair dans le Top-10 des ventes de voitures électriques en Europe ne doit rien au hasard",
+    "lien": "https://www.challenges.fr/automobile/essais/kia-ev2-pourquoi-son-entree-eclair-dans-le-top-10-des-ventes-de-voitures-electriques-en-europe-ne-doit-rien-au-hasard_647143",
+    "date": "2026-11-28",
+    "resume": "ESSAI – Dernier arrivé sur le segment des petits SUV électriques, le Kia EV2 combine une bouille originale, un bel espace intérieur et une autonomie meilleure que tous ses rivaux… Celle-ci reste toutefois un peu juste pour les grands départs en vacances.",
+    "categories": [
+      "Essais"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Maif, Garance, Matmut… Découvrez les mutualistes labellisés « Meilleur conseil épargne » 2026",
+    "lien": "https://www.challenges.fr/argent-et-placements/maif-garance-matmut-decouvrez-les-banques-et-assureurs-labellises-meilleur-conseil-epargne-2026_647176",
+    "date": "2026-11-28",
+    "resume": "Meilleurs conseils épargne. Les mutuelles se taillent encore la part du lion dans notre palmarès. Fortes de leurs réseaux de conseillers, elles misent sur l’humain tout en développant les outils d’IA et une approche patrimoniale.",
+    "categories": [
+      "Argent et Placements"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "Rheinmetall illustre la normalisation du secteur de la défense",
+    "lien": "https://www.agefi.fr/news/entreprises/rheinmetall-illustre-la-normalisation-du-secteur-de-la-defense",
+    "date": "2026-11-28",
+    "resume": "Face aux aléas liés à certains projets militaires, le groupe allemand abaisse de plus de 20% son objectif de croissance organique à l’horizon 2030.",
+    "categories": [
+      "Entreprises"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "Puig rachète Parfums de Marly au fonds Advent",
+    "lien": "https://www.agefi.fr/news/entreprises/puig-rachete-parfums-de-marly-au-fonds-advent",
+    "date": "2026-11-28",
+    "resume": "Le groupe espagnol débourse 1,2 milliard d'euros pour prendre 75% d'Artessence, la holding de contrôle de Parfums de Marly et d'Initio. Il se renforce dans le segment très margé des parfums de niche.",
+    "categories": [
+      "Entreprises"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "S&P n'abaisse pas la note de la France mais revoit sa perspective à «négative»",
+    "lien": "https://www.agefi.fr/news/economie-marches/s-p-nabaisse-pas-la-note-de-la-france-mais-revoit-sa-perspective-a-negative",
+    "date": "2026-11-28",
+    "resume": "L'agence justifie ce changement de perspective par l'augmentation de la dette publique dans un contexte de perspectives de croissance économique modérées.",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "«Nous restons constructifs sur le marché américain à moyen terme»",
+    "lien": "https://www.agefi.fr/news/economie-marches/nous-restons-constructifs-sur-le-marche-americain-a-moyen-terme",
+    "date": "2026-11-28",
+    "resume": "Stéphanie Faibis, directrice Gestions Actions & Convertibles, Groupama AM",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "«La correction sur les actions a assaini les valorisations»",
+    "lien": "https://www.agefi.fr/news/economie-marches/la-correction-sur-les-actions-a-assaini-les-valorisations",
+    "date": "2026-11-28",
+    "resume": "Louis Jambut, responsable de la gestion de portefeuilles Multi-Asset de Swiss Life Asset Managers France.",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Bepicolombo : l’ESA trouve une solution après un imprévu lors de l’insertion en orbite autour de Mercure",
+    "lien": "https://air-cosmos.latribune.fr/article/espace/24723716981108/bepicolombo-l-esa-trouve-une-solution-apres-un-imprevu-lors-de-l-insertion-en-orbite-autour-de-mercure",
+    "date": "2026-11-28",
+    "resume": "La sonde eurojaponaise a réussi à se placer en orbite autour de Mercure. Mais à la suite d’un problème logiciel, la sonde développée conjointement par les agences spatiales européenne et japonaise a exécuté une manœuvre de propulsion plus courte que prévu. L’ESA a annoncé avoir trouvé une solution.",
+    "categories": [
+      "Air & Cosmos Premium"
+    ]
+  },
+  {
+    "categorie": "institutions",
+    "source": "Sénat|Textes",
+    "titre": "Maintenir les pharmacies existantes dans les communes rurales - texte N° 200",
+    "lien": "http://www.senat.fr/leg/ppl26-200.html",
+    "date": "2026-11-28",
+    "resume": "Proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales : texte N° 200 transmis au Sénat le 26 novembre 2026",
+    "categories": [
+      "proposition de loi"
+    ]
+  },
+  {
+    "categorie": "institutions",
+    "source": "Sénat|Textes",
+    "titre": "Diverses dispositions d'adaptation au droit de l'Union européenne - texte N° 192",
+    "lien": "http://www.senat.fr/leg/pjl26-192.html",
+    "date": "2026-11-28",
+    "resume": "Projet de loi portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail : texte N° 192 de M. Roland LESCURE, ministre de l'économie, des finances et de la souveraineté industrielle, énergétique et numérique, déposé au Sénat le 25 novembre 2026",
+    "categories": [
+      "projet de loi"
+    ]
+  },
+  {
     "categorie": "revues",
     "source": "Vie Publique|Lois",
     "titre": "Projet de loi visant la relance et la décentralisation du logement",
@@ -22351,582 +23023,6 @@
     "resume": "Grave crise en vue pour United Launch Alliance. Le lanceur Vulcan, qui devait faire son retour en vol ce dimanche soir, a échoué sa mission. 40 satellites d’Amazon Leo ont été perdus.",
     "categories": [
       "Air & Cosmos"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Pour la Science",
-    "titre": "Comment les créatures des abysses ont inspiré l’Art nouveau",
-    "lien": "https://www.pourlascience.fr/sr/art-science/comment-les-creatures-des-abysses-ont-inspire-l-art-nouveau-29773.php",
-    "date": "2026-11-14",
-    "resume": "Une exposition au musée de la Marine met en lumière comment les découvertes scientifiques liées à l’exploration des océans ont influencé les artistes à la fin du XIXe siècle",
-    "categories": [
-      "Art & science"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "CAC40 : Eramet, Soitec, Ubisoft... les valeurs à suivre la semaine prochaine",
-    "lien": "https://www.lerevenu.com/reussir-bourse/points-marches/valeurs-a-suivre-bourse-semaine-16-20-novembre-era",
-    "date": "2026-11-14",
-    "resume": "Plusieurs entreprises françaises ont des rendez-vous importants avec les investisseurs du 16 au 20 novembre. Les publications de résultats côtoieront des opérations financières et des dossiers sensibles, notamm…",
-    "categories": [
-      "Réussir en Bourse",
-      "Points Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Logement en France : les personnes seules pénalisées par la pénurie de petites surfaces",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/logement-en-france-les-personnes-seules-penalisees",
-    "date": "2026-11-14",
-    "resume": "En France, 12 millions de personnes vivent seules et rencontrent des difficultés croissantes pour se loger. Les petites surfaces restent insuffisantes face à la demande, particulièrement dans les grandes villes…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Immobilier locatif : les villes où les loyers augmentent le plus en 2026",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-locatif-les-villes-ou-les-loyers-augmen",
-    "date": "2026-11-14",
-    "resume": "Les loyers repartent à la hausse en France en 2026, avec une progression moyenne de 2,1 % sur un an. Marseille arrive en tête des villes les plus touchées, avec une augmentation de 4,6 %, devant Nice à 4,4 % et…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Immobilier : 9 logements sur 10 se vendent après une négociation du prix",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-9-logements-sur-10-se-vendent-apres-une",
-    "date": "2026-11-14",
-    "resume": "En France, neuf ventes immobilières sur dix font désormais l’objet d’une négociation, selon le réseau Laforêt. Au troisième trimestre 2026, les acheteurs obtiennent une remise moyenne de 4,8 %, soit 14 400 euro…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Robotaxis : Tesla ouvre les ventes de son Cybercab à certains particuliers",
-    "lien": "https://www.latribune.fr/article/transports/automobile/1835610401596114/robotaxi-tesla-ouvre-les-ventes-de-son-cybercab-a-certains-particuliers",
-    "date": "2026-11-14",
-    "resume": "Le constructeur américain a annoncé vendredi ouvrir la vente de son Cybercab, un véhicule entièrement autonome dépourvu de volant et de pédales, à des particuliers « triés sur le volet ».",
-    "categories": [
-      "Transports"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Manque de personnel, besoins d’investissement… La suspension des vols aux États-Unis révèle les failles du contrôle aérien américain",
-    "lien": "https://www.latribune.fr/article/transports/1749470249467314/manque-de-personnel-besoins-d-investissement-la-suspension-des-vols-aux-etats-unis-revele-les-failles-du-controle-aerien-americain",
-    "date": "2026-11-14",
-    "resume": "Une panne majeure de communication a paralysé l'espace aérien américain pendant quatre heures ce vendredi, entraînant l'annulation de 6 000 vols.",
-    "categories": [
-      "Transports"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Facebook : Meta écope d'une lourde amende de 805 millions d'euros en Italie pour avoir accédé à des photos sans consentement",
-    "lien": "https://www.latribune.fr/article/tech/1353412983794/facebook-meta-ecope-dune-lourde-amende-de-805-millions-deuros-en-italie-pour-avoir-accede-a-des-photos-sans-consentement",
-    "date": "2026-11-14",
-    "resume": "Le géant américain est sanctionné par l'autorité italienne de protection des données personnelles pour avoir accédé aux galeries photos de quelque 20 millions d'utilisateurs de Facebook sur Android sans leur consentement spécifique.",
-    "categories": [
-      "Tech & IA"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Un suspect recherché après l'agression à l'arme blanche d'un vice-président d'université à Versailles",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/2155480821168614/un-suspect-recherche-apres-lagression-a-larme-blanche-dun-vice-president-duniversite-a-versailles",
-    "date": "2026-11-14",
-    "resume": "Un suspect est recherché samedi au lendemain de l'agression à l'arme blanche d'un vice-président d'université, qui a été légèrement blessé à la main et à la tête, au siège de son établissement à Versailles par une personne encagoulée ayant pris la fuite.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "« Elle a eu raison avant tout le monde » : Comment Lio est devenue une héroïne de MeToo",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/12103890208041/elle-a-eu-raison-avant-tout-le-monde-comment-lio-est-devenue-une-heroine-de-metoo",
-    "date": "2026-11-14",
-    "resume": "Dans les années 1980-1990, Lio fut la première femme à prendre la parole pour dénoncer les violences faites aux femmes. À contre-courant de la pensée dominante.",
-    "categories": [
-      "La Tribune Dimanche Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "SONDAGE. Teddy Riner devant Retailleau et Attal, Lisnard en hausse",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/2051272817412714/sondage-teddy-riner-devant-retailleau-et-attal-lisnard-en-hausse",
-    "date": "2026-11-14",
-    "resume": "EXCLUSIF. Alors que les gauches et l’extrême droite sont en ordre de bataille, la droite et le centre sont toujours sans leader incontesté. Si Édouard Philippe est jugé comme le meilleur candidat pour représenter ce camp, David Lisnard continue sa percée.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Manifestation du 14 novembre : une mobilisation légèrement en baisse et des colères multiples",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/44842261244739/manifestation-du-14-novembre-une-mobilisation-legerement-en-baisse-et-des-coleres-multiples",
-    "date": "2026-11-14",
-    "resume": "Des manifestations se sont à nouveau tenues ce samedi dans toute la France. Une prochaine mobilisation est prévue mardi à l’appel de l’ensemble des syndicats.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Réindustrialiser en misant sur la complémentarité Industrie-Services », par Alexandre Saubot et Isabelle April",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/1969907280064514/opinion-reindustrialiser-en-misant-sur-la-complementarite-industrie-services-par-alexandre-saubot-et-isabelle-april",
-    "date": "2026-11-14",
-    "resume": "Réindustrialiser notre pays, ce n'est pas seulement investir dans des usines, estiment Alexandre Saubot président de France Industrie et Isabelle April, patronne de L’Alliance des services. C'est investir dans tout ce qui leur permet de réussir.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Des hackers nord-coréens utilisant des deepfakes pour voler des cryptomonnaies : la terrifiante arnaque démasquée par le FBI",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/2106760015065314/des-hackers-nord-coreens-utilisent-des-deepfakes-pour-voler-des-cryptomonnaies-la-terrifiante-arnaque-demasquee-par-le-fbi",
-    "date": "2026-11-14",
-    "resume": "Le FBI a levé le voile sur une vaste escampette orchestrée par des pirates nord-coréens. Grâce à des deepfakes en visioconférence, ils ont dérobé plus de 400 millions de dollars à des experts de la tech.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Pour un label de cloud souverain lisible par tous »",
-    "lien": "https://www.latribune.fr/article/idees/2245345894970714/opinion-pour-un-label-de-cloud-souverain-lisible-par-tous",
-    "date": "2026-11-14",
-    "resume": "En février dernier, l'État a autorisé la cession de 64 % d'Exaion, filiale d'EDF, au groupe américain MARA. Une des conditions posées à cette cession en dit long : EDF devait cesser d'y héberger ses données sensibles.",
-    "categories": [
-      "Idées & Débats"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Vols annulés aux Etats-Unis, lourde amende pour Meta, panne chez Microsoft… Les grandes actus économiques de ce samedi 14 novembre",
-    "lien": "https://www.latribune.fr/article/economie/32216974646427/vols-annules-aux-etats-unis-lourde-amende-pour-meta-panne-chez-microsoft-les-grandes-actus-economiques-de-ce-samedi-14-novembre",
-    "date": "2026-11-14",
-    "resume": "Retrouvez, en chiffres, les principales actualités économiques du jour, pour ne rien manquer, même le week-end.",
-    "categories": [
-      "Économie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Drones : comment le groupe portugais Tekever a séduit les armées françaises",
-    "lien": "https://www.latribune.fr/article/defense-aerospatiale/defense/1147912272325314/drones-comment-le-groupe-portugais-tekever-a-seduit-les-armees-francaises",
-    "date": "2026-11-14",
-    "resume": "En plus d'une première commande de 140 drones, le groupe portugais Tekever vient d'être à nouveau sélectionné par le ministère des Armées pour une capacité de drones de surveillance intermédiaire. Ces appareils seront fabriqués depuis l'usine de Cahors inaugurée vendredi.",
-    "categories": [
-      "Défense et Aérospatiale Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "La Gen Z a deux passions : les chansons populaires et la rébellion",
-    "lien": "https://www.courrierinternational.com/stories/europe-la-gen-z-a-deux-passions-les-chansons-populaires-et-la-rebellion_286215",
-    "date": "2026-11-14",
-    "resume": "De la France à l’Italie, de l’Espagne à Allemagne ou encore la Serbie, les chants contre les inégalités, les privilèges, la corruption, le racisme et le capitalisme se font écho dans les rues. À tel point que, d’après le journal croate “Jutarnji List”, la génération Z “ne rejette plus la musique populaire traditionnelle, elle se l’approprie”.",
-    "categories": [
-      "Europe"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "La jeunesse française se réapproprie le drapeau tricolore, il était temps !",
-    "lien": "https://www.courrierinternational.com/article/vu-de-suisse-la-jeunesse-francaise-se-reapproprie-le-drapeau-tricolore-il-etait-temps_286195",
-    "date": "2026-11-14",
-    "resume": "Dans les manifestations des lycéens et des étudiants, on voit le bleu-blanc-rouge partout. Pour ce journaliste suisse, voir la jeunesse brandir le drapeau français est plus qu’un symbole : c’est une reconquête révélatrice de l’état du pays.",
-    "categories": [
-      "Vu de Suisse"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Sur les autoroutes de Californie, le surprenant boom des cantines pendjabies",
-    "lien": "https://www.courrierinternational.com/article/societe-sur-les-autoroutes-de-californie-le-surprenant-boom-des-cantines-pendjabies_286985",
-    "date": "2026-11-14",
-    "resume": "En Californie, des milliers de chauffeurs immigrés, privés de leur permis sous l’effet du durcissement de la politique migratoire de Donald Trump, se reconvertissent dans la restauration. Une situation qui fait fleurir les cantines indiennes le long des autoroutes américaines, raconte le “Los Angeles Times”.",
-    "categories": [
-      "Société"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Abolissons les cadeaux communs !",
-    "lien": "https://www.courrierinternational.com/article/societe-abolissons-les-cadeaux-communs_276920",
-    "date": "2026-11-14",
-    "resume": "Groupes WhatsApp qui crépitent, contre-propositions irréalisables et un budget qui s’envole… L’organisation pour offrir un cadeau commun est une vraie gageure, peste cette journaliste allemande. Michaela Rogalli plaide pour un retour à des attentions vraiment personnalisées.",
-    "categories": [
-      "Société"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "La rougeole n’est plus une maladie éliminée aux États-Unis",
-    "lien": "https://www.courrierinternational.com/article/sante-la-rougeole-n-est-plus-une-maladie-eradiquee-aux-etats-unis_287202",
-    "date": "2026-11-14",
-    "resume": "Selon la presse d’outre-Atlantique, un comité international d’experts a décidé de révoquer le statut acquis depuis 2000 par les États-Unis : le pays ne sera plus classé parmi ceux qui ont éliminé la rougeole. Cette annonce intervient en pleine flambée du nombre de cas et de décès enregistrés.",
-    "categories": [
-      "Santé"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "“Oyez ! Oyez !” : une journée dans l’univers déjanté des crieurs publics",
-    "lien": "https://www.courrierinternational.com/article/reportage-oyez-oyez-une-journee-dans-l-univers-dejante-des-crieurs-publics_280605",
-    "date": "2026-11-14",
-    "resume": "Le championnat du monde des “town criers” s’est tenu à la fin de septembre dans le nord-ouest de l’Angleterre, sous l’œil mi-amusé, mi-impressionné de ce journaliste du “Financial Times”. Venus du Royaume-Uni, d’Australie, des Pays-Bas et d’au-delà, les vingt-cinq participants ont fait honneur à un métier d’antan pour lequel la puissance vocale ne fait pas tout.",
-    "categories": [
-      "Reportage"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "En Afrique du Sud, les électeurs noirs se détournent de l’ANC : “L’histoire ne nourrira pas nos enfants”",
-    "lien": "https://www.courrierinternational.com/article/reportage-en-afrique-du-sud-les-electeurs-noirs-se-detournent-de-l-anc-l-histoire-ne-nourrira-pas-nos-enfants_286220",
-    "date": "2026-11-14",
-    "resume": "Les élections municipales ont signé un recul inédit et historique de l’ANC, le parti qui dominait le paysage politique sud-africain depuis la fin de l’apartheid, en 1991. “The Times” a donné la parole à des Sud-Africains noirs qui, devant la déliquescence des services publics, ont fait le choix de voter pour l’Alliance démocratique, un parti centriste considéré comme blanc. Désormais, le vote est moins racial que motivé par des considérations sociales.",
-    "categories": [
-      "Reportage"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Bienvenue à “Hairstanbul”, la ville où des crânes couverts de bandages courent les rues",
-    "lien": "https://www.courrierinternational.com/article/reportage-bienvenue-a-hairstanbul-la-ville-ou-des-cranes-couverts-de-bandages-courent-les-rues_275612",
-    "date": "2026-11-14",
-    "resume": "À Istanbul, le tourisme médical attire tous les ans environ 1,4 million de patients gênés par leur calvitie pour des greffes capillaires. Une affaire florissante, mais qui ne profite pas à tous les locaux et contraste avec la dure réalité socio-économique du pays, raconte “Dispatch”.",
-    "categories": [
-      "Reportage"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Allemagne : à Esslingen, la “ville des oignons”, le Diable sème la zizanie",
-    "lien": "https://www.courrierinternational.com/article/reportage-allemagne-a-esslingen-la-ville-des-oignons-le-diable-seme-la-zizanie_282068",
-    "date": "2026-11-14",
-    "resume": "Menaces de morts, pétition et discours religieux enflammés… L’installation d’une statue de Satan au cœur d’Esslingen am Neckar suscite de sulfureux débats. Le Diable aurait-il mis la main sur cette ville de l’ouest de l’Allemagne ? Un journaliste du quotidien de gauche “Süddeutsche Zeitung” s’est rendu sur place pour enquêter.",
-    "categories": [
-      "Reportage"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Rugby, réunion Trump-Xi-Poutine et Léon XIV au Pérou : les informations de la nuit",
-    "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-rugby-reunion-trump-xi-poutine-et-leon-xiv-au-perou-les-informations-de-la-nuit_287170",
-    "date": "2026-11-14",
-    "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
-    "categories": [
-      "Pendant que vous dormiez"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "“Grand Theft Auto VI” sème la zizanie chez les élus de Miami",
-    "lien": "https://www.courrierinternational.com/article/jeu-video-grand-theft-auto-vi-seme-la-zizanie-chez-les-elus-de-miami_286677",
-    "date": "2026-11-14",
-    "resume": "La sortie du jeu le plus onéreux de l’histoire, le 19 novembre, enflamme les élus de Miami. “GTA VI” se déroule en effet à Vice City, une version fictive mais tout à fait reconnaissable de la métropole de Floride. La maire a remporté son bras de fer face à la shérif du comté au sujet d’un juteux partenariat marketing, relate la presse américaine.",
-    "categories": [
-      "Jeu vidéo"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Et si la réalité virtuelle permettait de réinventer l’art ?",
-    "lien": "https://www.courrierinternational.com/article/idees-et-si-la-realite-virtuelle-permettait-de-reinventer-l-art_272069",
-    "date": "2026-11-14",
-    "resume": "L’expert en musique classique du “Daily Telegraph” s’est essayé à deux expériences en réalité virtuelle dans le domaine qui l’intéresse. Il confie avoir été désarçonné par la disparition de la frontière entre l’œuvre et le public qui, selon lui, aide à donner un sens à l’art. Serait-ce le début d’une révolution ?",
-    "categories": [
-      "Idées"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Selon Zelensky, Washington a suggéré d’intégrer l’Ukraine à l’Otan si elle cède le Donbass",
-    "lien": "https://www.courrierinternational.com/article/guerre-selon-zelensky-washington-a-suggere-d-integrer-l-ukraine-a-l-otan-si-elle-cede-le-donbass_287235",
-    "date": "2026-11-14",
-    "resume": "Les émissaires des États-Unis, Steve Witkoff et Jared Kushner, auraient évoqué devant le président ukrainien une intégration à l’Otan en échange d’une cession de territoires à la Russie, affirme Volodymyr Zelensky. Ce dernier a par ailleurs déploré de nouvelles perturbations du réseau militaire Starshield, pénalisant les forces ukrainiennes.",
-    "categories": [
-      "Guerre"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "L’espace aérien américain fermé pendant plusieurs heures à cause d’une panne de télécommunications",
-    "lien": "https://www.courrierinternational.com/article/etats-unis-l-espace-aerien-americain-ferme-pendant-plusieurs-heures-a-cause-d-une-panne-de-telecommunications_287169",
-    "date": "2026-11-14",
-    "resume": "Une panne de télécommunications dans plusieurs centres de contrôle aérien aux États-Unis a entraîné vendredi la fermeture totale de l’espace aérien américain pendant plusieurs heures, entraînant l’annulation de près de 6 000 vols et semant la pagaille dans les aéroports du pays.",
-    "categories": [
-      "États-Unis"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "SpaceX échoue à récupérer en un seul vol les deux étages de sa fusée Starship",
-    "lien": "https://www.courrierinternational.com/article/espace-spacex-echoue-a-recuperer-en-un-seul-vol-les-deux-etages-de-sa-fusee-starship_287171",
-    "date": "2026-11-14",
-    "resume": "Avec le 15e vol d’essai de sa mégafusée Starship, SpaceX espérait signer un exploit inédit : la récupération des deux étages de la fusée sur un seul vol. Un problème sur le premier étage a douché cette ambition vendredi, mais la compagnie spatiale d’Elon Musk se concentre désormais sur le retour du deuxième étage, prévu samedi.",
-    "categories": [
-      "Espace"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Immersion chez les recruteurs de saboteurs en Pologne : “On pourrait peut-être faire sauter l’usine ?”",
-    "lien": "https://www.courrierinternational.com/article/enquete-immersion-chez-les-recruteurs-de-saboteurs-en-pologne-on-pourrait-peut-etre-faire-sauter-l-usine_283572",
-    "date": "2026-11-14",
-    "resume": "Un journaliste du site d’information russophone “Vot Tak”, établi en Pologne, s’est vu offrir jusqu’à 30 000 dollars sur Telegram pour procéder à l’incendie d’une usine de drones qui fournit les forces armées ukrainiennes. Le journaliste s’était fait passer pour un ressortissant biélorusse en mal d’argent, à deux doigts de se faire expulser de Pologne.",
-    "categories": [
-      "Enquête"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Sur les traces de l’Empire mongol (2/3)",
-    "lien": "https://www.courrierinternational.com/article/blog-voyages-sur-les-traces-de-l-empire-mongol-2-3_285295",
-    "date": "2026-11-14",
-    "resume": "Cap à l’ouest d’Oulan-Bator, jusqu’à la vallée de l’Orkhon. Des chevaux sauvages de Khustai aux vestiges de Karakorum, l’ancienne capitale de l’Empire mongol, la steppe se révèle bien moins vide qu’elle n’en a l’air.",
-    "categories": [
-      "Blog Voyages"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "MBS doit-il quitter le pouvoir ?",
-    "lien": "https://www.courrierinternational.com/article/arabie-saoudite-mbs-doit-il-quitter-le-pouvoir_285151",
-    "date": "2026-11-14",
-    "resume": "Entre le bourbier yéménite, le flop des mégaprojets et des réformes sociales qui ne font pas l’unanimité, le bilan du prince héritier saoudien Mohammed ben Salmane laisse beaucoup à désirer, plus de dix ans après son accession au pouvoir, écrit “Arab Digest”.",
-    "categories": [
-      "Arabie saoudite"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Dans les banlieues californiennes, il faut désormais cohabiter avec les ours",
-    "lien": "https://www.courrierinternational.com/article/animaux-dans-les-banlieues-californiennes-les-ours-prennent-leurs-aises-les-humains-doivent-faire-avec_273946",
-    "date": "2026-11-14",
-    "resume": "Les ours noirs de Californie étendent leur territoire jusqu’aux abords des villes, s’introduisant dans les jardins, les maisons et les piscines. Pour les habitants, partagés entre l’effroi et l’enchantement, il faut trouver des moyens de s’adapter. Ce n’est pas gagné, raconte “The New York Times”.",
-    "categories": [
-      "Animaux"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Conseil de l'UE",
-    "titre": "ISRAEL/PALESTINE: Statement by the High Representative on behalf of the European Union on the humanitarian developments in Gaza",
-    "lien": "https://www.consilium.europa.eu/fr/press/press-releases/2026/11/14/statement/",
-    "date": "2026-11-14",
-    "resume": "The High Representative issued a statement on behalf of the European Union on the humanitarian developments in Gaza.",
-    "categories": [
-      "Moyen‑Orient et Afrique du Nord"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Avec ses 72 milliards de dollars de budget militaire, pourquoi l’Arabie saoudite ne parvient-elle pas à prendre le dessus sur les Houthis du Yémen ?",
-    "lien": "https://www.challenges.fr/monde/avec-ses-72-milliards-de-dollars-de-budget-militaire-pourquoi-larabie-saoudite-ne-parvient-elle-pas-a-prendre-le-dessus-sur-les-houthis-du-yemen_646958",
-    "date": "2026-11-14",
-    "resume": "Forces fragmentées et démotivées, compétences insuffisantes… Malgré un arsenal sophistiqué et un budget de 72 milliards de dollars consacré à la défense, Riyad est à la peine face aux frappes des Houthis.",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« À ma mort, la moitié de ma fortune sera reversée à ma fondation » : Frédéric Jousset, le milliardaire qui a décidé de consacrer sa vie à rendre l’art accessible à tous",
-    "lien": "https://www.challenges.fr/fortunes/a-ma-mort-la-moitie-de-ma-fortune-sera-reversee-a-ma-fondation-frederic-jousset-le-milliardaire-qui-a-decide-de-consacrer-sa-vie-a-rendre-lart-accessible-a-tous_646972",
-    "date": "2026-11-14",
-    "resume": "À la tête de sa fondation Art Explora, l’ancien dirigeant de Webhelp, Frédéric Jousset, fait de la diffusion des œuvres une action d’utilité publique. Une ambition autant qu’une passion. Rencontre.",
-    "categories": [
-      "Fortunes"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Un système de contrôle obsolète, 50 milliards de dollars requis « d’urgence » : Les causes de la panne aérienne générale aux États-Unis",
-    "lien": "https://www.challenges.fr/entreprise/transports/un-systeme-de-controle-obsolete-50-milliards-de-dollars-requis-durgence-les-causes-de-la-panne-aerienne-generale-aux-etats-unis_646985",
-    "date": "2026-11-14",
-    "resume": "La suspension de tous les décollages aux États-Unis pendant plusieurs heures vendredi n’est pas due à une cyberattaque d’après les autorités, mais à des « problèmes de communication » affectant le système de contrôle aérien, obsolète et sous-financé.",
-    "categories": [
-      "Transports"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Un énorme marché » grâce à « un public potentiel au-dessus de 600 millions de personnes » : les dessous de la première édition de l'Eurovision en Asie",
-    "lien": "https://www.challenges.fr/entreprise/medias/un-enorme-marche-grace-a-un-public-potentiel-au-dessus-de-600-millions-de-personnes-les-dessous-de-la-premiere-edition-de-leurovision-en-asie_646983",
-    "date": "2026-11-14",
-    "resume": "La première édition de l'Eurovision Asie, dérivé du concours de la chanson européen, se tient samedi soir à Bangkok en Thaïlande. Au-delà des onze pays participants, les organisateurs espèrent en convaincre davantage et en faire un événement annuel.",
-    "categories": [
-      "Médias"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Les bornes de recharge au banc d’essai : badges, abonnements, heures creuses… comment faire baisser la facture et éviter les mauvaises surprises",
-    "lien": "https://www.challenges.fr/automobile/les-bornes-de-recharge-au-banc-dessai-badges-abonnements-heures-creuses-comment-faire-baisser-la-facture-et-eviter-les-mauvaises-surprises_646979",
-    "date": "2026-11-14",
-    "resume": "La voiture électrique décolle en France depuis un an, dépassant même 40 % des ventes neuves. Autant d’utilisateurs à rassurer pour « faire le plein » de leurs batteries. Fiabilité, prix, puissance, disponibilité : notre enquête sur le réseau.",
-    "categories": [
-      "Automobile"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Nouvelle Dacia Spring : que vaut la moins chère des voitures électriques face à sa cousine, la Renault Twingo E-Tech ?",
-    "lien": "https://www.challenges.fr/automobile/essais/nouvelle-dacia-spring-que-vaut-la-moins-chere-des-voitures-electriques-face-a-sa-cousine-la-renault-twingo-e-tech_646957",
-    "date": "2026-11-14",
-    "resume": "ESSAI – Après une première génération à succès, la Dacia Spring revient mais cette fois basée sur la nouvelle Renault Twingo E-Tech. Ses prestations font un bond considérable à tous les chapitres. Et sa production en Europe lui permet de profiter à nouveau d’aides à l’achat, pour faire baisser son prix déjà inférieur à celui de sa cousine !",
-    "categories": [
-      "Essais"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Investir dans l’immobilier solidaire : ces placements accessibles dès 100 euros qui permettent de réduire ses impôts tout en soutenant des projets utiles",
-    "lien": "https://www.challenges.fr/argent-et-placements/investir-dans-limmobilier-solidaire-ces-placements-accessibles-des-100-euros-qui-permettent-de-reduire-ses-impots-tout-en-soutenant-des-projets-utiles_646757",
-    "date": "2026-11-14",
-    "resume": "PLACEMENTS RESPONSABLES (6/8) - Ces structures solidaires permettent de donner du sens à un portefeuille, mais les rendements sont faibles. Même si l’avantage fiscal est loin d’être négligeable.",
-    "categories": [
-      "Argent et Placements"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Cryptomonnaies : après le piratage spectaculaire de Binance, comment continuer à investir dans le bitcoin et l’Ethereum sans exposer son épargne aux cyberattaques",
-    "lien": "https://www.challenges.fr/argent-et-placements/cryptomonnaies-apres-le-piratage-spectaculaire-de-binance-comment-continuer-a-investir-dans-le-bitcoin-et-lethereum-sans-exposer-son-epargne-aux-cyberattaques_646964",
-    "date": "2026-11-14",
-    "resume": "Après l’attaque géante de Binance, les épargnants s’interrogent sur la protection de leur portefeuille virtuel. Nos conseils pour éviter les sueurs froides.",
-    "categories": [
-      "Argent et Placements"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "Le faux pas de Richemont clôt une saison des résultats mitigée dans le secteur du luxe",
-    "lien": "https://www.agefi.fr/news/entreprises/le-faux-pas-de-richemont-clot-une-saison-des-resultats-mitigee-dans-le-secteur-du-luxe",
-    "date": "2026-11-14",
-    "resume": "Le joaillier suisse a été sanctionné en Bourse malgré de bons résultats, illustrant la frilosité des investisseurs vis-à-vis d'un secteur qui reste pénalisé par la faible demande en Chine.",
-    "categories": [
-      "Entreprises"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "«A court terme, les baisses de valorisation de la tech créent des opportunités»",
-    "lien": "https://www.agefi.fr/news/economie-marches/a-court-terme-les-baisses-de-valorisation-de-la-tech-creent-des-opportunites",
-    "date": "2026-11-14",
-    "resume": "Wilfrid Galand, directeur stratégie chez Montpensier Arbevel",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "L’action de groupe contre Nvidia attend ses investisseurs institutionnels",
-    "lien": "https://www.agefi.fr/investisseurs-institutionnels/actualites/laction-de-groupe-contre-nvidia-attend-ses-investisseurs-institutionnels",
-    "date": "2026-11-14",
-    "resume": "Les gros investisseurs qui ont acheté des actions Nvidia, dont le fonds souverain norvégien et d’autres investisseurs institutionnels, peuvent briguer jusqu’au 8 janvier la place de plaignant principal dans l’action de groupe visant la société.",
-    "categories": [
-      "Actualités"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "CNRS|Le Journal",
-    "titre": "La biodiversité face aux canicules marines",
-    "lien": "https://lejournal.cnrs.fr/videos/la-biodiversite-face-aux-canicules-marines",
-    "date": "2026-11-14",
-    "resume": "Les canicules frappent aussi mers et océans. À l’été 2026, avec la succession de vagues de chaleur, les températures des eaux ont battu des records dans le monde. La biodiversité marine peut-elle s’adapter à ces nouvelles conditions… qui ont aussi des conséquences à terre ?",
-    "categories": [
-      "Vivant, Terre"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Rocket Lab : face à une bombe à retardement",
-    "lien": "https://air-cosmos.latribune.fr/article/espace/285642159336914/rocket-lab-face-a-une-bombe-a-retardement",
-    "date": "2026-11-14",
-    "resume": "100 vols Electron réalisés, 100 autres à venir, et toujours pas rentable. Les indicateurs financiers de Rocket Lab s'éclaircissent trimestre après trimestre, tout en restant dans le rouge. Les dernières ventes fournissent une unique occasion de se refaire, sauf que Rocket Lab marche sur les œufs avec la défense.",
-    "categories": [
-      "Air & Cosmos Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "États-Unis : confrontée à l’obsolescence de son matériel, la FAA annule 6 000 vols",
-    "lien": "https://air-cosmos.latribune.fr/article/aviation-civile/aeroports-et-controle-aerien/22319448149436/etats-unis-confrontee-a-l-obsolescence-de-son-materiel-la-faa-annule-6-000-vols",
-    "date": "2026-11-14",
-    "resume": "Des milliers d'avions et des centaines de milliers de passagers se sont retrouvés cloués au sol ou obliger de se poser au plus vite après une panne rencontrée dans les centres de contrôle d'approche terminale américains. L'administration Trump a tancé l'âge des équipements comme raison première de ce chaos.",
-    "categories": [
-      "Air & Cosmos"
-    ]
-  },
-  {
-    "categorie": "institutions",
-    "source": "Sénat|Textes",
-    "titre": "Projet de loi de finances de fin de gestion pour 2026 - texte N° 172",
-    "lien": "http://www.senat.fr/leg/pjl26-172.html",
-    "date": "2026-11-14",
-    "resume": "Projet de loi de finances de fin de gestion pour 2026 : texte N° 172 transmis au Sénat le 13 novembre 2026",
-    "categories": [
-      "projet de loi"
     ]
   }
 ]
