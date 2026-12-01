@@ -1,21 +1,10 @@
 {
-  "mis_a_jour": "2026-11-30T05:06:16",
+  "mis_a_jour": "2026-12-01T12:41:22",
   "date_cible": "2026-11-26",
-  "date_recherche_initiale": "2026-11-29",
+  "date_recherche_initiale": "2026-11-30",
   "total": 14,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
-    {
-      "id": "6b08099e6c2e1778122a7bd9",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-16.239",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié au Rapport - Publié aux Lettres de chambre",
-      "sommaire": "Il résulte de l'article 10 de la loi n°71-1130 du 31 décembre 1971 que si l'honoraire de résultat ne peut être réclamé que lorsqu'il a été mis fin à l'instance par un acte ou une décision juridictionnelle irrévocable, une convention d'honoraires peut prévoir les modalités de la rémunération de l'avocat en cas de dessaisissement. Toutefois, l'honoraire de résultat ne peut être perçu en cas de dessaisissement que si la décision irrévocable intervient au terme de la mission de l'avocat initialement prévue par les parties. Lorsque l'avocat n'a été mandaté que pour une instance et que sa mission a pris fin avant l'obtention d'un acte ou d'une décision juridictionnelle irrévocable, il ne peut prét",
-      "url": "https://www.courdecassation.fr/decision/6b08099e6c2e1778122a7bd9"
-    },
     {
       "id": "6b08097a6c2e1778122a7a11",
       "date": "2026-11-26",
@@ -61,15 +50,15 @@
       "url": "https://www.courdecassation.fr/decision/6b08097e6c2e1778122a7a45"
     },
     {
-      "id": "6b0809926c2e1778122a7b4e",
+      "id": "6b08099e6c2e1778122a7bd9",
       "date": "2026-11-26",
       "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-19.730",
+      "formation": "Formation de section",
+      "numero": "24-16.239",
       "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Selon l'article 4 du code civil, le juge ne peut refuser de juger sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi. Il résulte de l'article L. 213-6 du code de l'organisation judiciaire que le juge de l'exécution ne peut être saisi de difficultés relatives à un titre exécutoire qu'à l'occasion d'une mesure d'exécution forcée entreprise sur le fondement de ce titre. Doit, dès lors, être censuré l'arrêt qui, en présence d'un plafond de garantie, suspend le paiement des sommes dont un assureur est redevable, et dit qu'il appartiendra aux parties intéressées de saisir le juge de l'exécution qui statuera sur cette suspension, alors qu'il appartenait à la cour d'appel statua",
-      "url": "https://www.courdecassation.fr/decision/6b0809926c2e1778122a7b4e"
+      "publication": "Publié au Bulletin - Publié au Rapport - Publié aux Lettres de chambre",
+      "sommaire": "Il résulte de l'article 10 de la loi n° 71-1130 du 31 décembre 1971 que si l'honoraire de résultat ne peut être réclamé que lorsqu'il a été mis fin à l'instance par un acte ou une décision juridictionnelle irrévocable, une convention d'honoraires peut prévoir les modalités de la rémunération de l'avocat en cas de dessaisissement. Toutefois, l'honoraire de résultat ne peut être perçu en cas de dessaisissement que si la décision irrévocable intervient au terme de la mission de l'avocat initialement prévue par les parties. Lorsque l'avocat n'a été mandaté que pour une instance et que sa mission a pris fin avant l'obtention d'un acte ou d'une décision juridictionnelle irrévocable, il ne peut pré",
+      "url": "https://www.courdecassation.fr/decision/6b08099e6c2e1778122a7bd9"
     },
     {
       "id": "6b08098f6c2e1778122a7b21",
@@ -105,6 +94,17 @@
       "url": "https://www.courdecassation.fr/decision/6b08096e6c2e1778122a794d"
     },
     {
+      "id": "6b0809926c2e1778122a7b4e",
+      "date": "2026-11-26",
+      "chambre": "Deuxième chambre civile",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "24-19.730",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
+      "sommaire": "Selon l'article 4 du code civil, le juge ne peut refuser de juger sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi. Il résulte de l'article L. 213-6 du code de l'organisation judiciaire que le juge de l'exécution ne peut être saisi de difficultés relatives à un titre exécutoire qu'à l'occasion d'une mesure d'exécution forcée entreprise sur le fondement de ce titre. Doit, dès lors, être censuré l'arrêt qui, en présence d'un plafond de garantie, suspend le paiement des sommes dont un assureur est redevable, et dit qu'il appartiendra aux parties intéressées de saisir le juge de l'exécution qui statuera sur cette suspension, alors qu'il appartenait à la cour d'appel statua",
+      "url": "https://www.courdecassation.fr/decision/6b0809926c2e1778122a7b4e"
+    },
+    {
       "id": "6b0809976c2e1778122a7b8f",
       "date": "2026-11-26",
       "chambre": "Deuxième chambre civile",
@@ -127,17 +127,6 @@
       "url": "https://www.courdecassation.fr/decision/6b08098b6c2e1778122a7afd"
     },
     {
-      "id": "6b0809886c2e1778122a7ab2",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "25-15.634",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Il résulte de l'article 10 de la loi n° 71-1130 du 31 décembre 1971 que si l'honoraire de résultat ne peut être réclamé que lorsqu'il a été mis fin à l'instance par un acte ou une décision juridictionnelle irrévocable, une convention d'honoraires peut prévoir les modalités de la rémunération de l'avocat en cas de dessaisissement. Toutefois, l'honoraire de résultat ne peut être perçu en cas de dessaisissement que si la décision irrévocable intervient au terme de la mission de l'avocat initialement prévue par les parties. Méconnaît, dès lors, ce texte l'ordonnance qui accorde un honoraire de résultat à un avocat en considération de condamnations prononcées par un jugement alors que cette décis",
-      "url": "https://www.courdecassation.fr/decision/6b0809886c2e1778122a7ab2"
-    },
-    {
       "id": "6b0809816c2e1778122a7a5a",
       "date": "2026-11-26",
       "chambre": "Deuxième chambre civile",
@@ -158,6 +147,17 @@
       "publication": "Publié au Bulletin - Publié au Rapport - Publié aux Lettres de chambre",
       "sommaire": "",
       "url": "https://www.courdecassation.fr/decision/6b08099b6c2e1778122a7bbd"
+    },
+    {
+      "id": "6b0809886c2e1778122a7ab2",
+      "date": "2026-11-26",
+      "chambre": "Deuxième chambre civile",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "25-15.634",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
+      "sommaire": "Il résulte de l'article 10 de la loi n° 71-1130 du 31 décembre 1971 que si l'honoraire de résultat ne peut être réclamé que lorsqu'il a été mis fin à l'instance par un acte ou une décision juridictionnelle irrévocable, une convention d'honoraires peut prévoir les modalités de la rémunération de l'avocat en cas de dessaisissement. Toutefois, l'honoraire de résultat ne peut être perçu en cas de dessaisissement que si la décision irrévocable intervient au terme de la mission de l'avocat initialement prévue par les parties. Méconnaît, dès lors, ce texte l'ordonnance qui accorde un honoraire de résultat à un avocat en considération de condamnations prononcées par un jugement alors que cette décis",
+      "url": "https://www.courdecassation.fr/decision/6b0809886c2e1778122a7ab2"
     }
   ]
 }
