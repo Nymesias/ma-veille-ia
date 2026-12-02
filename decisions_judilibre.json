@@ -1,163 +1,31 @@
 {
-  "mis_a_jour": "2026-12-01T12:41:22",
-  "date_cible": "2026-11-26",
-  "date_recherche_initiale": "2026-11-30",
-  "total": 14,
+  "mis_a_jour": "2026-12-02T19:07:28",
+  "date_cible": "2026-12-01",
+  "date_recherche_initiale": "2026-12-01",
+  "total": 2,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
     {
-      "id": "6b08097a6c2e1778122a7a11",
-      "date": "2026-11-26",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "25-11.337",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "En présence d'une clause définissant le préjudice immatériel comme étant tout préjudice pécuniaire résultant de la privation de jouissance d'un droit, de l'interruption d'un service rendu par un bien ou de la perte d'un bénéfice, la garantie facultative souscrite par le constructeur ne couvre pas tout dommage immatériel susceptible d'une réparation pécuniaire, mais les seuls préjudices se manifestant par une perte financière",
-      "url": "https://www.courdecassation.fr/decision/6b08097a6c2e1778122a7a11"
-    },
-    {
-      "id": "6b0809766c2e1778122a79b0",
-      "date": "2026-11-26",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-20.767",
+      "id": "6b0ed5ff6c2e1778126b6ac5",
+      "date": "2026-12-01",
+      "chambre": "Chambre criminelle",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "24-87.111",
       "solution": "Rejet",
       "publication": "Publié au Bulletin",
-      "sommaire": "L'article L. 480-14 du code de l'urbanisme, dans sa rédaction issue de la loi n° 2010-788 du 12 juillet 2010, qui sanctionne l'absence originaire de droit à construire du propriétaire en l'état de la réglementation d'urbanisme, est immédiatement applicable à toute construction ou installation, même achevée antérieurement à la date d'entrée en vigueur de ce texte, sous la seule réserve que l'action soit engagée dans le délai de dix ans à compter de l'achèvement des travaux",
-      "url": "https://www.courdecassation.fr/decision/6b0809766c2e1778122a79b0"
+      "sommaire": "Selon l'article 6 du règlement (UE) n° 995/2010 du Parlement européen et du Conseil du 20 octobre 2010, le système de diligence raisonnée qui doit être mis en place par tout opérateur commercialisant du bois sur le marché européen permet, d'une part, l'accès aux informations sur la chaîne d'approvisionnement, notamment, la traçabilité du produit importé, d'autre part, l'évaluation du risque d'origine illégale de celui-ci, et prévoit, en cas d'existence d'un tel risque non négligeable, les procédures de réduction de ce risque. Le défaut d'identification de la chaîne des fournisseurs, préalable indispensable aux vérifications requises par le règlement susmentionné pour évaluer le risque de pro",
+      "url": "https://www.courdecassation.fr/decision/6b0ed5ff6c2e1778126b6ac5"
     },
     {
-      "id": "6b0809726c2e1778122a797b",
-      "date": "2026-11-26",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "25-11.574",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "S'agissant des installations classées pour la protection de l'environnement ayant cessé leur activité avant la date d'entrée en vigueur de la loi n° 2003-699 du 30 juillet 2003, l'obligation de remise en état du site pesant sur le dernier exploitant pour que ne s'y manifeste aucun des dangers ou inconvénients mentionnés à l'article 1er de la loi n° 76-663 du 19 juillet 1976 doit s'apprécier au regard d'un usage futur du site comparable à celui de la dernière période d'exploitation de l'installation mise à l'arrêt",
-      "url": "https://www.courdecassation.fr/decision/6b0809726c2e1778122a797b"
-    },
-    {
-      "id": "6b08097e6c2e1778122a7a45",
-      "date": "2026-11-26",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-20.387",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "La dérogation au principe de la date unique d'ouverture du chantier applicable à l'ensemble de l'opération de construction, prévue aux clauses-types applicables aux contrats d'assurance de responsabilité, annexées à l'article A. 243-1 du code des assurances, dans sa rédaction issue de l'arrêté du 19 novembre 2009, n'est ouverte qu'aux entreprises qui ont été créées postérieurement, selon le cas, à la date de la déclaration d'ouverture de chantier ou à la date du premier ordre de service ou, à défaut, à la date effective de commencement des travaux. Elle ne l'est donc pas aux entreprises qui, exerçant leur activité à la date unique d'ouverture du chantier, auraient déclaré à leur assureur, en",
-      "url": "https://www.courdecassation.fr/decision/6b08097e6c2e1778122a7a45"
-    },
-    {
-      "id": "6b08099e6c2e1778122a7bd9",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-16.239",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié au Rapport - Publié aux Lettres de chambre",
-      "sommaire": "Il résulte de l'article 10 de la loi n° 71-1130 du 31 décembre 1971 que si l'honoraire de résultat ne peut être réclamé que lorsqu'il a été mis fin à l'instance par un acte ou une décision juridictionnelle irrévocable, une convention d'honoraires peut prévoir les modalités de la rémunération de l'avocat en cas de dessaisissement. Toutefois, l'honoraire de résultat ne peut être perçu en cas de dessaisissement que si la décision irrévocable intervient au terme de la mission de l'avocat initialement prévue par les parties. Lorsque l'avocat n'a été mandaté que pour une instance et que sa mission a pris fin avant l'obtention d'un acte ou d'une décision juridictionnelle irrévocable, il ne peut pré",
-      "url": "https://www.courdecassation.fr/decision/6b08099e6c2e1778122a7bd9"
-    },
-    {
-      "id": "6b08098f6c2e1778122a7b21",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
+      "id": "6b0ed6036c2e1778126b6ae4",
+      "date": "2026-12-01",
+      "chambre": "Chambre criminelle",
       "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "25-10.845",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b08098f6c2e1778122a7b21"
-    },
-    {
-      "id": "6b0809856c2e1778122a7a7e",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-19.633",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Lorsque le client de l'avocat revendique la qualité de consommateur, il appartient au juge de l'honoraire, dans une situation comportant un conflit de lois, d'abord, de déterminer, en application des articles 3, § 1, et 6, §§ 1, 2 et 3, du règlement (CE) n° 593/2008 du Parlement européen et du Conseil du 17 juin 2008 sur la loi applicable aux obligations contractuelles (Rome I), la loi applicable au contrat ou à une partie de celui-ci, et, en conséquence, de rechercher si le client de l'avocat a conclu le contrat en qualité de consommateur ou de professionnel au sens de ces textes, ensuite, de statuer, au regard de la loi applicable, sur la prescription de l'action soulevée par le client",
-      "url": "https://www.courdecassation.fr/decision/6b0809856c2e1778122a7a7e"
-    },
-    {
-      "id": "6b08096e6c2e1778122a794d",
-      "date": "2026-11-26",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "25-10.938",
+      "numero": "24-84.616",
       "solution": "Rejet",
       "publication": "Publié au Bulletin",
-      "sommaire": "Il résulte de l'article L. 213-11 du code de l'urbanisme que le droit de priorité des anciens propriétaires d'un bien préempté, qui impose au titulaire du droit de préemption, qui décide d'utiliser ou d'aliéner le bien préempté depuis moins de cinq ans pour d'autres objets que ceux mentionnés à l'article L. 210-1 du même code, de leur proposer l'acquisition de ce bien en priorité, ne leur est pas ouvert en cas de défaut d'affectation du bien préempté au projet ayant justifié l'exercice du droit de préemption, s'il n'est est résulté, dans les cinq ans, aucune utilisation à un objet autre que ceux mentionnés au second de ces textes",
-      "url": "https://www.courdecassation.fr/decision/6b08096e6c2e1778122a794d"
-    },
-    {
-      "id": "6b0809926c2e1778122a7b4e",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-19.730",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Selon l'article 4 du code civil, le juge ne peut refuser de juger sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi. Il résulte de l'article L. 213-6 du code de l'organisation judiciaire que le juge de l'exécution ne peut être saisi de difficultés relatives à un titre exécutoire qu'à l'occasion d'une mesure d'exécution forcée entreprise sur le fondement de ce titre. Doit, dès lors, être censuré l'arrêt qui, en présence d'un plafond de garantie, suspend le paiement des sommes dont un assureur est redevable, et dit qu'il appartiendra aux parties intéressées de saisir le juge de l'exécution qui statuera sur cette suspension, alors qu'il appartenait à la cour d'appel statua",
-      "url": "https://www.courdecassation.fr/decision/6b0809926c2e1778122a7b4e"
-    },
-    {
-      "id": "6b0809976c2e1778122a7b8f",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-15.597",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b0809976c2e1778122a7b8f"
-    },
-    {
-      "id": "6b08098b6c2e1778122a7afd",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "25-13.140",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b08098b6c2e1778122a7afd"
-    },
-    {
-      "id": "6b0809816c2e1778122a7a5a",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "25-10.646",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b0809816c2e1778122a7a5a"
-    },
-    {
-      "id": "6b08099b6c2e1778122a7bbd",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-19.493",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié au Rapport - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b08099b6c2e1778122a7bbd"
-    },
-    {
-      "id": "6b0809886c2e1778122a7ab2",
-      "date": "2026-11-26",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "25-15.634",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Il résulte de l'article 10 de la loi n° 71-1130 du 31 décembre 1971 que si l'honoraire de résultat ne peut être réclamé que lorsqu'il a été mis fin à l'instance par un acte ou une décision juridictionnelle irrévocable, une convention d'honoraires peut prévoir les modalités de la rémunération de l'avocat en cas de dessaisissement. Toutefois, l'honoraire de résultat ne peut être perçu en cas de dessaisissement que si la décision irrévocable intervient au terme de la mission de l'avocat initialement prévue par les parties. Méconnaît, dès lors, ce texte l'ordonnance qui accorde un honoraire de résultat à un avocat en considération de condamnations prononcées par un jugement alors que cette décis",
-      "url": "https://www.courdecassation.fr/decision/6b0809886c2e1778122a7ab2"
+      "sommaire": "Selon l'article 6 du règlement (UE) n° 995/2010 du Parlement européen et du Conseil du 20 octobre 2010, le système de diligence raisonnée (SDR) qui doit être mis en place par tout opérateur commercialisant du bois sur le marché européen permet, d'une part, l'accès aux informations sur la chaîne d'approvisionnement, notamment, la traçabilité du produit importé, d'autre part, l'évaluation du risque d'origine illégale de celui-ci, et prévoit, en cas d'existence d'un tel risque non négligeable, les procédures de réduction de ce risque. La liste des critères pertinents en matière d'évaluation du risque qui figure à l'article 6.1, b), du règlement susvisé, introduite par l'adverbe \"notamment\", n'e",
+      "url": "https://www.courdecassation.fr/decision/6b0ed6036c2e1778126b6ae4"
     }
   ]
 }
