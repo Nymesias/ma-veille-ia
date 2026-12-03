@@ -1,31 +1,130 @@
 {
-  "mis_a_jour": "2026-12-02T19:07:28",
-  "date_cible": "2026-12-01",
-  "date_recherche_initiale": "2026-12-01",
-  "total": 2,
+  "mis_a_jour": "2026-12-03T23:03:40",
+  "date_cible": "2026-12-02",
+  "date_recherche_initiale": "2026-12-02",
+  "total": 11,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
     {
-      "id": "6b0ed5ff6c2e1778126b6ac5",
-      "date": "2026-12-01",
-      "chambre": "Chambre criminelle",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-87.111",
+      "id": "6b0ff2976c2e1778127538cf",
+      "date": "2026-12-02",
+      "chambre": "Première chambre civile",
+      "formation": "Formation de section",
+      "numero": "25-15.990",
       "solution": "Rejet",
       "publication": "Publié au Bulletin",
-      "sommaire": "Selon l'article 6 du règlement (UE) n° 995/2010 du Parlement européen et du Conseil du 20 octobre 2010, le système de diligence raisonnée qui doit être mis en place par tout opérateur commercialisant du bois sur le marché européen permet, d'une part, l'accès aux informations sur la chaîne d'approvisionnement, notamment, la traçabilité du produit importé, d'autre part, l'évaluation du risque d'origine illégale de celui-ci, et prévoit, en cas d'existence d'un tel risque non négligeable, les procédures de réduction de ce risque. Le défaut d'identification de la chaîne des fournisseurs, préalable indispensable aux vérifications requises par le règlement susmentionné pour évaluer le risque de pro",
-      "url": "https://www.courdecassation.fr/decision/6b0ed5ff6c2e1778126b6ac5"
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2976c2e1778127538cf"
     },
     {
-      "id": "6b0ed6036c2e1778126b6ae4",
-      "date": "2026-12-01",
-      "chambre": "Chambre criminelle",
+      "id": "6b0ff2906c2e1778127537b9",
+      "date": "2026-12-02",
+      "chambre": "Première chambre civile",
       "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-84.616",
+      "numero": "25-18.352",
+      "solution": "Rejet",
+      "publication": "",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2906c2e1778127537b9"
+    },
+    {
+      "id": "6b0ff28c6c2e177812753719",
+      "date": "2026-12-02",
+      "chambre": "Première chambre civile",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "25-20.878",
+      "solution": "Cassation",
+      "publication": "",
+      "sommaire": "Il se déduit des articles L. 733-10, alinéa 1er, L. 733-12, alinéa 1er, et R. 733-9 du CESEDA, que l'autorité administrative est recevable à former appel d'une décision du magistrat du siège du tribunal judiciaire rejetant sa demande d'autorisation de visite du domicile d'un étranger",
+      "url": "https://www.courdecassation.fr/decision/6b0ff28c6c2e177812753719"
+    },
+    {
+      "id": "6b0ff2816c2e17781275351f",
+      "date": "2026-12-02",
+      "chambre": "Chambre commerciale financière et économique",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "25-13.878",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2816c2e17781275351f"
+    },
+    {
+      "id": "6b0ff2786c2e17781275332b",
+      "date": "2026-12-02",
+      "chambre": "Chambre commerciale financière et économique",
+      "formation": "Formation de section",
+      "numero": "25-17.587",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2786c2e17781275332b"
+    },
+    {
+      "id": "6b0ff29a6c2e17781275395a",
+      "date": "2026-12-02",
+      "chambre": "Première chambre civile",
+      "formation": "Formation de section",
+      "numero": "24-17.942",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff29a6c2e17781275395a"
+    },
+    {
+      "id": "6b0ff2856c2e1778127535d4",
+      "date": "2026-12-02",
+      "chambre": "Chambre commerciale financière et économique",
+      "formation": "Formation de section",
+      "numero": "25-13.181",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2856c2e1778127535d4"
+    },
+    {
+      "id": "6b0ff2746c2e17781275328a",
+      "date": "2026-12-02",
+      "chambre": "Chambre commerciale financière et économique",
+      "formation": "Formation de section",
+      "numero": "26-70.014",
+      "solution": "Avis",
+      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2746c2e17781275328a"
+    },
+    {
+      "id": "6b0ff2896c2e177812753678",
+      "date": "2026-12-02",
+      "chambre": "Chambre commerciale financière et économique",
+      "formation": "Formation de section",
+      "numero": "24-18.625",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
+      "sommaire": "N'est pas recevable l'action en responsabilité du fait des produits défectueux dirigée contre une société qui n'a pas la qualité de producteur au sens de l'article 1245-5 du code civil. A la lumière de l'article 3, paragraphe 1, de la directive 85/374/CEE du Conseil, du 25 juillet 1985, relative au rapprochement des dispositions législatives réglementaires et administratives des États membres en matière de responsabilité du fait des produits défectueux, dont il assure la transposition en droit français, l'article 1245-5, alinéa 2, 1°, du code civil doit être interprété en ce sens que « se présente comme producteur », au sens de ce texte, la personne agissant à titre professionnel qui fournit",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2896c2e177812753678"
+    },
+    {
+      "id": "6b0ff27d6c2e17781275344a",
+      "date": "2026-12-02",
+      "chambre": "Chambre commerciale financière et économique",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "23-19.516",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff27d6c2e17781275344a"
+    },
+    {
+      "id": "6b0ff2936c2e177812753844",
+      "date": "2026-12-02",
+      "chambre": "Première chambre civile",
+      "formation": "Formation de section",
+      "numero": "25-16.510",
       "solution": "Rejet",
       "publication": "Publié au Bulletin",
-      "sommaire": "Selon l'article 6 du règlement (UE) n° 995/2010 du Parlement européen et du Conseil du 20 octobre 2010, le système de diligence raisonnée (SDR) qui doit être mis en place par tout opérateur commercialisant du bois sur le marché européen permet, d'une part, l'accès aux informations sur la chaîne d'approvisionnement, notamment, la traçabilité du produit importé, d'autre part, l'évaluation du risque d'origine illégale de celui-ci, et prévoit, en cas d'existence d'un tel risque non négligeable, les procédures de réduction de ce risque. La liste des critères pertinents en matière d'évaluation du risque qui figure à l'article 6.1, b), du règlement susvisé, introduite par l'adverbe \"notamment\", n'e",
-      "url": "https://www.courdecassation.fr/decision/6b0ed6036c2e1778126b6ae4"
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b0ff2936c2e177812753844"
     }
   ]
 }
