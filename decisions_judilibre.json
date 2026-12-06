@@ -1,7 +1,7 @@
 {
-  "mis_a_jour": "2026-12-05T05:12:35",
+  "mis_a_jour": "2026-12-06T04:49:02",
   "date_cible": "2026-12-03",
-  "date_recherche_initiale": "2026-12-04",
+  "date_recherche_initiale": "2026-12-05",
   "total": 11,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
@@ -26,6 +26,17 @@
       "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
       "sommaire": "",
       "url": "https://www.courdecassation.fr/decision/6b1141356c2e1778128220db"
+    },
+    {
+      "id": "6b1141246c2e177812821d1b",
+      "date": "2026-12-03",
+      "chambre": "Troisième chambre civile",
+      "formation": "Formation de section",
+      "numero": "25-11.369",
+      "solution": "Rejet",
+      "publication": "Publié au Bulletin",
+      "sommaire": "La conclusion d'un bail emphytéotique sur un fonds bénéficiant d'une servitude n'a pas pour effet de priver le propriétaire du fonds servant de son droit d'agir contre le propriétaire du fonds dominant en paiement des frais d'entretien de la servitude",
+      "url": "https://www.courdecassation.fr/decision/6b1141246c2e177812821d1b"
     },
     {
       "id": "6b1141466c2e17781282248f",
@@ -59,17 +70,6 @@
       "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
       "sommaire": "",
       "url": "https://www.courdecassation.fr/decision/6b11412e6c2e177812821f59"
-    },
-    {
-      "id": "6b1141246c2e177812821d1b",
-      "date": "2026-12-03",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "25-11.369",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin",
-      "sommaire": "La conclusion d'un bail emphytéotique sur un fonds bénéficiant d'une servitude n'a pas pour effet de priver le propriétaire du fonds servant de son droit d'agir contre le propriétaire du fonds dominant en paiement des frais d'entretien de la servitude",
-      "url": "https://www.courdecassation.fr/decision/6b1141246c2e177812821d1b"
     },
     {
       "id": "6b1141426c2e1778128223dc",

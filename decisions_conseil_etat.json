@@ -1,7 +1,7 @@
 {
-  "mis_a_jour": "2026-12-05T05:12:35",
-  "date_cible": "2026-12-03",
-  "total": 1,
+  "mis_a_jour": "2026-12-06T04:49:02",
+  "date_cible": "2026-12-04",
+  "total": 4,
   "source": "https://opendata.justice-administrative.fr/recherche",
   "juridiction": "toutes",
   "filtres": {
@@ -15,19 +15,64 @@
   },
   "decisions": [
     {
-      "id": "DCA_25LY01339_20261203.xml",
-      "date": "2026-12-03",
-      "numero": "25LY01339",
-      "juridiction": "COUR ADMINISTRATIVE D'APPEL DE LYON",
-      "formation": "2ème chambre - formation à 3",
+      "id": "DCE_517542_20261204.xml",
+      "date": "2026-12-04",
+      "numero": "517542",
+      "juridiction": "Section du Contentieux",
+      "formation": "5ème et 6ème chambres réunies",
       "type": "Décision",
-      "ecli": "",
-      "publication": "Code C+",
-      "code_publication": "C+",
-      "code_juridiction": "CAA69",
-      "mis_en_ligne": "2026-12-04",
+      "ecli": "ECLI:FR:CECHR:2026:517542.20261204",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-05",
       "resume": "",
-      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCA_25LY01339_20261203.xml_CAA69"
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_517542_20261204.xml_CE"
+    },
+    {
+      "id": "DCE_517076_20261204.xml",
+      "date": "2026-12-04",
+      "numero": "517076",
+      "juridiction": "Section du Contentieux",
+      "formation": "5ème et 6ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:517076.20261204",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-05",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_517076_20261204.xml_CE"
+    },
+    {
+      "id": "DCE_512058_20261204.xml",
+      "date": "2026-12-04",
+      "numero": "512058",
+      "juridiction": "Section du Contentieux",
+      "formation": "2ème et 7ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:512058.20261204",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-05",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_512058_20261204.xml_CE"
+    },
+    {
+      "id": "DCE_507406_20261204.xml",
+      "date": "2026-12-04",
+      "numero": "507406",
+      "juridiction": "Section du Contentieux",
+      "formation": "2ème et 7ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:507406.20261204",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-05",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_507406_20261204.xml_CE"
     }
   ]
 }

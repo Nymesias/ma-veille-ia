@@ -225,15 +225,6 @@
           ]
         },
         {
-          "t": "CELEX:62025CJ0728: Arrêt de la Cour (neuvième chambre) du 3 décembre 2026 — Commission européenne contre République française",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0728",
-          "d": "2026-12-03",
-          "r": "Manquement d’État – Environnement – Directive 2002/49/CE – Évaluation et gestion du bruit dans l’environnement – Grands axes routiers – Article 8, paragraphe 2 – Annexe V – Plans d’action inexistants – Article 10, paragraphe 2 – Annexe VI – Résumé des plans d’action – Non-communication à la Commission européenne dans les délais prévus — Affaire C-728/25",
-          "c": [
-            "6"
-          ]
-        },
-        {
           "t": "CELEX:62023CJ0770: Arrêt de la Cour (deuxième chambre) du 3 décembre 2026 — Commission européenne contre HB",
           "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62023CJ0770",
           "d": "2026-12-03",
@@ -247,6 +238,15 @@
           "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0149",
           "d": "2026-12-03",
           "r": "Renvoi préjudiciel – Attribution des créneaux horaires dans les aéroports de l’Union européenne – Aéroports coordonnés et aéroports à facilitation d’horaires – Exclusion des vols intégralement effectués selon les règles de vol à vue [Visual Flight Rules (VFR)] – Règlement (CEE) no 95/93 – Article 5, paragraphes 1 et 3 – Article 8, paragraphe 5 – Pouvoir d’adopter des lignes directrices locales dans les aéroports coordonnés – Règlement (CE) no 1008/2008 – Article 19, paragraphe 1 – Pouvoir d’adopter des règles nationales dans les aéroports coordonnés – Limitation du droit des États membres d’imposer des restrictions concernant l’utilisation d’aéroports à facilitation d’horaires aux vols VFR —",
+          "c": [
+            "6"
+          ]
+        },
+        {
+          "t": "CELEX:62025CJ0728: Arrêt de la Cour (neuvième chambre) du 3 décembre 2026 — Commission européenne contre République française",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0728",
+          "d": "2026-12-03",
+          "r": "Manquement d’État – Environnement – Directive 2002/49/CE – Évaluation et gestion du bruit dans l’environnement – Grands axes routiers – Article 8, paragraphe 2 – Annexe V – Plans d’action inexistants – Article 10, paragraphe 2 – Annexe VI – Résumé des plans d’action – Non-communication à la Commission européenne dans les délais prévus — Affaire C-728/25",
           "c": [
             "6"
           ]
@@ -1369,16 +1369,15 @@
       "nom_site": "Commission Européenne|Actualités",
       "articles": [
         {
-          "t": "Commission completes its review of inward processing suspension for raw cane sugar",
-          "l": "https://agriculture.ec.europa.eu/media/news/commission-completes-its-review-inward-processing-suspension-raw-cane-sugar-2026-11-27_fr",
-          "d": "2026-11-27",
-          "r": "The Commission will maintain the inward processing suspension for raw cane sugar, as market disturbance persists.",
+          "t": "Exploitez le vivier inexploité des talents seniors",
+          "l": "https://eures.europa.eu/tap-untapped-reservoir-older-talent-2026-12-04_fr",
+          "d": "2026-12-04",
+          "r": "Vous êtes confronté à des pénuries de main-d’œuvre? Ne cherchez pas plus loin: l’Europe regorge de talents expérimentés. Découvrez comment la reconversion professionnelle et la mobilité des travailleurs de plus de 55 ans peuvent résoudre votre crise de recrutement et stimuler l’innovation.",
           "c": [
-            "Direction générale de l’agriculture et du développement rural",
+            "Autorité européenne du travail",
+            "Direction générale de l’emploi, des affaires sociales et de l’inclusion",
             "Article d’actualité",
-            "sucre",
-            "marché agricole",
-            "échange agricole"
+            "mobilité de la main-d'œuvre"
           ]
         }
       ]
@@ -1433,303 +1432,61 @@
       "nom_site": "Le Revenu",
       "articles": [
         {
-          "t": "Clôture Wall Street : Nvidia et OpenAI inquiètent, le Nasdaq décroche de plus de 2%",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/wall-street-cloture-nasdaq-chute-nvidia-openai-emploi-americain",
-          "d": "2026-12-04",
-          "r": "Nvidia et les acteurs de l'IA pèsent sur les indices américains, tandis que les chiffres de l'emploi bouleversent les anticipations monétaires. DocuSign s'envole après ses résultats, alors qu'Ulta Beauty dépass…",
+          "t": "Immobilier : les acheteurs négocient désormais près de 5 % du prix de vente",
+          "l": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-les-acheteurs-negocient-desormais-pres-de-5-du-prix-de-vente",
+          "d": "2026-12-05",
+          "r": "Les acheteurs immobiliers négocient désormais en moyenne près de 5 % du prix de vente affiché. Cette marge de négociation représente une économie non négligeable pour les futurs propriétaires, dans un contexte…",
           "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
+            "Investir dans l'immobilier",
+            "Prix et tendances"
           ]
         },
         {
-          "t": "Clôture Paris : les inquiétudes sur l'IA pèsent sur le CAC 40, mais la semaine reste positive",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/cac40-cloture-paris-inquietudes-ia-derichebourg",
-          "d": "2026-12-04",
-          "r": "La Bourse de Paris termine la semaine dans le rouge, sans effacer ses gains récents. Derichebourg signe la meilleure progression grâce à ses performances annuelles et au doublement de son dividende, tandis que…",
+          "t": "Immobilier à Noisy-le-Sec : quels sont les prix pour acheter ou louer en novembre 2026 ?",
+          "l": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-a-noisy-le-sec-quels-sont-les-prix-pour-acheter-ou-louer-en-novembre-2026",
+          "d": "2026-12-05",
+          "r": "Le marché immobilier à Noisy-le-Sec affiche un prix moyen de 3 679 euros par mètre carré en novembre 2026. Les appartements enregistrent une hausse annuelle de 2,7 %, tandis que les maisons reculent de 3,7 %. L…",
           "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
+            "Investir dans l'immobilier",
+            "Prix et tendances"
           ]
         },
         {
-          "t": "États-Unis : les Oscars passent de Disney à YouTube",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/etats-unis-les-oscars-passent-de-disney-a-youtube",
-          "d": "2026-12-04",
-          "r": "Le passage des Oscars de Disney à YouTube se fera à un prix inférieur pour l'organisateur de la cérémonie. Malgré une réduction substantielle des droits de diffusion, l'Académie du cinéma américain espère compe…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Le droit préférentiel de souscription et les bons de souscription",
-          "l": "https://www.lerevenu.com/dossiers/bourse-pratique/le-droit-preferentiel-de-souscription-et-les-bons-de-souscription",
-          "d": "2026-12-04",
-          "r": "Des droits de souscription sont apparus sur votre compte ? Le Revenu explique ce que valent DPS et BSA, comment les vendre et ce qu'il faut décider vite.",
-          "c": [
-            "Les dossiers",
-            "Bourse pratique"
-          ]
-        },
-        {
-          "t": "Argent oublié : 9,71 milliards d’euros transférés à la Caisse des dépôts depuis 2017",
-          "l": "https://www.lerevenu.com/diversifier-placements/epargne-retraite/argent-oublie-9-71-milliards-d-euros-transferes-a-la-caisse-des-depots-depuis-2017",
-          "d": "2026-12-04",
-          "r": "Depuis 2017, 9,71 milliards d’euros issus de comptes bancaires inactifs et de contrats d’assurance-vie non réclamés ont été transférés à la Caisse des dépôts. Seulement 1,2 milliard d’euros a été restitué aux b…",
+          "t": "Assurance vie : dans quel délai devez-vous recevoir le capital après un décès ?",
+          "l": "https://www.lerevenu.com/diversifier-placements/assurance-vie/assurance-vie-dans-quel-delai-devez-vous-recevoir-le-capital-apres-un-deces",
+          "d": "2026-12-05",
+          "r": "Après le décès du souscripteur d’une assurance vie, les bénéficiaires disposent de protections légales concernant le versement du capital. L’assureur doit réclamer les justificatifs nécessaires sous quinze jour…",
           "c": [
             "Diversifier vos placements",
-            "Épargne retraite"
+            "Assurance vie"
           ]
         },
         {
-          "t": "BIC : la holding de la famille Bich acquiert 19,3 millions d'euros d'actions",
-          "l": "https://www.lerevenu.com/reussir-bourse/transactions-dirigeants/bic-la-holding-de-la-famille-bich-acquiert-19-3-millions-d-euros-d-actions",
-          "d": "2026-12-04",
-          "r": "La holding familiale acquiert 290 000 actions BIC pour 19,3 millions d'euros, selon un accord préalable.",
-          "c": [
-            "Réussir en Bourse",
-            "Transactions des dirigeants"
-          ]
-        },
-        {
-          "t": "Budget 2027 : David Amiel juge indispensable la réforme de l’abattement fiscal de 10 % des retraités",
-          "l": "https://www.lerevenu.com/diversifier-placements/epargne-retraite/budget-2027-david-amiel-juge-indispensable-la-reforme-de-l-abattement-fiscal-de-10-des-retraites",
-          "d": "2026-12-04",
-          "r": "Le ministre de l’Action et des Comptes publics, David Amiel, juge indispensable la réforme de l’abattement fiscal de 10 % dont bénéficient les retraités. Le gouvernement cherche à dégager des économies suppléme…",
-          "c": [
-            "Diversifier vos placements",
-            "Épargne retraite"
-          ]
-        },
-        {
-          "t": "Comment lire la cotation d'une action",
-          "l": "https://www.lerevenu.com/dossiers/bourse-pratique/comment-lire-la-cotation-d-une-action",
-          "d": "2026-12-04",
-          "r": "Dernier cours, variation, volume, ouverture, code ISIN : Le Revenu explique ligne par ligne comment lire la cotation d'une action et ses pièges.",
-          "c": [
-            "Les dossiers",
-            "Bourse pratique"
-          ]
-        },
-        {
-          "t": "Eurobio Scientific : le retrait obligatoire se précise à 26,55 euros",
-          "l": "https://www.lerevenu.com/reussir-bourse/coeur-operations/eurobio-scientific-le-retrait-obligatoire-se-precise-a-26-55-euros",
-          "d": "2026-12-04",
-          "r": "L'AMF valide le retrait de la cote d'Eurobio Scientific, à 26,55 euros par action pour les minoritaires.",
-          "c": [
-            "Réussir en Bourse",
-            "Au cœur des opérations"
-          ]
-        },
-        {
-          "t": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/l-ipo-d-anthropic-rapporte-60-millions-de-dollars-a-la-ville-new-york",
-          "d": "2026-12-04",
-          "r": "L'entrée en Bourse du spécialiste de l'intelligence artificielle a aussi profité aux finances publiques américaines. À New York, l'opération a déclenché une recette fiscale exceptionnelle, révélatrice du poids…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Croissance mondiale : l'OCDE relève ses prévisions à 3,2 % pour 2026",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/croissance-mondiale-l-ocde-releve-ses-previsions-a-3-2-pour-2026",
-          "d": "2026-12-04",
-          "r": "Malgré le choc énergétique et les tensions géopolitiques, l'économie mondiale résiste mieux qu'anticipé. L'OCDE améliore ses perspectives pour 2026 et 2027, tout en mettant en garde contre l'épuisement des marg…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Emploi aux États-Unis : 6 000 postes perdus en novembre, loin des 90 000 créations attendues",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/emploi-aux-etats-unis-6-000-postes-perdus-en-novembre-loin-des-90-000-creations-attendues-b7f3b9d1",
-          "d": "2026-12-04",
-          "r": "L’économie américaine a perdu 6 000 emplois en novembre 2026, selon le Bureau of Labor Statistics, alors que les économistes interrogés par FactSet en attendaient 90 000 créations. La Réserve fédérale américain…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Pétrole : le brut vénézuélien inonde le marché espagnol",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/petrole-le-brut-venezuelien-inonde-le-marche-espagnol",
-          "d": "2026-12-04",
-          "r": "Les importations espagnoles de pétrole en provenance du Venezuela ont atteint un niveau exceptionnel en 2026. Cette accélération illustre le retour progressif du pays sud-américain sur le marché international,…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "OpenAI : le géant de l'IA fait tousser les marchés",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/openai-le-geant-de-l-ia-fait-tousser-les-marches",
-          "d": "2026-12-04",
-          "r": "Un ralentissement des revenus du créateur de ChatGPT ravive les inquiétudes sur la rentabilité de l'intelligence artificielle. Les investisseurs sanctionnent plusieurs poids lourds technologiques et s'interroge…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "TSMC en Arizona : Trump lance une nouvelle étape de l'offensive américaine sur les puces",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/tsmc-en-arizona-trump-lance-une-nouvelle-etape-de-l-offensive-americaine-sur-les-puces",
-          "d": "2026-12-04",
-          "r": "Donald Trump se rend ce vendredi en Arizona pour marquer le lancement d'une nouvelle phase d'expansion du géant taïwanais TSMC. Un chantier stratégique pour Washington, qui veut réduire sa dépendance à l'Asie d…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Salon aéronautique de Zhuhai en Chine : avions furtifs et soldats robots au menu",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/salon-aeronautique-de-zhuhai-en-chine-avions-furtifs-et-soldats-robots-au-menu",
-          "d": "2026-12-04",
-          "r": "Pékin s'apprête à dévoiler ses dernières avancées dans l'aéronautique et la robotique militaire lors du salon de Zhuhai. Une vitrine destinée à démontrer ses ambitions technologiques et à renforcer son influenc…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Défense : six banques publiques mobilisent 500 millions € pour les infrastructures européennes",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/defense-six-banques-publiques-mobilisent-500-millions-pour-les-infrastructures-europeennes",
-          "d": "2026-12-04",
-          "r": "Six institutions financières européennes prévoient d'engager au moins 500 millions d'euros dans deux fonds spécialisés dans les infrastructures de sécurité et de défense. L'objectif est aussi d'attirer les capi…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Allemagne : le solaire et l'éolien font grimper la part du renouvelable",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/allemagne-le-solaire-et-l-eolien-font-grimper-la-part-du-renouvelable",
-          "d": "2026-12-04",
-          "r": "Les énergies renouvelables ont assuré 65,4 % de la production électrique allemande au troisième trimestre 2026, un niveau record pour cette période. La progression de l'éolien et du solaire contraste toutefois…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Petits réacteurs, grandes ambitions : Emmanuel Macron élargit le programme nucléaire",
-          "l": "https://www.lerevenu.com/actualite-economique/france/petits-reacteurs-grandes-ambitions-emmanuel-macron-elargit-le-programme-nucleaire",
-          "d": "2026-12-04",
-          "r": "Le programme France 2030 élargit son soutien aux réacteurs nucléaires de nouvelle génération. Trois projets supplémentaires viennent de franchir une étape de sélection, portant à cinq le nombre de technologies…",
-          "c": [
-            "Économie",
-            "France"
-          ]
-        },
-        {
-          "t": "Mi-séance Paris : le CAC 40 ralentit, mais s'apprête à signer une deuxième semaine de hausse",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/cac40-mi-seance-paris-deuxieme-semaine-hausse-derichebourg",
-          "d": "2026-12-04",
-          "r": "Derichebourg profite de résultats annuels en hausse et prévoit de doubler son dividende. Ramsay Santé rebondit après plusieurs séances difficiles, tandis que Thales poursuit sa progression hebdomadaire.",
-          "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
-          ]
-        },
-        {
-          "t": "Wall Street / IA : C3.ai a subi l'une des pires séances de son histoire",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/wall-street-ia-c3-ai-a-subi-l-une-des-pires-seances-de-son-histoire",
-          "d": "2026-12-04",
-          "r": "L'éditeur américain de logiciels d'intelligence artificielle a subi l'une des pires séances de son histoire en Bourse. Le retrait de ses prévisions annuelles et les incertitudes entourant son nouveau modèle com…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Eutelsat : 32 nouveaux satellites à partir du 6 décembre",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/eutelsat-32-nouveaux-satellites-a-partir-du-6-decembre",
-          "d": "2026-12-04",
-          "r": "L'opérateur européen prépare le lancement de 32 nouveaux satellites à partir du 6 décembre. Cette opération inaugure un vaste programme de renouvellement de sa constellation OneWeb, destiné à maintenir et à ren…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Engie fait ses premiers pas sur le marché brésilien du stockage par batteries",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/engie-fait-ses-premiers-pas-sur-le-marche-bresilien-du-stockage-par-batteries",
-          "d": "2026-12-04",
-          "r": "Le groupe français va développer deux installations de stockage d'électricité dans l'État de Bahia, pour une capacité totale proche de 370 MW. Une entrée stratégique sur un marché appelé à accompagner l'essor d…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Nvidia : Jensen Huang a perdu une partie de son aura sur la colline du Capitole",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/nvidia-jensen-huang-a-perdu-une-partie-de-son-aura-sur-la-colline-du-capitole",
-          "d": "2026-12-04",
-          "r": "Habitué aux honneurs dans la Silicon Valley et aux échanges privilégiés avec Donald Trump, Jensen Huang a vécu une audition particulièrement hostile à Washington. Les sénateurs des deux camps ont multiplié les…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Tesla et SpaceX : Elon Musk veut-il boucler la fusion avant Noël ?",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/tesla-et-spacex-elon-musk-veut-il-boucler-la-fusion-avant-noel",
-          "d": "2026-12-04",
-          "r": "Les deux entreprises du milliardaire américain accélèrent leurs discussions en vue d'un rapprochement historique. Un accord pourrait intervenir avant les fêtes de fin d'année, mais plusieurs questions financièr…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Europe : les marchés dans le rouge, les doutes sur l'IA refont surface",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/europe-les-marches-dans-le-rouge-les-doutes-sur-l-ia-refont-surface",
-          "d": "2026-12-04",
-          "r": "Les marchés européens ouvrent dans le rouge vendredi, pénalisés par le repli des valeurs technologiques. Les interrogations sur les perspectives commerciales d'OpenAI ravivent les inquiétudes autour de la renta…",
-          "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
-          ]
-        },
-        {
-          "t": "Vinted : la valorisation flambe, la rentabilité reste en retrait",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/vinted-la-valorisation-flambe-la-rentabilite-reste-en-retrait",
-          "d": "2026-12-04",
-          "r": "La plateforme lituanienne de seconde main discuterait d'une nouvelle levée de fonds susceptible de porter sa valorisation à 16 milliards d'euros. Une perspective qui illustre l'appétit des investisseurs pour le…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Publicités frauduleuses : Meta se retrouve une nouvelle fois dans le viseur de Bruxelles",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/publicites-frauduleuses-meta-se-retrouve-une-nouvelle-fois-dans-le-viseur-de-bruxelles",
-          "d": "2026-12-04",
-          "r": "La Commission européenne estime que le groupe de Mark Zuckerberg n'a pas suffisamment protégé les utilisateurs de ses deux réseaux sociaux contre les escroqueries publicitaires. En cause : des contrôles jugés i…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Quand les géants de la tech tirent la sonnette d'alarme",
-          "l": "https://www.lerevenu.com/diversifier-placements/placements-divers/geants-tech-cryptographie-post-quantique-securite-numerique",
-          "d": "2026-12-04",
-          "r": "Les progrès de l'intelligence artificielle et l'arrivée possible des ordinateurs quantiques soulèvent des questions sur la solidité des protections numériques actuelles. Les autorités américaines appellent tout…",
+          "t": "Bitcoin : voilà les grands gagnants de l'effondrement",
+          "l": "https://www.lerevenu.com/diversifier-placements/placements-divers/bitcoin-voila-les-grands-gagnants-de-l-effondrement",
+          "d": "2026-12-05",
+          "r": "La chute du bitcoin sous les 50 000 dollars a fait naître de nouvelles fortunes boursières. À Paris, Thales gagne près de 9 % sur la semaine. À Wall Street, les spécialistes de la cybersécurité enregistrent des…",
           "c": [
             "Diversifier vos placements",
             "Placements divers"
           ]
         },
         {
-          "t": "Wall Street : les craintes sur la cybersécurité secouent les marchés, les valeurs technologiques rebondissent",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/wall-street-cloture-cybersecurite-rebond-valeurs-technologiques",
-          "d": "2026-12-04",
-          "r": "Palo Alto Networks, CrowdStrike et Cloudflare signent de fortes hausses après un appel à accélérer l'adoption de la cryptographie post-quantique. Salesforce et Snowflake reculent malgré des résultats solides, t…",
+          "t": "La Bourse baisse, mais les actions montent",
+          "l": "https://www.lerevenu.com/reussir-bourse/la-bourse-baisse-mais-les-actions-montent",
+          "d": "2026-12-05",
+          "r": "Vendredi 4 décembre, le S&P 500 a perdu 1,47 % alors que 277 de ses valeurs progressaient, contre 223 en recul. Une séance qui révèle l'une des grandes anomalies des marchés financiers contemporains : les indic…",
           "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
+            "Réussir en Bourse"
+          ]
+        },
+        {
+          "t": "Bourse : Wall Street décroche, le monde rebondit",
+          "l": "https://www.lerevenu.com/reussir-bourse/bourse-wall-street-decroche-le-monde-rebondit",
+          "d": "2026-12-05",
+          "r": "Pendant des années, Wall Street a dicté le sens de la marche des marchés financiers mondiaux. La première semaine de décembre 2026 vient bousculer cette hiérarchie. Alors que les grands indices américains piéti…",
+          "c": [
+            "Réussir en Bourse"
           ]
         }
       ]
@@ -1738,273 +1495,75 @@
       "nom_site": "L'Agefi",
       "articles": [
         {
-          "t": "Cuivre et intelligence artificielle : une corrélation exagérée en 2026",
-          "l": "https://www.agefi.fr/investisseurs-institutionnels/actualites/cuivre-et-intelligence-artificielle-une-correlation-exageree-en-2026",
-          "d": "2026-12-04",
-          "r": "En 2026, les minières de cuivre ont évolué au rythme des valeurs de l'intelligence artificielle. Une corrélation spectaculaire, mais conjoncturelle plutôt que structurelle.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "Titrisation : ce que change Solvabilité II en 2027",
-          "l": "https://www.agefi.fr/investisseurs-institutionnels/actualites/titrisation-ce-que-change-solvabilite-ii-en-2027",
-          "d": "2026-12-04",
-          "r": "La réforme de 2027 réduit le coût en capital de certaines titrisations et ouvre de nouvelles perspectives aux assureurs européens.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "Le nouveau ministre des Finances au Brésil va devoir convaincre",
-          "l": "https://www.agefi.fr/news/economie-marches/le-nouveau-ministre-des-finances-au-bresil-va-devoir-convaincre",
-          "d": "2026-12-04",
-          "r": "Les investisseurs ont salué la nomination par Luiz Inacio Lula du banquier Luiz Carlos Trabuco. Le real, les taux et la Bourse ont récupéré une partie des pertes subies après l’élection. Mais le ralentissement économique complique déjà la tâche du nouveau ministre des Finances.",
-          "c": [
-            "Economie & Marchés"
-          ]
-        },
-        {
-          "t": "Le gouvernement s’oriente vers un 49-3 pour faire passer un budget amélioré",
-          "l": "https://www.agefi.fr/news/economie-marches/le-gouvernement-soriente-vers-un-49-3-pour-faire-passer-un-budget-ameliore",
-          "d": "2026-12-04",
-          "r": "Le ministère des comptes publics alerte de nouveau sur les conséquences d'une absence de budget. Pour Bercy, la loi spéciale serait une catastrophe, et les ordonnances reviendraient à revenir à la toute première version du budget.",
-          "c": [
-            "Economie & Marchés"
-          ]
-        },
-        {
-          "t": "Les investisseurs mondiaux se sont rués sur les fonds monétaires début décembre 2026",
-          "l": "https://www.agefi.fr/asset-management/actualites/les-investisseurs-mondiaux-se-sont-rues-sur-les-fonds-monetaires-debut-decembre-2026",
-          "d": "2026-12-04",
-          "r": "Les stratégies monétaires ont affiché plus de 96 milliards de dollars de collecte hebdomadaire, selon le Flow Show de Bank of America.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "La morosité gagne Swiss Re et fait plonger le titre en Bourse",
-          "l": "https://www.agefi.fr/news/banque-assurance/la-morosite-gagne-swiss-re-et-fait-plonger-le-titre-en-bourse",
-          "d": "2026-12-04",
-          "r": "Le réassureur helvète chute en Bourse après la publication de ses objectifs de bénéfice 2027 revus à la baisse et en dessous des attentes. En cause, l’anticipation d’une rentabilité moindre en réassurance dommages.",
-          "c": [
-            "Banque & Assurance"
-          ]
-        },
-        {
-          "t": "Chez Emeis, l'épineuse succession de Laurent Guillot, l'artisan du redressement",
-          "l": "https://www.agefi.fr/news/entreprises/chez-emeis-lepineuse-succession-de-laurent-guillot-lartisan-du-redressement",
-          "d": "2026-12-04",
-          "r": "A 57 ans, cet ancien de Saint-Gobain, artisan du redressement d'Emeis, prendra la présidence de Safran d'ici à 2028 pour succéder à Ross McInnes. Cette transition de gouvernance soulève de nombreuses questions, à commencer par celle de l'identité du futur nouveau patron de l'ex-Orpea.",
-          "c": [
-            "Entreprises"
-          ]
-        },
-        {
-          "t": "Biotechnologie : L’IA accélère le passage de la découverte scientifique au développement Clinique",
-          "l": "https://www.agefi.fr/etf/biotechnologie-lia-accelere-le-passage-de-la-decouverte-scientifique-au-developpement-clinique",
-          "d": "2026-12-04",
-          "r": "Depuis des années, la biotechnologie porte la promesse d’une recherche plus rapide et de traitements toujours plus précis.",
-          "c": [
-            "ETF"
-          ]
-        },
-        {
-          "t": "La volatilité du secteur technologique profite aux produits structurés",
-          "l": "https://www.agefi.fr/patrimoine/epargne/la-volatilite-du-secteur-technologique-profite-aux-produits-structures",
-          "d": "2026-12-04",
-          "r": "Selon l'observatoire de la fintech Aydo, les récents soubresauts du secteur technologique propulsent les rendements des coupons des autocalls.",
-          "c": [
-            "Epargne"
-          ]
-        },
-        {
-          "t": "La Cour des comptes dénonce la multidétention illégale des livrets d’épargne réglementée",
-          "l": "https://www.agefi.fr/news/banque-assurance/la-cour-des-comptes-denonce-la-multidetention-illegale-des-livrets-depargne-reglementee",
-          "d": "2026-12-04",
-          "r": "L’ouverture simultanée de plusieurs livrets de développement durable et solidaire (LDDS) coûte plusieurs dizaines de millions d'euros d’avantage fiscal injustifié aux caisses de l'Etat.",
-          "c": [
-            "Banque & Assurance"
-          ]
-        },
-        {
-          "t": "La plateforme StackinSat reprend ses activités après l'obtention de MiCA et cible les CGP",
-          "l": "https://www.agefi.fr/patrimoine/actualites/la-plateforme-stackinsat-reprend-ses-activites-apres-lobtention-de-mica-et-cible-les-cgp",
-          "d": "2026-12-04",
-          "r": "La fintech a obtenu l'agrément uniquement pour des activités de réception et transmission d'ordres sur cryptoactifs pour le compte de tiers.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "Pour intégrer Milleis, LCL et le Crédit Agricole optent pour le saucissonnage",
-          "l": "https://www.agefi.fr/news/banque-assurance/pour-integrer-milleis-lcl-et-le-credit-agricole-optent-pour-le-saucissonnage",
-          "d": "2026-12-04",
-          "r": "Six mois après la vente effective, la clientèle de la banque est segmentée pour être en partie transférée vers LCL, avec plus de 300 collaborateurs. L’objectif principal est de juguler l’hémorragie de l'activité de banque au quotidien. Le rentable petit groupe Cholet Dupont Oudart reste à l’écart pour le moment.",
-          "c": [
-            "Banque & Assurance"
-          ]
-        },
-        {
-          "t": "Une vingtaine de sociétés de gestion rejoignent le projet de tokenisation d'Allfunds et Solana",
-          "l": "https://www.agefi.fr/asset-management/tech/une-vingtaine-de-societes-de-gestion-rejoignent-le-projet-de-tokenisation-dallfunds-et-solana",
-          "d": "2026-12-04",
-          "r": "AllianceBernstein, Deutsche AM, Fidelity International, Franklin Templeton, Janus Henderson, New York Life IM, Schroders, State Street IM et WisdomTree font partie des sociétés qui ont fait admettre des fonds tokénisés.",
-          "c": [
-            "Tech"
-          ]
-        },
-        {
-          "t": "Crystal confirme une fuite de données limitée après sa cyberattaque",
-          "l": "https://www.agefi.fr/gestion-privee/actualites/crystal-confirme-une-fuite-de-donnees-limitee-apres-sa-cyberattaque",
-          "d": "2026-12-04",
-          "r": "Une semaine après la cyberattaque ayant paralysé ses services informatiques, le gestionnaire de patrimoine confirme une fuite de données de plusieurs clients et espère une remise en service de ses outils dès la semaine prochaine.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "L'économie américaine détruit des emplois de manière inattendue, les taux reculent",
-          "l": "https://www.agefi.fr/news/economie-marches/leconomie-americaine-detruit-des-emplois-de-maniere-inattendue-les-taux-reculent",
-          "d": "2026-12-04",
-          "r": "Les Etats-Unis ont perdu 6.000 postes nets en novembre alors que les économistes anticipaient 86.000 créations. Les estimations pour septembre et octobre ont également été revues à la baisse.",
-          "c": [
-            "Economie & Marchés"
-          ]
-        },
-        {
-          "t": "Souveraineté des paiements : l’Europe doit voir au-delà du plafonnement des commissions d’interchange",
-          "l": "https://www.agefi.fr/news/tech-finance/souverainete-des-paiements-leurope-doit-voir-au-dela-du-plafonnement-des-commissions-dinterchange",
-          "d": "2026-12-04",
-          "r": "Pour Frédéric Oudéa, président de l'Europe de l'Ouest chez Revolut, le débat autour de la souveraineté des paiements va plus loin que la question des commissions d'interchange. Il propose plutôt deux réformes structurelles sur le sujet.",
+          "t": "Bruxelles veut confier la supervision des géants de la crypto à l'Esma",
+          "l": "https://www.agefi.fr/news/tech-finance/bruxelles-veut-confier-la-supervision-des-geants-de-la-crypto-a-lesma",
+          "d": "2026-12-05",
+          "r": "Si le texte européen sur la l'intégration et la supervision des marchés est voté, les plus grands acteurs crypto seront supervisés par l'Esma. Leurs dossiers se retrouveront alors à Paris, alors que la plupart de ces géants ont eu des agréments à Malte et Chypre.",
           "c": [
             "Tech & Finance"
           ]
         },
         {
-          "t": "Wall Street aimante les épargnants européens, ruée record sur les ETF",
-          "l": "https://www.agefi.fr/etf/wall-street-aimante-les-epargnants-europeens-ruee-record-sur-les-etf",
-          "d": "2026-12-04",
-          "r": "La collecte a encore accéléré le mois dernier pour atteindre 53 milliards d’euros sur l'ensemble des ETF domiciliés en Europe. Elle est de 30% supérieure à celle de l'année complète 2025. Les flux vers les ETF obligataires se sont normalisés.",
-          "c": [
-            "ETF"
-          ]
-        },
-        {
-          "t": "Mathieu de La Rochefoucauld (Orange Ventures) : « Ce véhicule ne fonctionne pas comme un fonds de private equity traditionnel »",
-          "l": "https://www.agefi.fr/private-equity/actualites/mathieu-de-la-rochefoucauld-orange-ventures-notre-vehicule-ne-fonctionne-pas-comme-un-fonds-de-private-equity-traditionnel",
-          "d": "2026-12-04",
-          "r": "Le président et managing partner d’Orange Ventures revient sur la nouvelle enveloppe de 250 millions d’euros que le fonds prévoit de déployer entre 2027 et 2032, sa stratégie d’investissement et ses ambitions de développement à l’international. Il détaille notamment le projet d’ouverture d’un bureau en Égypte en 2027 et le renforcement des équipes, avec trois à quatre recrutements supplémentaires envisagés.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "Le dossier Solutions 30 se traitera au pénal",
-          "l": "https://www.agefi.fr/news/entreprises/le-dossier-solutions-30-se-traitera-au-penal",
-          "d": "2026-12-04",
-          "r": "L’AMF a annoncé vendredi avoir transmis au PNF son rapport d’enquête. Le parquet devra se pencher sur de potentiels manquements d’initiés, diffusions d’informations fausses ou trompeuses, abus de biens sociaux, faux et usage de faux et blanchiment.",
+          "t": "Faire de la rémunération un levier de performance durable",
+          "l": "https://www.agefi.fr/news/entreprises/faire-de-la-remuneration-un-levier-de-performance-durable",
+          "d": "2026-12-05",
+          "r": "Etablir des indicateurs de rémunération variable de court, moyen et long termes aide à clarifier la trajectoire de l’entreprise. La rémunération doit refléter l’exécution de la stratégie.",
           "c": [
             "Entreprises"
           ]
         },
         {
-          "t": "Derichebourg s'envole en Bourse après des résultats meilleurs que prévu et change d'échelle avec Scholz",
-          "l": "https://www.agefi.fr/news/entreprises/derichebourg-senvole-en-bourse-apres-des-resultats-meilleurs-que-prevu-et-change-dechelle-avec-scholz",
-          "d": "2026-12-04",
-          "r": "Le spécialiste du recyclage des métaux a dépassé les anticipations grâce à une meilleure performance que prévu de ses activités historiques et à une contribution inattendue de Scholz Recycling, racheté cet été.",
+          "t": "Ces questions que les femmes devraient pouvoir poser en entretien d’embauche",
+          "l": "https://www.agefi.fr/news/banque-assurance/ces-questions-que-les-femmes-devraient-pouvoir-poser-en-entretien-dembauche",
+          "d": "2026-12-05",
+          "r": "Ce billet est issu de notre newsletter Ambitions dédiée aux femmes dans la finance.",
           "c": [
-            "Entreprises"
+            "Banque & Assurance"
           ]
         },
         {
-          "t": "BP crée un trust de 6,1 milliards de dollars pour solder Deepwater Horizon",
-          "l": "https://www.agefi.fr/news/entreprises/bp-cree-un-trust-de-6-1-milliards-de-dollars-pour-solder-deepwater-horizon",
-          "d": "2026-12-04",
-          "r": "Le géant britannique anticipe des décaissements jusqu'en 2033 pour éteindre définitivement la facture environnementale de la pire marée noire jamais vécue aux Etats-Unis",
-          "c": [
-            "Entreprises"
-          ]
-        },
-        {
-          "t": "La BEI s’allie à cinq banques publiques d’investissement pour financer les infrastructures de sécurité et de défense",
-          "l": "https://www.agefi.fr/investisseurs-institutionnels/actualites/la-bei-sallie-a-cinq-banques-dinvestissement-pour-financer-les-infrastructures-de-securite-et-de-defense",
-          "d": "2026-12-04",
-          "r": "Le Groupe BEI et cinq institutions de développement économique projettent d’investir 500 millions d’euros dans deux fonds d’infrastructures dédiés à la sécurité et à la défense",
-          "c": [
-            "Appels d'offres"
-          ]
-        },
-        {
-          "t": "La start-up d’outils de codage IA Cognition lève 3 milliards de dollars",
-          "l": "https://www.agefi.fr/news/entreprises/la-start-up-doutils-de-codage-ia-cognition-leve-3-milliards-de-dollars",
-          "d": "2026-12-04",
-          "r": "Cognition, créée en novembre 2023, a triplé sa valorisation en six mois, à 78 milliards de dollars.",
-          "c": [
-            "Entreprises"
-          ]
-        },
-        {
-          "t": "De l’IGF à Zucman, la France cherche sa voie pour imposer les hauts patrimoines",
-          "l": "https://www.agefi.fr/gestion-privee/analyses/de-ligf-a-zucman-la-france-cherche-sa-voie-pour-imposer-les-hauts-patrimoines",
-          "d": "2026-12-04",
-          "r": "Quarante-cinq ans après la création de l’impôt sur les grandes fortunes (IGF) par François Mitterrand, la France n’a toujours pas tranché la question de la taxation des plus fortunés. De l’impôt sur la fortune à celui sur la fortune immobilière, en passant par les débats autour de la taxe Zucman, les gouvernements successifs ont oscillé entre imposition du revenu et taxation du patrimoine, sans parvenir à dégager un consensus.",
-          "c": [
-            "Analyses"
-          ]
-        },
-        {
-          "t": "Les holdings, un instrument discret qui agite le débat sur la taxation des grandes fortunes",
-          "l": "https://www.agefi.fr/patrimoine/juridique/les-holdings-un-instrument-discret-qui-agite-le-debat-sur-la-taxation-des-grandes-fortunes",
-          "d": "2026-12-04",
-          "r": "Au cœur des débats budgétaires depuis deux ans, les holdings sont devenues une cible récurrente des projets de taxation des grandes fortunes. Si ces structures permettent aux entrepreneurs d'organiser leur patrimoine professionnel et de réinvestir leurs actifs, certains de leurs avantages fiscaux alimentent les critiques.",
-          "c": [
-            "Juridique"
-          ]
-        },
-        {
-          "t": "Les fonds d'obligations internationales à la loupe #191",
-          "l": "https://www.agefi.fr/patrimoine/fonds/les-fonds-dobligations-internationales-a-la-loupe-191",
-          "d": "2026-12-04",
-          "r": "La classe d'actifs ayant été chahutée ces derniers mois sur les marchés, les performances se contractent. L'incertitude demeure.",
-          "c": [
-            "Fonds"
-          ]
-        },
-        {
-          "t": "L’Italie et l’Allemagne font la part belle à la clarté fiscale",
-          "l": "https://www.agefi.fr/gestion-privee/actualites/litalie-et-lallemagne-font-la-part-belle-a-la-clarte-fiscale",
-          "d": "2026-12-04",
-          "r": "Alors que la France débat des modalités de taxation des grandes fortunes, ses voisins européens offrent d'autres perspectives. L'Italie cherche à attirer les contribuables fortunés grâce à des régimes forfaitaires, tandis que l'Allemagne se distingue par la stabilité de son cadre fiscal.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "Azimut ouvre un bureau à Riyad",
-          "l": "https://www.agefi.fr/asset-management/actualites/azimut-ouvre-un-bureau-a-riyad",
-          "d": "2026-12-04",
-          "r": "La société de gestion italienne Azimut, qui gère plus de 180 milliards de dollars, a officiellement ouvert son bureau de Riyad en Arabie saoudite. Elle étend ainsi sa plateforme régionale à trois des principaux centres financiers du Conseil de coopération du Golfe (CCG) : Dubaï (DIFC), Abou Dhabi (ADGM) et Riyad. Déjà présent en Égypte et au Maroc, Azimut rejoint ainsi le cercle restreint des sociétés internationales de gestion d’actifs disposant d’une couverture géographique aussi étendue au Moyen-Orient et en Afrique du Nord.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "La croissance d’OpenAI inquiète et fait tanguer Wall Street",
-          "l": "https://www.agefi.fr/news/economie-marches/la-croissance-dopenai-inquiete-et-fait-tanguer-wall-street",
-          "d": "2026-12-04",
-          "r": "Le pionnier de l’intelligence artificielle n’aurait pas enregistré de hausse de ses revenus au cours des deux derniers mois et serait en retard de 20% sur ses prévisions. En réaction, le contrat futur sur le Nasdaq voit rouge alors qu'Anthropic intégrera bientôt cet indice phare des valeurs technologiques.",
+          "t": "Les investisseurs sur le crédit passent à l’offensive",
+          "l": "https://www.agefi.fr/news/economie-marches/les-investisseurs-sur-le-credit-passent-a-loffensive",
+          "d": "2026-12-05",
+          "r": "Les sociétés de gestion sont désormais davantage optimistes sur le marché du crédit à un niveau inédit depuis février, à la veille de la guerre en Iran. Les niveaux de rendement et l’écartement des spreads offrent des opportunités sur la classe d’actifs.",
           "c": [
             "Economie & Marchés"
           ]
         },
         {
-          "t": "Le trésorier d’entreprise doit être couteau suisse",
-          "l": "https://www.agefi.fr/cash-risk/actualites/le-tresorier-dentreprise-doit-etre-couteau-suisse",
-          "d": "2026-12-04",
-          "r": "Les Journées de l’AFTE ont mis en lumière un métier exigeant mais aux missions variées et laissant la porte ouverte à de prometteuses carrières.",
+          "t": "Les actions conservent toujours la faveur des gestions",
+          "l": "https://www.agefi.fr/news/economie-marches/les-actions-conservent-toujours-la-faveur-des-gestions",
+          "d": "2026-12-05",
+          "r": "Elles pèsent de nouveau la moitié des portefeuilles et constituent la seule classe d’actifs surpondérée par le Panel Allocation.",
           "c": [
-            "Actualités"
+            "Economie & Marchés"
+          ]
+        },
+        {
+          "t": "L'IA, un enjeu encore timide pour les candidats à l'élection présidentielle",
+          "l": "https://www.agefi.fr/news/entreprises/lia-un-enjeu-encore-timide-pour-les-candidats-a-lelection-presidentielle",
+          "d": "2026-12-05",
+          "r": "Cinq des candidats aux élections présidentielles, Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Edouard Philippe et Bruno Retailleau, ont débattu des enjeux économiques et sociétaux de l'intelligence artificielle, vendredi 4 décembre, dans le cadre du salon Adopt IA. Avec des prises de position et esquisses de programmes encore frileux.",
+          "c": [
+            "Entreprises"
+          ]
+        },
+        {
+          "t": "Les Etats-Unis réglementent les marchés de prédiction",
+          "l": "https://www.agefi.fr/news/economie-marches/les-etats-unis-reglementent-les-marches-de-prediction",
+          "d": "2026-12-05",
+          "r": "Les règles publiées par le gendarme des marchés de dérivés américain lui donnent le pouvoir de déterminer au niveau fédéral si un contrat sur un marché de prédiction est légal ou non.",
+          "c": [
+            "Economie & Marchés"
+          ]
+        },
+        {
+          "t": "L’OCDE se montre plus optimiste pour la croissance mondiale, moins pour la France",
+          "l": "https://www.agefi.fr/news/economie-marches/locde-se-montre-plus-optimiste-pour-la-croissance-mondiale-moins-pour-la-france",
+          "d": "2026-12-05",
+          "r": "Les prévisions de septembre ont été revues à la hausse pour la croissance mondiale, l’organisme estimant que l’impulsion donnée par les investissements dans l’intelligence artificielle a bénéficié à de nombreux pays.",
+          "c": [
+            "Economie & Marchés"
           ]
         }
       ]
@@ -2072,174 +1631,183 @@
       "nom_site": "Courrier international",
       "articles": [
         {
-          "t": "Qu’est-ce que la cryptographie postquantique, et pourquoi une telle panique ?",
-          "l": "https://www.courrierinternational.com/article/cybersecurite-qu-est-ce-que-la-cryptographie-postquantique-et-pourquoi-une-telle-panique_292746",
-          "d": "2026-12-04",
-          "r": "Depuis quelques jours, des annonces d’entreprises d’intelligence artificielle et d’agences de sécurité suscitent des craintes quant à la protection des systèmes informatiques à l’échelle mondiale. L’hebdomadaire britannique “New Scientist” explique ce qu’il en est à ce stade.",
+          "t": "Christine Lagarde a “préféré le multilatéralisme cultivé” du Forum de Davos à l’Élysée",
+          "l": "https://www.courrierinternational.com/article/vu-de-suisse-christine-lagarde-a-prefere-le-multilateralisme-cultive-du-forum-de-davos-a-l-elysee_293010",
+          "d": "2026-12-05",
+          "r": "Alors que de nombreux commentateurs politiques s’attendaient à la voir se présenter à la présidentielle, la patronne sortante de la BCE a choisi de diriger le Forum économique mondial depuis la Suisse. Pour la presse helvète, elle y fera de la politique, mais d’une autre manière.",
           "c": [
-            "Cybersécurité"
+            "Vu de Suisse"
           ]
         },
         {
-          "t": "Valle de Bravo, la “Suisse mexicaine” sous l’emprise du crime organisé",
-          "l": "https://www.courrierinternational.com/article/narcotrafic-valle-de-bravo-la-suisse-mexicaine-sous-l-emprise-du-crime-organise_292681",
-          "d": "2026-12-04",
-          "r": "Le “Financial Times” révèle comment Valle de Bravo, station touristique huppée de l’État de Mexico, est progressivement passée sous l’emprise du cartel La Nueva Familia Michoacana. À coups d’extorsion, le groupe criminel a étendu son contrôle sur l’économie locale, mais aussi sur la vie politique de cette commune prisée par les élites de la ville de Mexico.",
+          "t": "C’est quoi le “brainstacking”, cette énième tentative pour sortir des écrans ?",
+          "l": "https://www.courrierinternational.com/stories/video-c-est-quoi-le-brainstacking-cette-enieme-tentative-pour-sortir-des-ecrans_292631",
+          "d": "2026-12-05",
+          "r": "La nouvelle tendance d’Internet est à l’entassement de livres et de carnets. C’est le “brainstacking”, ou “empilement cognitif”, comme le traduit le site de “Radio-Canada”. Le but, c’est d’enchaîner un programme d’activités plutôt que de passer son temps sur son téléphone. Et d’en faire une routine.",
           "c": [
-            "Narcotrafic"
+            "Vidéo"
           ]
         },
         {
-          "t": "En Indonésie, la mort d’une lycéenne révèle l’ampleur du harcèlement scolaire",
-          "l": "https://www.courrierinternational.com/article/societe-en-indonesie-la-mort-d-une-lyceenne-revele-l-ampleur-du-harcelement-scolaire_292779",
-          "d": "2026-12-04",
-          "r": "Fin novembre, une adolescente est morte sous les coups de quatre élèves à Malang, dans l’est de Java. Le drame a déclenché de violentes émeutes et ravivé dans les médias le débat sur la banalisation de la violence chez les jeunes.",
+          "t": "Attaque d’un projet minier au Baloutchistan : au moins cinq morts et des dizaines d’otages",
+          "l": "https://www.courrierinternational.com/article/pakistan-attaque-d-un-projet-minier-au-baloutchistan-au-moins-cinq-morts-et-des-dizaines-d-otages_292977",
+          "d": "2026-12-05",
+          "r": "Dans cette province du sud-ouest du Pakistan, un groupe séparatiste a attaqué le 4 décembre le site minier de Reko Diq. D’après la presse internationale, des ressortissants pakistanais, australiens et sud-africains auraient été pris en otage.",
           "c": [
-            "Société"
+            "Pakistan"
           ]
         },
         {
-          "t": "En Papouasie, des émeutes font 62 morts après une attaque contre des étudiants",
-          "l": "https://www.courrierinternational.com/article/indonesie-en-papouasie-des-emeutes-font-62-morts-apres-une-attaque-contre-des-etudiants_292821",
-          "d": "2026-12-04",
-          "r": "L’attaque d’un foyer étudiant papou à Kendari a déclenché une vague de violences dans cette province en proie depuis des décennies à une rébellion indépendantiste. Pour la presse locale, ces événements témoignent surtout des inégalités persistantes par rapport au reste de l’archipel.",
+          "t": "Les baobabs de contrebande, “dernier caprice des ultrariches d’Europe de l’Est”",
+          "l": "https://www.courrierinternational.com/article/environnement-les-baobabs-de-contrebande-dernier-caprice-des-ultrariches-d-europe-de-l-est_292460",
+          "d": "2026-12-05",
+          "r": "Quatre mois après l’immobilisation, en Afrique du Sud, de cinq baobabs destinés à être exportés illégalement vers la Géorgie, les arbres ont été replantés grâce à l’aide d’une ONG et d’une réserve privée. Une opération rendue possible grâce aux révélations d’un média sud-africain.",
           "c": [
-            "Indonésie"
+            "Environnement"
           ]
         },
         {
-          "t": "Au Guatemala, la découverte de deux tombes royales “pourrait récrire l’histoire maya”",
-          "l": "https://www.courrierinternational.com/article/archeologie-au-guatemala-la-decouverte-de-deux-tombes-royales-pourrait-recrire-l-histoire-maya_292812",
-          "d": "2026-12-04",
-          "r": "Deux tombes royales mayas intactes ont été découvertes dans la jungle du Guatemala à l’été 2025. Datées d’entre 300 et 450 après Jésus-Christ, elles contenaient des éléments de la culture de Teotihuacán, ce qui interroge sur les liens entre celle-ci et la civilisation maya.",
+          "t": "Au Salvador, derrière le succès sécuritaire de Bukele, des procès collectifs et des prisonniers politiques",
+          "l": "https://www.courrierinternational.com/article/droits-humains-au-salvador-derriere-le-succes-securitaire-de-bukele-des-proces-collectifs-et-des-prisonniers-politiques_285978",
+          "d": "2026-12-05",
+          "r": "Depuis l’instauration de l’état d’exception au Salvador par le président de la République, Nayib Bukele, en 2022, des milliers de personnes soupçonnées d’appartenir à des groupes criminels ont été arrêtées et emprisonnées. Des défenseurs des droits humains dénoncent de nombreuses détentions arbitraires, dont celle de l’avocate et militante Ruth López.",
           "c": [
-            "Archéologie"
+            "Droits humains"
           ]
         },
         {
-          "t": "Les Sud-Coréens se ruent sur une île japonaise en quête de médicaments anti-obésité",
-          "l": "https://www.courrierinternational.com/article/sante-les-sud-coreens-se-ruent-sur-une-ile-japonaise-en-quete-de-medicaments-anti-obesite_292647",
-          "d": "2026-12-04",
-          "r": "Venus récupérer des médicaments anti-obésité Mounjaro, commercialisés à un prix beaucoup moins élevé au Japon, ces visiteurs saturent même le réseau postal de l’île de Tsushima.",
+          "t": "De plus en plus de débris spatiaux tombent sur Terre chaque jour",
+          "l": "https://www.courrierinternational.com/article/pollution-de-plus-en-plus-de-debris-spatiaux-tombent-sur-terre-chaque-jour_269953",
+          "d": "2026-12-05",
+          "r": "À mesure que les lancements, de satellites notamment, se multiplient, le nombre de “déchets” qui retombent sur Terre de manière incontrôlée augmente aussi. S’ils ne finissent pas leur course dans l’océan et provoquent des dégâts au sol, qui doit payer ? demande “The New York Times”.",
+          "c": [
+            "Pollution"
+          ]
+        },
+        {
+          "t": "Au Royaume-Uni, tous les étudiants étrangers ne se valent pas",
+          "l": "https://www.courrierinternational.com/article/universites-au-royaume-uni-tous-les-etudiants-etrangers-ne-se-valent-pas_291429",
+          "d": "2026-12-05",
+          "r": "Londres et Bruxelles négocient une baisse des frais d’inscription pour les étudiants européens, avec un accord attendu d’ici mai 2027. Pendant ce temps, les étudiants nigérians et indiens font face à des frais plus élevés, et des visas plus courts et plus souvent refusés.",
+          "c": [
+            "Universités"
+          ]
+        },
+        {
+          "t": "À Madrid, l’extrême droite a fait le plein dans les bastions de la gauche",
+          "l": "https://www.courrierinternational.com/article/reportage-a-madrid-l-extreme-droite-a-fait-le-plein-dans-les-bastions-de-la-gauche_292461",
+          "d": "2026-12-05",
+          "r": "C’est dans les quartiers populaires de l’est de la capitale espagnole où on subit la vie chère et les contrats précaires que l’extrême droite a le plus progressé aux législatives du 29 novembre. Dans ces anciens fiefs du Parti socialiste, les électeurs de Vox racontent dans “El País” ce qui les a décidés à voter pour le parti de Santiago Abascal.",
+          "c": [
+            "Reportage"
+          ]
+        },
+        {
+          "t": "Le retour en grâce de Mike Waltz, nommé porte-parole de la Maison-Blanche",
+          "l": "https://www.courrierinternational.com/article/etats-unis-le-retour-en-grace-de-mike-waltz-nomme-porte-parole-de-la-maison-blanche_292944",
+          "d": "2026-12-05",
+          "r": "D’abord conseiller à la sécurité nationale, le quinquagénaire était devenu l’année dernière ambassadeur auprès des Nations unies, après avoir accidentellement fait fuiter des informations militaires confidentielles auprès de la presse. Pour les médias américains, sa nomination comme porte-parole de la Maison-Blanche signe son retour sur le devant de la scène.",
+          "c": [
+            "États-Unis"
+          ]
+        },
+        {
+          "t": "En Gambie, une élection présidentielle sous surveillance",
+          "l": "https://www.courrierinternational.com/article/politique-en-gambie-une-election-presidentielle-sous-surveillance_292276",
+          "d": "2026-12-05",
+          "r": "Ils sont sept candidats en lice, dont le président sortant, Adama Barrow, pour l’élection présidentielle gambienne qui se tient ce 5 décembre. Dix ans après la chute de Yahya Jammeh, cette élection constitue un nouveau test pour la démocratie gambienne. Mais pour les citoyens, les enjeux sont surtout économiques et sociaux, dans un pays où la pauvreté extrême reste élevée.",
+          "c": [
+            "Politique"
+          ]
+        },
+        {
+          "t": "En Allemagne, les clubs de montée d’escaliers atteignent des sommets",
+          "l": "https://www.courrierinternational.com/article/sport-en-allemagne-les-clubs-de-montee-d-escaliers-atteignent-des-sommets_287005",
+          "d": "2026-12-05",
+          "r": "Une communauté de sportifs adeptes du cardio gravit régulièrement les marches des buildings les plus emblématiques de la République fédérale. Leurs courses intenses et rythmées redonnent aux cages d’escalier leurs lettres de noblesse, raconte la “Frankfurter Allgemeine Sonntagszeitung”.",
+          "c": [
+            "Sport"
+          ]
+        },
+        {
+          "t": "Dans les secrets de l’Ascension, l’île où la pluie a vaincu le désert",
+          "l": "https://www.courrierinternational.com/long-format/reportage-dans-les-secrets-de-l-ascension-l-ile-ou-la-pluie-a-vaincu-le-desert_284117",
+          "d": "2026-12-05",
+          "r": "Confetti volcanique de l’Atlantique, l’île de l’Ascension est unique au monde. Elle n’est occupée par les humains que depuis deux siècles et a servi de laboratoire aux botanistes victoriens qui ont transformé le désert en lieu verdoyant. Aujourd’hui elle fascine encore les scientifiques, relate “El País Semanal”, mais fait débat : modèle ou mirage ?",
+          "c": [
+            "Reportage"
+          ]
+        },
+        {
+          "t": "L’oncologie de précision, une méthode “révolutionnaire” pour cibler les tumeurs",
+          "l": "https://www.courrierinternational.com/article/sante-l-oncologie-de-precision-une-methode-revolutionnaire-pour-cibler-les-tumeurs_288706",
+          "d": "2026-12-05",
+          "r": "Plutôt que de se concentrer sur la destruction des tumeurs selon l’endroit où elles se trouvent dans le corps, l’oncologie de précision propose une toute nouvelle approche : identifier la mutation à l’origine du cancer afin d’administrer au patient des traitements ciblés. Une sorte de médecine personnalisée qui commence à faire ses preuves, en particulier en Australie, pionnière de cette discipline.",
           "c": [
             "Santé"
           ]
         },
         {
-          "t": "En Russie, le curieux emballement autour d’une fausse discussion entre Macron et Burnham",
-          "l": "https://www.courrierinternational.com/article/medias-en-russie-le-curieux-emballement-autour-d-une-fausse-discussion-entre-macron-et-burnham_292628",
-          "d": "2026-12-04",
-          "r": "Depuis quelques jours, la presse proche du Kremlin diffuse des propos belliqueux et insultants attribués au président français et au Premier ministre britannique. Repérée sur une plateforme japonaise, la retranscription de cet échange supposé n’a rien d’authentique. Mais alors, pourquoi échafauder un tel scénario ?",
+          "t": "Êtes-vous atteint par l’“effet Japon” ?",
+          "l": "https://www.courrierinternational.com/article/voyage-etes-vous-atteint-par-l-effet-japon_285501",
+          "d": "2026-12-05",
+          "r": "Des jardins de pierre aux ruelles pittoresques en passant par les toilettes publiques propres, pour les voyageurs occidentaux, tout semble plus harmonieux au Japon. Cette fascination pour l’archipel n’est pas totalement infondée, explique “Der Spiegel”, mais elle fait oublier que cet ordre apparemment parfait a un prix.",
           "c": [
-            "Médias"
+            "Voyage"
           ]
         },
         {
-          "t": "Attentat de Trappes : l’exécutif “a pris le risque de reléguer au second plan la parole des victimes”",
-          "l": "https://www.courrierinternational.com/article/vu-de-l-etranger-attentat-de-trappes-l-executif-a-pris-le-risque-de-releguer-au-second-plan-la-parole-des-victimes_292715",
-          "d": "2026-12-04",
-          "r": "Contre l’avis d’une partie des familles de victimes, des représentants du Rassemblement national étaient présents ce vendredi 4 décembre lors de l’hommage national aux victimes de l’attentat raciste de Trappes et La Verrière du 23 octobre dernier. L’événement, qui aurait dû être rassembleur, ne l’a pas été, déplore la presse étrangère.",
+          "t": "Le Corrège, le peintre italien qui a inventé le porno soft",
+          "l": "https://www.courrierinternational.com/article/exposition-le-correge-le-peintre-italien-qui-a-invente-le-porno-soft_282252",
+          "d": "2026-12-05",
+          "r": "Jamais une telle exposition n’avait été consacrée en dehors de l’Italie à ce peintre de la Renaissance. Dresde, en Allemagne, célèbre le Corrège (vers 1489-1534) jusqu’au 10 janvier 2027. Et ce journaliste du quotidien “Süddeutsche Zeitung” se pâme devant l’œuvre délicate et sensuelle de ce grand “producteur visuel de désir”.",
           "c": [
-            "Vu de l’étranger"
+            "Exposition"
           ]
         },
         {
-          "t": "Au Zimbabwe, “80 % de réduction pour les députés, un tas de décombres pour les autres”",
-          "l": "https://www.courrierinternational.com/article/foncier-au-zimbabwe-80-de-reduction-pour-les-deputes-un-tas-de-decombres-pour-les-autres_292819",
-          "d": "2026-12-04",
-          "r": "Dans une circulaire, le gouvernement zimbabwéen ordonne aux administrations locales d’offrir un rabais de 80 % aux députés sur les terrains alloués par les municipalités. Une initiative qui passe mal dans un pays où la population manque de tout, y compris de logements.",
+          "t": "Un mois sans écouteurs, ou comment contrer le “doomscrolling” musical",
+          "l": "https://www.courrierinternational.com/article/musique-un-mois-sans-ecouteurs-ou-comment-contrer-le-doomscrolling-musical_281494",
+          "d": "2026-12-05",
+          "r": "Survivriez-vous à un mois sans écouteurs ? Ce journaliste de “Dazed”, particulièrement accro à son casque audio, pensait ne pas pouvoir tenir. Pour se prouver que c’était possible, il a donc testé l’idée. L’expérience a été plutôt bénéfique, car il a pris une autre conscience de son environnement.",
           "c": [
-            "Foncier"
+            "Musique"
           ]
         },
         {
-          "t": "La Californie en état de catastrophe naturelle perpétuelle",
-          "l": "https://www.courrierinternational.com/article/climat-la-californie-en-etat-de-catastrophe-naturelle-perpetuelle_292465",
-          "d": "2026-12-04",
-          "r": "Mégafeux, grandes marées historiques, tremblements de terre, pluies diluviennes, glissements de terrain… Longtemps vantée comme un paradis sur terre, la Californie pâtit d’un climat de plus en plus imprévisible. À peine remis d’une catastrophe, les Californiens doivent se préparer à la prochaine, mais se refusent à quitter le “Golden State”, souligne cet article de “The Atlantic”.",
+          "t": "Andreas Malm, John Bolton, peloton d’exécution, tracts à Cuba : les informations de la nuit",
+          "l": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-andreas-malm-john-bolton-peloton-d-execution-tracts-a-cuba-les-informations-de-la-nuit_292845",
+          "d": "2026-12-05",
+          "r": "Les principales actualités de ces dernières heures vues par la presse internationale.",
           "c": [
-            "Climat"
+            "Pendant que vous dormiez"
           ]
         },
         {
-          "t": "Le couple emblématique de l’opposition biélorusse se déchire : “un drame shakespearien”",
-          "l": "https://www.courrierinternational.com/article/politique-le-couple-emblematique-de-l-opposition-bielorusse-se-dechire-un-drame-shakespearien_292293",
-          "d": "2026-12-04",
-          "r": "Depuis sa libération, en juin 2025, l’ancien prisonnier politique Sergueï Tikhanovski, figure de l’opposition biélorusse, multiplie les attaques contre les représentants de la dissidence à l’étranger, en particulier contre son épouse, Svetlana Tikhanovskaïa, devenue une figure politique de premier plan. La presse dissèque cette querelle intime et en interroge les conséquences pour l’opposition biélorusse, déjà fragilisée par l’exil.",
+          "t": "Billie Holiday, légende du jazz condamnée pour possession de stupéfiants en 1947, gracié par Donald Trump 70 ans après sa mort",
+          "l": "https://www.courrierinternational.com/article/culture-billie-holiday-legende-du-jazz-condamnee-pour-possession-de-stupefiant-en-1947-gracie-par-donald-trump-70-ans-apres-sa-mort_292911",
+          "d": "2026-12-05",
+          "r": "La chanteuse, figure emblématique de la lutte pour les droits civiques, connue notamment pour “Strange Fruit”, fait partie des 63 personnes graciées ou ayant obtenu une commutation de peine cette semaine.",
           "c": [
-            "Politique"
+            "Culture"
           ]
         },
         {
-          "t": "Les céphalopodes construisent leur énorme cerveau grâce à un organe producteur de neurones",
-          "l": "https://www.courrierinternational.com/article/biologie-les-cephalopodes-construisent-leur-enorme-cerveau-grace-a-un-organe-producteur-de-neurones_292617",
-          "d": "2026-12-04",
-          "r": "Des chercheurs ont découvert une source inhabituelle de neurones située en dehors du cerveau. C’est elle qui alimente le cerveau des pieuvres, des calmars et plus largement des céphalopodes, lequel connaît un développement spectaculaire dans les mois qui suivent la naissance.",
+          "t": "Le ramen est-il une soupe ?",
+          "l": "https://www.courrierinternational.com/article/le-courrier-des-recettes-le-ramen-est-il-une-soupe_288445",
+          "d": "2026-12-05",
+          "r": "Cette journaliste du “Japan Times” ne pensait pas déclencher une telle controverse quand elle a interrogé ses connaissances. Comment qualifier le célèbre plat de nouilles inspiré de la cuisine chinoise, son bouillon savoureux et ses nombreuses variantes ?",
           "c": [
-            "Biologie"
+            "Le Courrier des recettes"
           ]
         },
         {
-          "t": "En Irak, des djihadistes français jugés lors de “procès de masse” contre l’État islamique",
-          "l": "https://www.courrierinternational.com/article/terrorisme-en-irak-des-djihadistes-francais-juges-lors-de-proces-de-masse-contre-l-etat-islamique_292639",
-          "d": "2026-12-04",
-          "r": "Transférés en 2025 depuis les prisons kurdes de Syrie où ils étaient détenus, 47 djihadistes français de l’État islamique ont comparu ces deux derniers mois devant la justice irakienne. La grande majorité d’entre eux, qui affirment avoir renié leurs convictions et souhaitent rentrer en France, ont été condamnés à des peines allant jusqu’à la réclusion à perpétuité.",
+          "t": "“Au revoir”, ou plutôt “adieu”, la langue française",
+          "l": "https://www.courrierinternational.com/article/vu-du-royaume-uni-au-revoir-ou-plutot-adieu-la-langue-francaise_289912",
+          "d": "2026-12-05",
+          "r": "Alors que se tenait au Cambodge le mois dernier le 20e sommet de l’Organisation internationale de la francophonie, un chroniqueur britannique dresse dans les colonnes du “Spectator” un constat cynique. La langue de Molière est lentement mais sûrement en voie de disparition dans le monde, et les Français ne peuvent s’en prendre qu’à eux-mêmes.",
           "c": [
-            "Terrorisme"
-          ]
-        },
-        {
-          "t": "La Grèce va aménager un abri souterrain à Athènes, “au cas où”",
-          "l": "https://www.courrierinternational.com/article/defense-la-grece-va-amenager-un-abri-souterrain-a-athenes-au-cas-ou_292641",
-          "d": "2026-12-04",
-          "r": "Le ministre de la Défense grec a annoncé la construction prochaine d’un abri souterrain d’une capacité de 1 000 personnes. Le projet s’inscrit dans une large réforme de la politique de défense du pays, engagée ces dernières années, et ne manque pas de secouer la presse grecque.",
-          "c": [
-            "Défense"
-          ]
-        },
-        {
-          "t": "Russie : une explosion fait cinq morts à Sarov, berceau de la bombe atomique soviétique",
-          "l": "https://www.courrierinternational.com/article/incendie-russie-une-explosion-fait-cinq-morts-a-sarov-berceau-de-la-bombe-atomique-sovietique_292713",
-          "d": "2026-12-04",
-          "r": "Un incendie s’est déclaré à Sarov, une ville fermée de l’époque soviétique destinée à la fabrication d’armement, y compris nucléaire. Les flammes auraient été maîtrisées et aucune fuite radioactive n’aurait été constatée, mais cinq employés sont morts.",
-          "c": [
-            "Incendie"
-          ]
-        },
-        {
-          "t": "La Chine, de la domination industrielle à la suprématie militaire",
-          "l": "https://www.courrierinternational.com/une/une-du-jour-la-chine-de-la-domination-industrielle-a-la-suprematie-militaire_292635",
-          "d": "2026-12-04",
-          "r": "Il est urgent que les États-Unis et leurs alliés européens et asiatiques unissent leurs forces industrielles et commerciales pour faire pièce à la Chine, dont la percée dans la robotique et l’intelligence artificielle constitue une menace pour la paix, alerte “The Economist”.",
-          "c": [
-            "Une du jour"
-          ]
-        },
-        {
-          "t": "“Trinity”, sur Netflix : rarement un thriller dans un sous-marin aura sombré aussi bas",
-          "l": "https://www.courrierinternational.com/article/serie-trinity-sur-netflix-rarement-un-thriller-dans-un-sous-marin-aura-sombre-aussi-bas_292630",
-          "d": "2026-12-04",
-          "r": "La série “Trinity”, mise en ligne sur Netflix le 1er décembre, est accueillie avec ironie et sarcasmes par la presse britannique. L’ensemble est trop bourré d’invraisemblances pour pouvoir se prendre autant au sérieux.",
-          "c": [
-            "Série"
-          ]
-        },
-        {
-          "t": "Avec le retour d’Edmundo González, combien de présidents y a-t-il au Venezuela ?",
-          "l": "https://www.courrierinternational.com/article/politique-avec-le-retour-d-edmundo-gonzalez-combien-de-presidents-y-a-t-il-au-venezuela_292714",
-          "d": "2026-12-04",
-          "r": "Le retour d’exil du candidat qui affirme avoir battu Nicolás Maduro en 2024 est une victoire symbolique. Le pouvoir réel, lui, reste aux mains de Delcy Rodríguez, avec l’aval des États-Unis.",
-          "c": [
-            "Politique"
-          ]
-        },
-        {
-          "t": "Le rapprochement avec l’Arabie saoudite, un pari risqué pour la Syrie d’El-Charaa",
-          "l": "https://www.courrierinternational.com/article/alliances-le-rapprochement-avec-l-arabie-saoudite-un-pari-risque-pour-la-syrie-d-el-charaa_292625",
-          "d": "2026-12-04",
-          "r": "Quatre soldats, dont le chef de la marine syrienne, ont été tués et plusieurs autres blessés sur le sol saoudien. Un “accident”, selon les communiqués officiels syrien et saoudien. Des observateurs évoquent quant à eux une attaque des houthistes yéménites. Quoi qu’il en soit, l’événement expose la nouvelle implication de la Syrie dans la recomposition des alliances au Moyen-Orient.",
-          "c": [
-            "Alliances"
+            "Vu du Royaume-Uni"
           ]
         }
       ]
@@ -2248,147 +1816,75 @@
       "nom_site": "Challenges",
       "articles": [
         {
-          "t": "Christine Lagarde devient présidente du Forum économique de Davos après un vote unanime du Conseil d'administration",
-          "l": "https://www.challenges.fr/economie/christine-lagarde-devient-presidente-du-forum-economique-de-davos-apres-le-vote-unanime-du-conseil-dadministration_647416",
-          "d": "2026-12-04",
-          "r": "Le Conseil d’administration du Forum économique mondial a voté vendredi 4 décembre 2026 à l’unanimité en faveur de Christine Lagarde au poste de présidente. Elle prendra ses fonctions durant la seconde moitié du mois de mars, à condition que le comité d’éthique de la Banque centrale européenne donne son accord.",
-          "c": [
-            "Économie"
-          ]
-        },
-        {
-          "t": "Des chiens policiers robots dans les rues de sa capitale : le Kazakhstan, ce nouveau champion improbable de l’IA dans le monde",
-          "l": "https://www.challenges.fr/entreprise/tech-numerique/des-chiens-policiers-robots-dans-les-rues-de-sa-capitale-le-kazakhstan-ce-nouveau-champion-improbable-de-lia-dans-le-monde_647410",
-          "d": "2026-12-04",
-          "r": "Des robots qui inspectent les oléoducs aux chiens policiers équipés de la reconnaissance faciale, le Kazakhstan mise sur l’IA pour moderniser son industrie et ses services publics. Une stratégie qui nourrit aussi les craintes d’un renforcement de la surveillance de la population.",
+          "t": "« Nous allons assister à un nombre de cyberattaques jamais vu dans l’histoire » : Bill Gates s’inquiète de l’absence de réglementation de l’IA",
+          "l": "https://www.challenges.fr/entreprise/tech-numerique/nous-allons-assister-a-un-nombre-de-cyberattaques-jamais-vu-dans-lhistoire-bill-gates-sinquiete-de-labsence-de-reglementation-de-lia_647419",
+          "d": "2026-12-05",
+          "r": "À l’occasion d’un entretien avec le journal The Economist, le milliardaire et cofondateur de Microsoft, Bill Gates, s’est entretenu sur ses attentes pour l’intelligence artificielle dans les années à venir.",
           "c": [
             "Tech - Numérique"
           ]
         },
         {
-          "t": "Le développement de l’IA doit-il se faire au niveau européen ou non ? Cinq candidats à l'élection présidentielle ont donné leur réponse",
-          "l": "https://www.challenges.fr/politique/le-developpement-de-lia-doit-il-se-faire-au-niveau-europeen-ou-non-cinq-candidats-a-lelection-presidentielle-ont-donne-leur-reponse_647414",
-          "d": "2026-12-04",
-          "r": "BFMTV a organisé un débat au Grand Palais en marge du sommet Adopt AI qui a lieu ce 3 et 4 décembre. Gabriel Attal, Marine Le Pen, Édouard Philippe, Bruno Retailleau et Raphaël Glucksmann se sont confrontés sur l’importance accordée à l’Europe dans ce nouveau secteur.",
+          "t": "2 000 fichiers volés chez Google, un enregistreur caché chez OpenAI : enquête sur l’espionnage qui ébranle la Silicon Valley",
+          "l": "https://www.challenges.fr/entreprise/tech-numerique/2-000-fichiers-voles-chez-google-un-enregistreur-cache-chez-openai-enquete-sur-lespionnage-qui-ebranle-la-silicon-valley_647418",
+          "d": "2026-12-05",
+          "r": "Même avant le scandale Jensen Huang, les responsables du renseignement et les grandes entreprises technologiques s'inquiétaient d'une menace croissante de la part d'adversaires étrangers. L'administration Trump a montré peu d'intérêt.",
           "c": [
-            "Politique"
+            "Tech - Numérique"
           ]
         },
         {
-          "t": "PTZ « parentalité », dette immobilière effacée au troisième enfant… comment le logement devient une arme politique pour enrayer la baisse de la natalité",
-          "l": "https://www.challenges.fr/politique/ptz-parentalite-dette-immobiliere-effacee-au-troisieme-enfant-comment-le-logement-devient-une-arme-politique-pour-enrayer-la-baisse-de-la-natalite_647407",
-          "d": "2026-12-04",
-          "r": "Du prêt à taux zéro « parentalité » du gouvernement à l’effacement d’une partie de la dette immobilière au troisième enfant proposé par le RN, les mesures liant accession à la propriété et natalité se multiplient. Si les difficultés d’accès au logement constituent effectivement un frein aux projets parentaux actuellement en berne, l’efficacité de ces dispositifs reste à démontrer.",
+          "t": "« J’ai l’impression que c’est pareil qu’avant, voire pire » : au Venezuela, la relance de l’industrie pétrolière sous la tutelle de Trump laisse la population sur le carreau",
+          "l": "https://www.challenges.fr/monde/jai-limpression-que-cest-pareil-quavant-voire-pire-au-venezuela-la-relance-de-lindustrie-petroliere-sous-la-tutelle-de-trump-laisse-la-population-sur-le-carreau_647284",
+          "d": "2026-12-05",
+          "r": "La production d’or noir du pays repart à la hausse, les revenus s’envolent et Washington garde la main sur leur circulation. Dans les régions exploitantes, la population reste prisonnière de la misère.",
           "c": [
-            "Politique"
+            "Monde"
           ]
         },
         {
-          "t": "Où va précisément l'argent que vous donnez au Téléthon ?",
-          "l": "https://www.challenges.fr/economie/ou-va-precisement-largent-que-vous-donnez-au-telethon_647412",
-          "d": "2026-12-04",
-          "r": "La 40e édition du Téléthon se tient ce vendredi 4 et ce samedi 5 décembre. Chaque année, l’événement permet de récolter des dizaines de millions d’euros de dons afin de financer la recherche médicale et de trouver des traitements contre les maladies rares. Mais alors, qui reçoit cet argent et comment est-il précisément dépensé ?",
-          "c": [
-            "Économie"
-          ]
-        },
-        {
-          "t": "« Il n’y a pas de société prospère sans solidarité » : comment AXA fait vivre cette conviction de son fondateur iconique Claude Bébéar",
-          "l": "https://www.challenges.fr/entreprise/il-ny-a-pas-de-societe-prospere-sans-solidarite-comment-axa-fait-vivre-cette-conviction-de-son-fondateur-iconique-claude-bebear_647404",
-          "d": "2026-12-04",
-          "r": "Un an après le décès du fondateur d’AXA, le grand Prix Claude Bébéar organisé par le groupe distingue deux associations engagées : « Graine d’orateur » et « 1 001 mots ». Une remise de prix devant un parterre de personnalités, de Frédéric Mazzella à Audrey Azoulay, à laquelle Challenges a assisté.",
-          "c": [
-            "Entreprise"
-          ]
-        },
-        {
-          "t": "LDDS : pourquoi la Cour des comptes veut mieux encadrer ce livret d’épargne détenu par 27 millions de Français",
-          "l": "https://www.challenges.fr/argent-et-placements/ldds-pourquoi-la-cour-des-comptes-veut-mieux-encadrer-ce-livret-depargne-detenu-par-27-millions-de-francais_647402",
-          "d": "2026-12-04",
-          "r": "La Cour des comptes vient de publier un rapport sur un des produits d’épargne préférés des Français : le livret de développement durable et solidaire (LDDS) détenu par 27 millions de Français qui montre que ce livret n’atteint forcément pas ses objectifs.",
-          "c": [
-            "Argent et Placements"
-          ]
-        },
-        {
-          "t": "« Faites-vous plaisir, c’est pour la bonne cause » : Rolex, Ferrari… plus de 2 millions d'euros récoltés aux enchères avec des biens saisis à des criminels",
-          "l": "https://www.challenges.fr/economie/faites-vous-plaisir-cest-pour-la-bonne-cause-rolex-ferrari-plus-de-2-millions-deuros-recoltes-aux-encheres-avec-des-biens-saisis-a-des-criminels_647399",
-          "d": "2026-12-04",
-          "r": "À la cour d’appel de Paris, l’Agrasc (agence de gestion et de recouvrement des avoirs saisis et confisqués) pour fêter ses 15 ans a mis en vente 120 lots de luxe et 4 000 personnes ont fait monter les enchères.",
-          "c": [
-            "Économie"
-          ]
-        },
-        {
-          "t": "La France peut-elle vraiment ramener son déficit à 5 % ? L’OCDE n’y croit pas pour 2027 (ni même pour 2028)",
-          "l": "https://www.challenges.fr/economie/la-france-peut-elle-vraiment-ramener-son-deficit-a-5-locde-ny-croit-pas-pour-2027-ni-meme-pour-2028_647398",
-          "d": "2026-12-04",
-          "r": "Dans ses nouvelles prévisions économiques publiées ce vendredi 4 décembre, l’OCDE table sur un déficit public de 5,5 % du PIB en 2027, loin de l’objectif du gouvernement. La dette française devrait, elle, continuer de s’envoler.",
-          "c": [
-            "Économie"
-          ]
-        },
-        {
-          "t": "Près d’une offre sur deux sous les 25 000 euros brut par an : à quel salaire s’attendre quand on cherche un emploi ?",
-          "l": "https://www.challenges.fr/economie/pres-dune-offre-sur-deux-sous-les-25-000-euros-brut-par-an-a-quel-salaire-sattendre-quand-on-cherche-un-emploi_647395",
-          "d": "2026-12-04",
-          "r": "Une offre d’emploi sur cinq est proposée au smic… et près d’une sur deux à moins de 25 000 euros brut par an. Le récent baromètre Hellowork réalisé à partir des annonces recensées sur son site reflète un marché du travail avec des salaires qui se resserrent vers le bas. Un constat qui renforce l’idée d’un paysage économique morose.",
-          "c": [
-            "Économie"
-          ]
-        },
-        {
-          "t": "Marine Le Pen envisage de nommer des ministres LR, Raphaël Glucksmann trop près du PS… les indiscrétions politiques de Challenges",
-          "l": "https://www.challenges.fr/politique/marine-le-pen-envisage-de-nommer-des-ministres-lr-raphael-glucksmann-trop-pres-du-ps-les-indiscretions-politiques-de-challenges_647392",
-          "d": "2026-12-04",
-          "r": "Dans les indiscrétions politiques de Challenges cette semaine, retrouvez aussi Jérémie Patrier-Leitus et son nouveau défi : relancer la candidature d’Édouard Philippe. Ou encore le maire de Limoges qui veut fédérer les élus autour de David Lisnard.",
-          "c": [
-            "Politique"
-          ]
-        },
-        {
-          "t": "Cette plante singulière a toujours permis la conciliation des contraires : l’incroyable saga de l’artichaut à travers les siècles",
-          "l": "https://www.challenges.fr/le-plein-didees/cette-plante-singuliere-a-toujours-permis-la-conciliation-des-contraires-lincroyable-saga-de-lartichaut-a-travers-les-siecles_647390",
-          "d": "2026-12-04",
-          "r": "Dans le livre fort goûteux « L’artichaut, une Histoire culturelle », l’historien Florent Quellier raconte comment la réinvention d’un simple chardon indigeste en légume fleur comestible délicieux a été rendue possible. Par le miracle des coopérations et malgré les empoignades des croisades et autres bagarres sanglantes du monde méditerranéen. Dans notre époque où tout divise, cette saga fait métaphore : elle fusionne et unit là où tout semble appelé à se défaire.",
-          "c": [
-            "Le plein d'idées"
-          ]
-        },
-        {
-          "t": "Après la voiture et le smartphone, le vélo ne s'achète plus, il se loue !",
-          "l": "https://www.challenges.fr/partenaires/apres-la-voiture-et-le-smartphone-le-velo-ne-sachete-plus-il-se-loue_647359",
-          "d": "2026-12-04",
-          "r": "80 % des voitures électriques neuves immatriculées en France sont désormais acquises en LOA ou LLD. Une inversion de tendance de la consommation qui répond à de nouveaux usages. Le vélo électrique emprunte le même chemin. La clarification réglementaire du Bulletin officiel de la Sécurité sociale (BOSS) parue en mai 2026 donne un coup d’accélérateur. Déjà présent chez les grands groupes du CAC 40 et les ETI, Zenride veut faire de ce « leasing vélo » le réflexe de la mobilité quotidienne.",
-          "c": [
-            "Partenaires"
-          ]
-        },
-        {
-          "t": "Spatial, data centers ou robotique : les équipementiers automobiles doivent-ils se diversifier pour survivre ?",
-          "l": "https://www.challenges.fr/automobile/spatial-data-centers-ou-robotique-les-equipementiers-automobiles-doivent-ils-se-diversifier-pour-survivre_647369",
-          "d": "2026-12-04",
-          "r": "Face à une industrie automobile qui se repose de plus en plus sur le logiciel et une concurrence chinoise exacerbée, les équipementiers doivent se réinventer. C’est la conclusion d’une étude des experts de Lazard et Roland Berger publiée ce vendredi 4 décembre, qui fait état d’un « bilan sombre » pour le secteur.",
+          "t": "« Je veux que les consommateurs français voient BYD comme une marque française » : les constructeurs chinois exploitent les surcapacités industrielles européennes",
+          "l": "https://www.challenges.fr/automobile/je-veux-que-les-consommateurs-francais-voient-byd-comme-une-marque-francaise-les-constructeurs-chinois-exploitent-les-surcapacites-industrielles-europeennes_647304",
+          "d": "2026-12-05",
+          "r": "Les marques de l’ex-empire du Milieu, en panne chez elles, lorgnent les capacités industrielles du Vieux Continent, pour éviter droits de douane et quotas. Comme BYD, qui a annoncé le rachat du site d’Hambach, en Moselle.",
           "c": [
             "Automobile"
           ]
         },
         {
-          "t": "Arnaques en ligne : qu'est-ce que Protected, l'application qui protège les particuliers ?",
-          "l": "https://www.challenges.fr/entreprise/banque-et-assurance/arnaques-en-ligne-quest-ce-que-protected-lapplication-qui-protege-les-particuliers_647358",
-          "d": "2026-12-04",
-          "r": "Les arnaques au faux conseiller bancaire, et plus largement les fraudes en ligne, touchent les particuliers, et fragilisent aussi la confiance dans les entreprises dont l’image est usurpée par les hackeurs. Rémy Martino, Directeur Général de Protected, explique comment son application protège et accompagne les particuliers.",
+          "t": "Plus de 4 semaines par an : pourquoi la durée des arrêts maladie augmente plus rapidement en France que dans le reste de l’OCDE",
+          "l": "https://www.challenges.fr/vie-de-lentreprise/vie-de-bureau/plus-de-4-semaines-par-an-la-duree-des-arrets-maladies-augmente-plus-rapidement-en-france-que-dans-le-reste-de-locde_647417",
+          "d": "2026-12-05",
+          "r": "Dans une note publiée mercredi 2 décembre, l’OCDE révèle que la durée des arrêts maladie ne fait qu’augmenter depuis une décennie. Si la tendance est générale, la France s’illustre particulièrement, avec un allongement des absences plus important que la moyenne des pays de l’organisation.",
           "c": [
-            "Banque et Assurance"
+            "Vie de bureau"
           ]
         },
         {
-          "t": "EDITO. Il aurait pu être le pire cauchemar des présidentiables : Teddy Riner, la candidature ne sert désormais plus à rien",
-          "l": "https://www.challenges.fr/politique/edito-il-aurait-pu-etre-le-pire-cauchemar-des-presidentiables-teddy-riner-la-candidature-ne-sert-desormais-plus-a-rien_647375",
-          "d": "2026-12-04",
-          "r": "Alors qu’il existe un espace pour un candidat populaire sans être populiste, le quintuple champion olympique de judo a tout gâché. Mal préparé, mal entouré, il n’apporte pas le souffle nouveau escompté. Pourquoi s’acharner en politique, alors que d’autres titres l’attendent aux jeux Olympiques de Los Angeles 2028 ?",
+          "t": "« Les patrons l’appellent pour cogner » : de Rachida Dati à Vincent Bolloré, enquête sur Olivier Baratelli, le redouté pénaliste au service des puissants",
+          "l": "https://www.challenges.fr/entreprise/les-patrons-lappellent-pour-cogner-de-rachida-dati-a-vincent-bollore-enquete-sur-olivier-baratelli-le-redoute-penaliste-au-service-des-puissants_647386",
+          "d": "2026-12-05",
+          "r": "L’avocat de 62 ans et son associée Céline Astolfe défendront l’industriel lors de l’audience qui débute le 7 décembre. Ce pénaliste redouté impose une pression maximale dans les prétoires comme dans son cabinet.",
           "c": [
-            "Politique"
+            "Entreprise"
+          ]
+        },
+        {
+          "t": "On a testé le Dacia Striker : entre SUV, berline et break, ce drôle de compromis qui rappelle la Citroën C5 X tient-il la route ?",
+          "l": "https://www.challenges.fr/automobile/essais/on-a-teste-le-dacia-striker-entre-suv-berline-et-break-ce-drole-de-compromis-qui-rappelle-la-citroen-c5-x-tient-il-la-route_647371",
+          "d": "2026-12-05",
+          "r": "Ni SUV, ni berline, ni break, mais un peu des trois, le Striker étend la gamme Dacia vers le haut. Sa recette rappelle la défunte Citroën C5 X… avec un prix Dacia, à partir de 23 490 euros. En reprenant la base du Bigster avec des motorisations éprouvées, le succès commercial est à portée de main.",
+          "c": [
+            "Essais"
+          ]
+        },
+        {
+          "t": "À la Défense, plus de 500 000 m² de bureaux pourraient être reconvertis : pourquoi la transformation du quartier d’affaires patine",
+          "l": "https://www.challenges.fr/immobilier/a-la-defense-plus-de-500-000-m2-de-bureaux-pourraient-etre-reconvertis-pourquoi-la-transformation-du-quartier-daffaires-patine_647332",
+          "d": "2026-12-05",
+          "r": "À l’approche du Salon de l’investissement immobilier (Simi), du 8 au 10 décembre à Paris, le quartier d’affaires attire malgré de forts écarts de prix. Pour émerger, les projets cherchent aujourd’hui une meilleure rentabilité.",
+          "c": [
+            "Immobilier"
           ]
         }
       ]
@@ -2397,183 +1893,147 @@
       "nom_site": "La Tribune",
       "articles": [
         {
-          "t": "Christine Lagarde élue à la présidence du Forum économique mondial",
-          "l": "https://www.latribune.fr/article/economie/2319477701950114/christine-lagarde-elue-a-la-presidence-du-forum-economique-mondial",
-          "d": "2026-12-04",
-          "r": "Christine Lagarde a été désignée à l’unanimité à la présidence du Forum économique mondial, qui organise chaque année le sommet de Davos. L’actuelle présidente de la BCE quittera ses fonctions à Francfort le 7 février prochain.",
+          "t": "Drones, sabotages, cyberattaques... L'Estonie en première ligne face aux Russes",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/12730673993012/drones-sabotages-cyberattaques-lestonie-en-premiere-ligne-face-aux-russes",
+          "d": "2026-12-05",
+          "r": "Cible du Kremlin, le pays balte a fermé cette semaine sa frontière avec la Russie. En solidarité, le ministre des Affaires étrangères français s’y est rendu hier, où il a annoncé de nouvelles sanctions.",
+          "c": [
+            "La Tribune Dimanche Premium"
+          ]
+        },
+        {
+          "t": "Léon Marchand, l’empereur du milieu",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/sports/99613797515174/leon-marchand-l-empereur-du-milieu",
+          "d": "2026-12-05",
+          "r": "Avec quatre records du monde, un par finale, aux Mondiaux en petit bassin de Pékin, Léon Marchand continue d’écrire sa légende. Maxime Grousset a aussi été sacré champion du monde, samedi 4 décembre.",
+          "c": [
+            "La Tribune Dimanche"
+          ]
+        },
+        {
+          "t": "187 parlementaires de la droite et du centre réclament un débat entre leurs quatre candidats pour éviter un second tour « entre la colère et la démagogie »",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/politique/55570544120168/187-parlementaires-de-la-droite-et-du-centre-reclament-un-debat-entre-leurs-quatre-candidats-pour-eviter-un-second-tour-entre-la-colere-et-la-demagogie",
+          "d": "2026-12-05",
+          "r": "EXCLUSIF. Dans une tribune publiée exclusivement par « La Tribune Dimanche », 187 parlementaires LR, Renaissance, Horizons, MoDem et Liot invitent Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau à s’exprimer devant eux.",
+          "c": [
+            "La Tribune Dimanche"
+          ]
+        },
+        {
+          "t": "Olivier Gavalda, directeur général de Crédit Agricole S.A. : « Les crédits immobiliers à taux fixes pourraient disparaître »",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/40101838054859/olivier-gavalda-directeur-general-de-credit-agricole-les-credits-a-taux-fixes-pourraient-disparaitre",
+          "d": "2026-12-05",
+          "r": "ENTRETIEN EXCLUSIF – Le président de la Fédération bancaire française alerte sur la perte de compétitivité des banques européennes face à leurs concurrentes américaines. Et sur le risque de voir les taux fixes disparaître en France.",
+          "c": [
+            "La Tribune Dimanche Premium"
+          ]
+        },
+        {
+          "t": "Au Havre, Mélenchon snobe Philippe et cible Lisnard",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/politique/1513271057229414/au-havre-melenchon-snobe-philippe-et-cible-lisnard",
+          "d": "2026-12-05",
+          "r": "Lors d'un meeting au Havre samedi, le candidat de LFI a concentré ses attaques sur le maire de Cannes qui le concurrence désormais pour une qualification au second tour.",
+          "c": [
+            "La Tribune Dimanche Premium"
+          ]
+        },
+        {
+          "t": "Emmanuel Grégoire veut rebaptiser une avenue en mémoire de Malik-Oussekine",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/societe/55628154683623/emmanuel-gregoire-veut-rebaptiser-une-avenue-en-memoire-de-malik-oussekine",
+          "d": "2026-12-05",
+          "r": "Le maire de Paris annoncera rebaptiser une avenue au nom de Malik Oussekine dimanche, à l'occasion lors de la commémoration de la mort de l’étudiant sous les coups de policiers.",
+          "c": [
+            "La Tribune Dimanche Premium"
+          ]
+        },
+        {
+          "t": "Florian Grill, président de la fédération française de rugby : « On a aligné les planètes »",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/sports/42726868693849/florian-grill-president-de-la-federation-francaise-de-rugby-on-a-aligne-les-planetes",
+          "d": "2026-12-05",
+          "r": "Le dirigeant entend faire des succès sportifs du XV de France le moteur d’une transformation durable. Hier, il a officialisé CMA CGM comme nouveau sponsor maillot.",
+          "c": [
+            "La Tribune Dimanche Premium"
+          ]
+        },
+        {
+          "t": "Leïla Bekhti : « Crier tout bas n’est pas trop mon genre »",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/23741527934586/leila-bekhti-crier-tout-bas-n-est-pas-trop-mon-genre",
+          "d": "2026-12-05",
+          "r": "Dans le rôle d’une garde-cimetière résiliente, l’actrice illumine le nouveau film de Jean-Pierre Jeunet, « Changer l’eau des fleurs »._",
+          "c": [
+            "La Tribune Dimanche Premium"
+          ]
+        },
+        {
+          "t": "OPINION. « Outil ou changement de paradigme ? Penser l'école à l'ère de l'IA », par Bertrand Gaufryau, essayiste",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/64786001802081/opinion-outil-ou-changement-de-paradigme-penser-lecole-a-lere-de-lia-par-bertrand-gaufryau-essayiste",
+          "d": "2026-12-05",
+          "r": "L’avenir de l’école et de la façon d’enseigner est au cœur du défi de l’intelligence artificielle. Bertrand Gaufryau nous livre des pistes de réflexion issues de son expérience de chef d'établissement.",
+          "c": [
+            "La Tribune Dimanche"
+          ]
+        },
+        {
+          "t": "Grève des remorqueurs reconduite dans les ports français: le trafic des navires commerciaux toujours bloqué",
+          "l": "https://www.latribune.fr/article/transports/17440772157403/greve-des-remorqueurs-reconduite-dans-les-ports-francais-le-trafic-des-navires-commerciaux-toujours-bloque",
+          "d": "2026-12-05",
+          "r": "La grève des marins remorqueurs dans les grands ports français s'enlise. Ils défendent leur affiliation au pavillon français, remise en cause par la Commission européenne.",
+          "c": [
+            "Transports"
+          ]
+        },
+        {
+          "t": "Avions furtifs, robots soldats… La Chine va parader à l'occasion de son plus grand salon aéronautique",
+          "l": "https://www.latribune.fr/article/defense-aerospatiale/1387983419724214/avions-furtifs-robots-soldats-la-chine-va-parader-a-loccasion-de-son-plus-grand-salon-aeronautique",
+          "d": "2026-12-05",
+          "r": "La 16ème édition du salon aéronautique de Zhuhaï se tiendra du 7 au 13 décembre, dans un contexte géopolitique particulier. L'occasion pour la Chine de mettre en avant ses dernières avancées technologiques dans la défense et le civil.",
+          "c": [
+            "Défense et Aérospatiale"
+          ]
+        },
+        {
+          "t": "Conflit au Moyen-Orient: trois pétroliers attaqués au large des Émirats",
+          "l": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/123572849186114/conflit-au-moyen-orient-trois-petroliers-attaques-au-large-des-emirats",
+          "d": "2026-12-05",
+          "r": "Les tensions au niveau du détroit d'Ormuz persistent, comme en atteste l'attaque de trois pétroliers dans le golfe d'Oman. Alors que des blessés sont à déplorer, le transit du pétrole au niveau de cette zone stratégique reste délicat.",
+          "c": [
+            "Energie et Industrie"
+          ]
+        },
+        {
+          "t": "Pourquoi la compagnie aérienne SpiceJet suspend ses vols une semaine durant",
+          "l": "https://www.latribune.fr/article/defense-aerospatiale/aeronautique-defense/15764501496153/pourquoi-la-compagnie-aerienne-spicejet-suspend-ses-vols-une-semaine-durant",
+          "d": "2026-12-05",
+          "r": "Sur fond de flambée du prix du kérosène, la compagnie indienne SpiceJet a décidé de suspendre ses vol pendant une semaine. Depuis plusieurs mois, le transporteur traverse une passe difficile.",
+          "c": [
+            "Défense et Aérospatiale"
+          ]
+        },
+        {
+          "t": "Prix du lait: Lactalis accorde une hausse, une bonne nouvelle pour les éleveurs",
+          "l": "https://www.latribune.fr/article/economie/agroconso/1156137340156414/prix-du-lait-lactalis-accorde-une-hausse-une-bonne-nouvelle-pour-les-eleveurs",
+          "d": "2026-12-05",
+          "r": "Le numéro un français du lait, Lactalis, a annoncé une revalorisation partielle du prix du lait. De quoi contribuer à soutenir l'activité des éleveurs.",
           "c": [
             "Économie"
           ]
         },
         {
-          "t": "Aéroports, SNCF, énergie : comment la filiale cloud de Thales et IBM sécurisent la maintenance des infrastructures critiques en France",
-          "l": "https://www.latribune.fr/article/tech/22195057828641/aeroports-sncf-energie-comment-la-filiale-cloud-de-thales-et-ibm-securisent-la-maintenance-des-infrastructures-critiques-en-france",
-          "d": "2026-12-04",
-          "r": "Annoncé ce vendredi 4 décembre lors du sommet AdoptAI, le déploiement de la suite logicielle de maintenance prédictive Maximo d’IBM sur l’infrastructure qualifiée SecNumCloud de S3NS — coentreprise de Thales et Google Cloud — marque une première pour un logiciel majeur d’IBM en France.",
+          "t": "Le géant des puces TSMC dégaine 100 milliards de dollars d'investissements supplémentaires aux États-Unis",
+          "l": "https://www.latribune.fr/article/economie/2848136500729214/le-geant-des-puces-tsmc-degaine-100-milliards-de-dollars-dinvestissements-supplementaires-aux-etats-unis",
+          "d": "2026-12-05",
+          "r": "Le patron du géant des puces électronique TSMC a annoncé vouloir investir 100 milliards de dollars de plus que prévu pour son gigantesque campus installé en Arizona.",
           "c": [
-            "Tech & IA Premium"
+            "Économie"
           ]
         },
         {
-          "t": "Hauts-de-France : près de 71 % des entreprises créées en 2018 ont passé le cap des cinq ans, selon l’Insee",
-          "l": "https://www.latribune.fr/article/economie/75790301859713/hauts-de-france-pres-de-71-des-entreprises-creees-en-2018-ont-passe-le-cap-des-cinq-ans-selon-l-insee",
-          "d": "2026-12-04",
-          "r": "Près de 71 % des entreprises créées en 2018 dans les Hauts-de-France étaient toujours actives cinq ans plus tard, un niveau légèrement supérieur à la moyenne nationale (69 %) et en nette hausse par rapport à la génération 2014. L’étude de l’Insee détaille l’impact du choc Covid-19, les écarts sectoriels et le poids de l’expérience des créateurs.",
+          "t": "Budget 2027 : le gouvernement n'exclut ni le 49.3, ni l'ordonnance budgétaire, mais s'inquiète fortement d'une loi spéciale",
+          "l": "https://www.latribune.fr/article/economie/2378064514105914/budget-2027-le-gouvernement-nexclut-ni-le-49-3-ni-lordonnance-budgetaire-mais-sinquiete-fortement-dune-loi-speciale",
+          "d": "2026-12-05",
+          "r": "L'exécutif se prépare à plusieurs scénarios budgétaires d'ici la fin décembre, tout en privilégiant le recours à l'article 49.3 de la Constitution qui permettrait d'adopter un texte sur mesure. À l’inverse, l'absence de budget serait une « catastrophe », selon le gouvernement.",
           "c": [
             "Économie Premium"
-          ]
-        },
-        {
-          "t": "Rachat de SFR : les négociations sociales s’enlisent, la signature de dimanche reste incertaine",
-          "l": "https://www.latribune.fr/article/tech/telecoms/22465429336582/rachat-de-sfr-les-negociations-sociales-s-enlisent-la-signature-de-dimanche-reste-incertaine",
-          "d": "2026-12-04",
-          "r": "Le consortium (Bouygues Telecom, Free et Orange) est censé signer dimanche avec Altice la documentation juridique définitive de l’opération. Mais le volet social bloque et cette date n’a jamais été confirmée par les opérateurs.",
-          "c": [
-            "Tech & IA Premium"
-          ]
-        },
-        {
-          "t": "Vatry, c'est fini",
-          "l": "https://air-cosmos.latribune.fr/article/aviation-civile/55971855050814/vatry-cest-fini",
-          "d": "2026-12-04",
-          "r": "Comme attendu, le Conseil départemental de la Marne a décidé à l'unanimité la cessation progressive de l'activité commerciale de l'aéroport de Vatry, d'ici 2028.",
-          "c": [
-            "Air & Cosmos Premium"
-          ]
-        },
-        {
-          "t": "Périscolaire : 281 animateurs suspendus à Paris depuis début 2026, dont 108 pour suspicions de violences sexuelles",
-          "l": "https://www.latribune.fr/article/la-tribune-dimanche/societe/33856594723199/periscolaire-281-animateurs-suspendus-a-paris-depuis-debut-2026-dont-108-pour-suspicions-de-violences-sexuelles",
-          "d": "2026-12-04",
-          "r": "281 agents du périscolaire ont été suspendus par la Ville de Paris depuis le début de l'année 2026, dont 108 pour \"violences sexuelles supposées\" sur des enfants",
-          "c": [
-            "La Tribune Dimanche"
-          ]
-        },
-        {
-          "t": "Calcul haute performance : « Notre carnet de commandes est déjà rempli jusqu’à mi-2028 », annonce le PDG de Bull",
-          "l": "https://www.latribune.fr/article/tech/2206382052833314/calcul-haute-performance-notre-carnet-de-commandes-est-deja-rempli-jusqu-a-mi-2028-annonce-le-pdg-de-bull",
-          "d": "2026-12-04",
-          "r": "Un chiffre d’affaires record attendu pour 2025, de premiers contrats issus du partenariat avec Foxconn et Nvidia, un carnet de commandes entre 150 % et 200 % du chiffre d’affaires annuel… Emmanuel Le Roux, PDG de Bull, détaille la trajectoire du groupe français dans le calcul haute performance et l’intelligence artificielle.",
-          "c": [
-            "Tech & IA Premium"
-          ]
-        },
-        {
-          "t": "OPINION. « Croire en la France »",
-          "l": "https://www.latribune.fr/article/idees/2205008201336514/opinion-croire-en-la-france",
-          "d": "2026-12-04",
-          "r": "De baromètres sur le « moral des patrons » en analyses sur la baisse des investissements, le pessimisme fait (trop) souvent la une des journaux. Au point que « croire en la France » est devenu une conviction rare, qu’il faudrait presque justifier.",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "Industrial Accelerator Act : explications de texte à venir entre le gouvernement et Renault",
-          "l": "https://www.latribune.fr/article/entreprises-finance/industrie/2199685453530114/industrial-accelerator-act-explications-de-texte-a-venir-entre-le-gouvernement-et-renault",
-          "d": "2026-12-04",
-          "r": "Alors que les tractations politiques s’accélèrent à Bruxelles autour de l’avenir de l’industrie automobile en Europe, le ministre de l’Industrie Sébastien Martin a critiqué la sortie de Renault sur l’Industrial Accelerator Act (IAA). Le directeur général du constructeur, François Provost, doit être reçu à Bercy dans les prochains jours.",
-          "c": [
-            "Energie et Industrie Premium"
-          ]
-        },
-        {
-          "t": "OPINION. « L’eau n’est pas un business as usual. C’est une ressource stratégique »",
-          "l": "https://www.latribune.fr/article/idees/2193281383608514/opinion-l-eau-n-est-pas-un-business-as-usual-c-est-une-ressource-strategique",
-          "d": "2026-12-04",
-          "r": "Une conférence des Nations Unies sur le thème de l’eau se tiendra à Abu Dhabi du 8 au 10 décembre prochain.",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "François Kraus : « Ce qu’on mange, et surtout ce qu’on ne mange pas, est politiquement marqué »",
-          "l": "https://www.latribune.fr/article/la-tribune-dimanche/politique/47511479677353/francois-kraus-ce-qu-on-mange-et-surtout-ce-qu-on-ne-mange-pas-est-socialement-marque",
-          "d": "2026-12-04",
-          "r": "Peut-on deviner le vote de quelqu'un en regardant son assiette ? Pour Darwin Nutrition, l’Ifop a croisé les habitudes alimentaires des Français et leurs intentions de vote. François Kraus, directeur adjoint du département opinion, en décrypte les résultats.",
-          "c": [
-            "La Tribune Dimanche"
-          ]
-        },
-        {
-          "t": "OPINION. « \"Reprendre une entreprise\" : un verbe qui doit davantage se conjuguer au féminin »",
-          "l": "https://www.latribune.fr/article/idees/19131066876700/opinion-reprendre-une-entreprise-un-verbe-qui-doit-davantage-se-conjuguer-au-feminin",
-          "d": "2026-12-04",
-          "r": "Les chiffres sont connus : 500 000 entreprises seront à céder en France dans les 10 prochaines années. Rien que pour l’Île-de-France, ce sont 85 000 emplois qui sont menacés chaque année en l’absence de repreneur. La transmission d'entreprise n'est pas seulement un sujet patrimonial ou lié au départ à la retraite d'un dirigeant. C'est un enjeu de pérennité de notre tissu économique, de maintien des emplois, des savoir-faire et du lien social.",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "Producteur de câbles pour les environnements extrêmes, Lapp Muller fait face aux enjeux de souveraineté française",
-          "l": "https://www.latribune.fr/article/regions/provence-alpes-cote-d-azur/208831964702314/producteur-de-cables-pour-les-environnements-extremes-lapp-muller-fait-face-aux-enjeux-de-souverainete-francaise",
-          "d": "2026-12-04",
-          "r": "Dans le contexte géopolitique actuel, la production de matériel stratégique sur le sol français est devenue cruciale. Dans le golfe de Saint-Tropez, Lapp Muller, producteur de câbles spécialisés aux environnements extrêmes, est témoin du renforcement de l’ambition étatique d’autonomie, notamment du secteur de la défense.",
-          "c": [
-            "Régions Premium"
-          ]
-        },
-        {
-          "t": "L’allemand Boehringer Ingelheim investit 160 millions dans son usine à Toulouse pour les médicaments vétérinaires",
-          "l": "https://www.latribune.fr/article/entreprises-finance/industrie/33610645319652/l-allemand-boehringer-ingelheim-investit-160-millions-dans-son-usine-a-toulouse-pour-les-medicaments-veterinaires",
-          "d": "2026-12-04",
-          "r": "Le groupe pharmaceutique allemand a rapatrié depuis le Mexique vers Toulouse la fabrication de médicaments pour traiter les maladies chroniques des animaux. L’opération s’inscrit dans une montée en puissance globale de l’usine toulousaine qui exporte ses produits dans 76 pays.",
-          "c": [
-            "Energie et Industrie Premium"
-          ]
-        },
-        {
-          "t": "« Made in Europe » : plongée dans l’automobile turque qui tremble sous la menace du durcissement européen",
-          "l": "https://www.latribune.fr/article/transports/automobile/34049624578905/made-in-europe-plongee-dans-l-automobile-turque-qui-tremble-sous-la-menace-du-durcissement-europeen",
-          "d": "2026-12-04",
-          "r": "L’accord franco-allemand sur l’Industrial Accelerator Act durcit les critères de préférence européenne dans l’automobile et exclut à ce stade la Turquie. De Toyota à Mercedes-Benz et MAN, constructeurs et équipementiers redoutent une rupture des chaînes d’approvisionnement, des hausses de coûts et des représailles d’Ankara. La Tribune s’est rendue sur place.",
-          "c": [
-            "Transports Premium"
-          ]
-        },
-        {
-          "t": "OPINION. « Automobile : le prix de la panique » (Michel Santi)",
-          "l": "https://www.latribune.fr/article/idees/32104545040667/opinion-automobile-le-prix-de-la-panique-michel-santi",
-          "d": "2026-12-04",
-          "r": "Vendre Volkswagen aux Chinois avant qu'il ne soit trop tard ? Ce serait céder un actif stratégique au plus bas, à un acheteur financé, en dernier ressort, par nos propres déficits commerciaux.",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "OPINION. « L’IA gagnera-t-elle la présidentielle ? »",
-          "l": "https://www.latribune.fr/article/idees/34554413499505/opinion-l-ia-gagnera-t-elle-la-presidentielle",
-          "d": "2026-12-04",
-          "r": "À moins d'un an de la présidentielle, la France est entrée dans une séquence politique inédite, bouleversée par l’intelligence artificielle. Elle s’impose déjà comme un levier d’influence majeur dans le modelage des opinions. Après l’ère des réseaux sociaux, qui vit Trump instrumentaliser Facebook pour s’imposer, nous basculons dans une nouvelle ère de la manipulation, dont l’enjeu électoral est largement sous-estimé.",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "OPINION. « Les \"usines à arnaques\", ces multinationales de la fraude »",
-          "l": "https://www.latribune.fr/article/idees/30048542712962/opinion-les-usines-a-arnaques-ces-multinationales-de-la-fraude",
-          "d": "2026-12-04",
-          "r": "Derrière les faux investissements ou les arnaques sentimentales en ligne ne se cachent pas que des groupes isolés, mais bien une criminalité organisée. C’est le constat du Groupe d’action financière (GAFI), qui estime que les centres d’escroquerie organisés seraient à l’origine de pertes se chiffrant en dizaines de milliards de dollars sur les 500 milliards annuels de la fraude. Quel est leur secret ?",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "Otan : pourquoi l'accès à la NSPA reste un défi pour les industriels français ?",
-          "l": "https://air-cosmos.latribune.fr/article/strategies/28299695778793/otan-pourquoi-lacces-a-la-nspa-reste-un-defi-pour-les-industriels-francais",
-          "d": "2026-12-04",
-          "r": "Avec une activité en forte hausse, la NSPA offre des débouchés aux industriels français. Mais entre concurrence internationale, exigences administratives et pression concurrentielle, l'accès aux marchés de l'Otan reste complexe, notamment pour les petites et moyennes entreprises.",
-          "c": [
-            "Air & Cosmos Premium"
-          ]
-        },
-        {
-          "t": "Défense aérienne : le Luxembourg vise le SAMP/T NG pour un contrat record de 3 milliards d'euros",
-          "l": "https://www.latribune.fr/article/defense-aerospatiale/defense/1663094691426514/le-luxembourg",
-          "d": "2026-12-04",
-          "r": "Le Luxembourg devrait sélectionner au début de l'année prochaine le système de défense aérienne franco-italien SAMP/T. Le montant du contrat s'élèverait à trois milliards d'euros. Un contrat record dans le domaine de l'armement pour le Luxembourg",
-          "c": [
-            "Défense et Aérospatiale Premium"
           ]
         }
       ]
@@ -2787,21 +2247,21 @@
       "nom_site": "Pour la Science",
       "articles": [
         {
-          "t": "Homo erectus aurait vécu en Chine 200 000 ans de plus qu’on ne le pensait",
-          "l": "https://www.pourlascience.fr/sd/paleoanthropologie/homo-erectus-aurait-vecu-en-chine-200-000-ans-de-plus-qu-on-ne-le-pensait-29861.php",
-          "d": "2026-12-04",
-          "r": "Des fossiles découverts dans deux grottes du sud de la Chine révèlent que cette ancienne espèce humaine était plus adaptable et plus mobile qu’on ne l’imaginait.",
+          "t": "« Là où le sol pousse » : une exposition met en scène le sol, « placenta de l’humanité »",
+          "l": "https://www.pourlascience.fr/sr/art-science/la-ou-le-sol-pousse-une-exposition-met-en-scene-le-sol-placenta-de-l-humanite-29865.php",
+          "d": "2026-12-05",
+          "r": "L’artiste Anaïs Tondeur propose quinze installations qui donnent à voir ce qui se joue sous la surface des sols : de multiples alliances entre le vivant et l’inerte, sans lesquelles l’humanité n’existerait pas.",
           "c": [
-            "Paléoanthropologie"
+            "Art & science"
           ]
         },
         {
-          "t": "[La semaine en bref] Une nouvelle colle chromosomique ralentit l’horloge biologique",
-          "l": "https://www.pourlascience.fr/sr/revue-de-presse/la-semaine-en-bref-une-nouvelle-colle-chromosomique-ralentit-l-horloge-biologique-29859.php",
-          "d": "2026-12-04",
-          "r": "Une colle artificielle limite les anomalies chromosomiques qui s’accumulent dans les ovocytes et réduisent au fil des ans la capacité pour une femme de tomber enceinte ; métrologue et agences spatiales en désaccord pour fixer la future référence de temps lunaire. Et aussi : ça se confirme, les adolescents bougent de moins en moins",
+          "t": "Commerce : les garanties du « meilleur prix » démenties par la théorie des jeux",
+          "l": "https://www.pourlascience.fr/sd/economie/commerce-les-garanties-du-meilleur-prix-dementies-par-la-theorie-des-jeux-29862.php",
+          "d": "2026-12-05",
+          "r": "La théorie des jeux explique pourquoi les offres alléchantes d’alignement des prix sur le plus bas observé ailleurs, que pratiquent certaines enseignes, pourraient paradoxalement coûter plus cher aux consommateurs. Et pourquoi de nombreux magasins les suspendent pendant les soldes.",
           "c": [
-            "Revue de presse de la rédaction"
+            "Économie"
           ]
         }
       ]
@@ -2810,37 +2270,10 @@
       "nom_site": "Actu-Environnement",
       "articles": [
         {
-          "t": "Canicules, feux : l'État et ses experts préparent les prochains étés",
-          "l": "https://www.actu-environnement.com/ae/news/canicule-feux-foret-adaptation-2026-48891.php4#xtor=RSS-6",
-          "d": "2026-12-04",
-          "r": "Année la plus chaude jamais mesurée en France, 2026 serait pourtant « plutôt fraîche » dans une France à +4 °C. Au-delà du bilan, l'État, Météo-France et l'ONF ont surtout insisté sur ce qu'il faut changer avant l'été prochain.",
-          "c": [
-            "Politiques publiques"
-          ]
-        },
-        {
-          "t": "Maisons fissurées : les députés votent en faveur d'une meilleure indemnisation",
-          "l": "https://www.actu-environnement.com/ae/news/maisons-fissurees-rga-indemnisation-deputes-proposition-loi-ecologiste-48890.php4#xtor=RSS-6",
-          "d": "2026-12-04",
-          "r": "Dans le cadre de la niche parlementaire du groupe écologiste et social, l'Assemblée nationale a adopté, le 3 décembre 2026, en deuxième lecture, la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers fissurés, causés ...",
-          "c": [
-            "Villes et territoires"
-          ]
-        },
-        {
-          "t": "Lire notre dossier d'actu \"Électrification : la France passe à la vitesse supérieure\"",
-          "l": "https://www.actu-environnement.com/dossier-actu/plan-electrification-130#xtor=RSS-6",
-          "d": "2026-12-04",
-          "r": "« Quand nous importons du pétrole ou du gaz, nous importons en même temps les crises des autres. » Le 10 avril 2026, Sébastien Lecornu érigeait l'énergie en enjeu de sécurité nationale. Suivaient 22 mesures et un doublement des soutiens publics — ...",
-          "c": [
-            "Environnement"
-          ]
-        },
-        {
-          "t": "Un nouveau programme de prêts bonifiés pour financer l'électrification des petites entreprises",
-          "l": "https://www.actu-environnement.com/ae/news/nouveau-programme-prets-bonifies-cee-electrification-tpe-pme-48889.php4#xtor=RSS-6",
-          "d": "2026-12-04",
-          "r": "Dans le cadre des certificats d'économies d'énergie (CEE), un nouveau programme prévoit un système de prêts bonifiés, pour accompagner les TPE et PME de tout secteur d'activité, dans leurs projets d'électrification. Le ministère de la Transition é...",
+          "t": "Métaux critiques : les Vosges révèlent 13 zones prometteuses",
+          "l": "https://www.actu-environnement.com/ae/news/metaux-critiques-vosges-inventaire-brgm-48892.php4#xtor=RSS-6",
+          "d": "2026-12-05",
+          "r": "Premier des cinq chantiers de l'Inventaire des ressources minérales (IRM) à être achevé, le massif des Vosges livre ses résultats. Le BRGM les a présentés le 4 décembre à Sébastien Martin, ministre délégué chargé de l'Industrie. Sur 8 587 km², le...",
           "c": [
             "Décarbonation"
           ]
