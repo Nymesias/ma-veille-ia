@@ -2,6 +2,636 @@
   {
     "categorie": "news",
     "source": "Pour la Science",
+    "titre": "Arborescences. Voyage en agroforesterie buissonnière",
+    "lien": "https://www.pourlascience.fr/sr/livres/arborescences-voyage-en-agroforesterie-buissonniere-29867.php",
+    "date": "2026-12-06",
+    "resume": "Alain Canet et Florence Gendre",
+    "categories": [
+      "Les livres du mois"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Grand écart : la tech redémarre, les taux freinent",
+    "lien": "https://www.lerevenu.com/reussir-bourse/points-marches/grand-ecart-la-tech-redemarre-les-taux-freinent",
+    "date": "2026-12-06",
+    "resume": "Le rebond des valeurs de l’intelligence artificielle a ramené Wall Street à ses plus hauts depuis deux semaines. Mais le rendement américain à 10 ans au-dessus de 5 % et la perspective d’une hausse des taux de…",
+    "categories": [
+      "Réussir en Bourse",
+      "Points Marchés"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Bourse de Paris : Figeac Aéro, Getlink, MedinCell… les valeurs à suivre cette semaine",
+    "lien": "https://www.lerevenu.com/reussir-bourse/points-marches/bourse-de-paris-figeac-aero-getlink-medincell-les-valeurs-a-suivre-cette-semaine",
+    "date": "2026-12-06",
+    "resume": "Plusieurs entreprises françaises publieront leurs résultats ou leurs indicateurs d'activité cette semaine. Les investisseurs auront également les yeux tournés vers la Réserve fédérale américaine et les chiffres…",
+    "categories": [
+      "Réussir en Bourse",
+      "Points Marchés"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier : les loyers augmentent de 4,1 % à Paris et dépassent l’inflation",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-les-loyers-augmentent-de-4-1-a-paris-et-depassent-l-inflation",
+    "date": "2026-12-06",
+    "resume": "La hausse des loyers continue de peser sur le pouvoir d’achat des locataires français. Dans un contexte inflationniste, les dépenses liées au logement occupent une place importante dans le budget des ménages. L…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier : il faut désormais gagner 12 000 euros par mois pour acheter un 75 m² à Paris",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-il-faut-desormais-gagner-12-000-euros-par-mois-pour-acheter-un-75-m-a-paris",
+    "date": "2026-12-06",
+    "resume": "Acheter un appartement de 75 m² à Paris nécessiterait désormais des revenus mensuels d’environ 12 000 euros. Le niveau élevé des prix immobiliers et le coût du crédit limitent considérablement l’accès à la prop…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier commercial : les Champs-Élysées restent la cinquième avenue la plus chère du monde",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-commercial-les-champs-elysees-restent-la-cinquieme-avenue-la-plus-chere-du-monde",
+    "date": "2026-12-06",
+    "resume": "Les Champs-Élysées conservent leur cinquième place au classement mondial des artères commerciales les plus chères en 2026. La célèbre avenue parisienne demeure un emplacement stratégique pour les grandes enseig…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "LeMagIT",
+    "titre": "Serveurs : HPE mise sur AMD pour contrer Dell associé à Nvidia",
+    "lien": "https://www.lemagit.fr/actualites/366655623/Serveurs-HPE-mise-sur-AMD-pour-contrer-Dell-associe-a-Nvidia",
+    "date": "2026-12-06",
+    "resume": "HPE devient le premier fabricant de serveurs à proposer dans son catalogue les baies de calcul Helios et Helion d’AMD, conçues pour exécuter respectivement des modèles d’IA et les agents qui leur envoient des requêtes. Ces configurations ont été imaginées par AMD pour concurrencer, dans le domaine des infrastructures d’IA, les baies DGX Vera-Rubin et MGX Vera conçues par Nvidia et que Dell a été le premier à commercialiser. « Notre objectif est d'aider les fournisseurs de cloud et les entreprises à déployer une infrastructure d'IA de grande taille. De sorte que les entreprises puissent moderniser leurs activités grâce à l’IA sans devoir sacrifier leurs choix technologiques », commente Antoni",
+    "categories": []
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Vol MH370 : les recherches vont reprendre pour retrouver le Boeing disparu, selon les familles de victimes",
+    "lien": "https://www.latribune.fr/article/transports/44225669477535/vol-mh370-les-recherches-vont-reprendre-pour-retrouver-le-boeing-disparu-selon-les-familles-de-victimes",
+    "date": "2026-12-06",
+    "resume": "Plus de douze ans après la disparition inexpliquée du Boeing 777 de la Malaysia Airlines, avec 239 personnes à bord, les recherches vont reprendre, ont annoncé les familles de victimes.",
+    "categories": [
+      "Transports"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Un « Canon français » sous protection rapprochée",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/66982538500464/un-canon-francais-sous-protection-rapprochee",
+    "date": "2026-12-06",
+    "resume": "Une semaine après les débordements à Biarritz, un nouveau banquet s’est tenu samedi, dans le Morbihan, protégé par un imposant dispositif de sécurité.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« S’il passe sous la barre des 10 % à Noël, nous aurons un problème politique majeur »: Raphaël Glucksmann, maintenant ou jamais",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/56431953945353/s-il-passe-sous-la-barre-des-10-a-noel-nous-aurons-un-probleme-politique-majeur-raphael-glucksmann-maintenant-ou-jamais",
+    "date": "2026-12-06",
+    "resume": "Le candidat des socialistes mise gros sur son meeting ce dimanche 6 décembre à Paris pour lever les doutes quant à sa capacité à être un prétendant sérieux pour le second tour.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« La destruction de tous les piliers sur lesquels nous avons construit la société » : François Bayrou attaque sévèrement le programme de David Lisnard",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3930935160352514/la-destruction-de-tous-les-piliers-sur-lesquels-nous-avons-construit-la-societe-francois-bayrou-attaque-severement-le-programme-de-david-lisnard",
+    "date": "2026-12-06",
+    "resume": "François Bayrou a vivement critiqué David Lisnard, l'accusant de vouloir détruire la Sécurité sociale, l'Éducation nationale et le droit du travail, jugeant son projet « ultralibéral » et porteur de « désordre ».",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Entre Meloni et Le Pen, le dégel après des années de distance",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3359155571768614/entre-meloni-et-le-pen-le-degel-apres-des-annees-de-distance",
+    "date": "2026-12-06",
+    "resume": "La présidente du Conseil italien et la candidate du RN se retrouveront en tête à tête dimanche 6 décembre à Rome, à l’occasion de la fête du parti d’extrême droite Fratelli d’Italia. Une rencontre inédite.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Mathieu Gallet, ancien PDG de Radio France : « Aujourd’hui, c’est YouTube qui fait la loi »",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/64295250569817/mathieu-gallet-ancien-pdg-de-radio-france-aujourd-hui-c-est-youtube-qui-fait-la-loi",
+    "date": "2026-12-06",
+    "resume": "ENTRETIEN. L’entrepreneur analyse dans un essai l’affaiblissement des médias traditionnels et les moyens d’y remédier.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "OPINION. « À tous les démocrates : parlons-nous ! », par Pierre-Yves Bournazel, Simon Goldblat et Rayan Nezzar",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/59222481196904/opinion-a-tous-les-democrates-parlons-nous-par-pierre-yves-bournazel-simon-goldblat-et-rayan-nezzar",
+    "date": "2026-12-06",
+    "resume": "L’ancien député Pierre-Yves Bournazel, le dirigeant d’entreprise Simon Golblat et le professeur des universités Rayan Nezzar annoncent la création de « Parlons nous ! », un nouveau think tank pour réarmer politiquement les démocrates.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "OPINION. « L’Europe ne peut pas financer son avenir avec les moyens du passé », par Sandro Gozi, député européen Renew Europe",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/3833403732067514/opinion-l-europe-ne-peut-pas-financer-son-avenir-avec-les-moyens-du-passe-par-sandro-gozi-depute-europeen-renew-europe",
+    "date": "2026-12-06",
+    "resume": "Face à la proposition de Marine Le Pen de diviser par deux la contribution française au budget de l'UE, Sandro Gozi plaide pour un budget européen ambitieux et des réformes institutionnelles afin de renforcer la cohésion de l'Union et les bénéfices du marché unique.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "OPINION. « Gravons la loi de 1905 dans la Constitution », par Guillaume Trichard, Grand Maître du Grand Orient de France",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/3363674738591514/opinion-gravons-la-loi-de-1905-dans-la-constitution-par-guillaume-trichard-grand-maitre-du-grand-orient-de-france",
+    "date": "2026-12-06",
+    "resume": "À l'approche du 121ᵉ anniversaire de la loi de 1905, Guillaume Trichard appelle à inscrire dans la Constitution les deux premiers articles du texte sur la séparation des Églises et de l'État.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "OPINION. « Nous appelons à la création d’Ambassades des femmes afghanes », par Jean Jouzel, Florence Dauchez et Claire Gibault",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/21143398563174/opinion-nous-appelons-a-la-creation-d-ambassades-des-femmes-afghanes-par-jean-jouzel-florence-dauchez-et-claire-gibault",
+    "date": "2026-12-06",
+    "resume": "117 personnalités publiques appellent a création d'Ambassades des femmes afghanes à travers le monde. En 2027, la première structure du genre sera créée à Paris.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "La désinformation, l’autre combat européen",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/48519742304161/la-desinformation-l-autre-combat-europeen",
+    "date": "2026-12-06",
+    "resume": "La France et les pays Baltes ont signé vendredi 4 décembre une déclaration d’intention afin de coopérer davantage dans ce domaine où l’IA joue désormais un rôle majeur.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Après la défaite de la gauche, l’Espagne entame sa transition",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/3748181066257114/proposition-apres-la-defaite-de-la-gauche-l-espagne-entame-sa-transition",
+    "date": "2026-12-06",
+    "resume": "Après sa défaite aux législatives et le départ annoncé du Premier ministre Pedro Sánchez, le Parti socialiste a élu samedi 4 décembre une nouvelle direction. La droite demande à l’exécutif sortant de s’en tenir aux affaires courantes.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "La Robe et le Palais, la nouvelle adresse bistrotière d'Adrien Ferrand",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/60305604284437/la-robe-et-le-palais-la-nouvelle-adresse-bistrotiere-dadrien-ferrand",
+    "date": "2026-12-06",
+    "resume": "Le chef du semi-gastronomique Eels, Adrien Ferrand, se frotte à la cuisine bistrotière en rouvrant le bistrot La Robe et le Palais avec deux autres amis chefs.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "À quoi ressemblent les nouveaux vitraux de Notre-Dame qui seront dévoilés lundi ?",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/gastronomie-sorties/3373722743446114/a-quoi-ressemblent-les-nouveaux-vitraux-de-notre-dame-qui-seront-devoiles-lundi",
+    "date": "2026-12-06",
+    "resume": "Réalisés par Claire Tabouret et l'Atelier Simon-Marq, nous avons pu voir en avant-première les vitraux qui remplacent ceux d'Eugène Viollet-le-Duc. Ils seront inaugurés et révélés pour la première fois au public dans la matinée.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Projet d'incinérateur à Vitry-sur-Seine : inquiets pour leur santé, les habitants se sont déplacés en nombre lors du vote",
+    "lien": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/48118374441928/projet-dincinerateur-a-vitry-sur-seine-inquiets-pour-leur-sante-les-habitants-se-sont-deplaces-en-nombre-lors-du-vote",
+    "date": "2026-12-06",
+    "resume": "Appelés aux urnes jusqu'à 18 heures ce dimanche, les habitants de Vitry-sur-Seine se sont déplacés en nombre pour exprimer leur choix face au projet « Thermo-sur-Seine ». Nombreux sont ceux qui fustigent les conséquences que pourraient avoir une telle infrastructure sur leur santé et l'environnement.",
+    "categories": [
+      "Energie et Industrie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Slovénie : référendum décisif sur une réforme controversée de la protection sociale",
+    "lien": "https://www.latribune.fr/article/economie/international/2010880968228914/slovenie-referendum-decisif-sur-une-reforme-controversee-de-la-protection-sociale",
+    "date": "2026-12-06",
+    "resume": "Les électeurs slovènes sont appelés à voter, dimanche 6 décembre, un référendum sur une loi qui prévoit notamment les allégements fiscaux pour les hauts revenus. Le premier ministre nationaliste Janez Jansa voit cette réforme comme un moyen d'améliorer la compétitivité du pays.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt",
+    "lien": "https://www.latribune.fr/article/economie/international/18282131615324/cela-va-etre-tres-douloureux-pour-les-gens-lambda-face-a-linflation-la-fed-devrait-relever-ses-taux-dinteret",
+    "date": "2026-12-06",
+    "resume": "La réserve fédérale américaine pourrait porter ces taux entre 4 % et 4,25 %, scellant une année marquée par une crise énergétique et la croissance continue de l'intelligence artificielle.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Budget 2027 : le Sénat s'oppose frontalement au gouvernement sur le photovoltaïque",
+    "lien": "https://www.latribune.fr/article/economie/finances-publiques/402890130995914/budget-2027-le-senat-soppose-frontalement-au-gouvernement-sur-le-photovoltaique",
+    "date": "2026-12-06",
+    "resume": "Les sénateurs se sont opposés, ce dimanche 6 décembre, à la volonté du gouvernement de revoir à la baisse des anciens contrats afin de soutenir le secteur, alors que l’exécutif les juge aujourd'hui excessivement rémunérateurs.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Retraités, lycéens, agriculteurs... Quelles sont les grandes pistes du compromis budgétaire ?",
+    "lien": "https://www.latribune.fr/article/economie/finances-publiques/2308283272475814/retraites-lyceens-agriculteurs-quelles-sont-les-grandes-pistes-du-compromis-budgetaire",
+    "date": "2026-12-06",
+    "resume": "Alors que Sébastien Lecornu pourrait avoir recours au 49.3 pour faire passer ses budgets pour 2027, comme pour celui de la sécurité sociale ce mardi, tour d'horizon des principaux enjeux, à l'aube d'une semaine cruciale.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« La grande majorité ne devrait pas effectuer d'opérations à 3 heures du matin » : Wall Street étend ses horaires, sans convaincre les investisseurs",
+    "lien": "https://www.latribune.fr/article/banques-finance/industrie-financiere/2050787647215314/la-grande-majorite-ne-devrait-pas-effectuer-doperations-a-3-heures-du-matin-wall-street-etend-ses-horaires-sans-convaincre-les-investisseurs",
+    "date": "2026-12-06",
+    "resume": "La Bourse de New York étend ce dimanche 6 décembre ses horaires afin de satisfaire l'intérêt du continent asiatiques pour les actifs américains.",
+    "categories": [
+      "Finance"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "2026, une année de malheureux records liés à la crise climatique",
+    "lien": "https://www.courrierinternational.com/une/une-du-jour-2026-une-annee-de-malheureux-records-lies-a-la-crise-climatique_292636",
+    "date": "2026-12-06",
+    "resume": "“Green & Blue”, le supplément du quotidien italien “La Repubblica” revient sur douze mois de crise climatique et environnementale.",
+    "categories": [
+      "Une du jour"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "“Fool Night”, un anime dystopique au style époustouflant",
+    "lien": "https://www.courrierinternational.com/stories/serie-fool-night-un-anime-dystopique-au-style-epoustouflant_292451",
+    "date": "2026-12-06",
+    "resume": "Sortie le 26 novembre sur Netflix, la série “Fool Night” est adaptée des mangas du même nom. Cet anime plonge le spectateur dans un monde où les humains acceptent de se transformer en plantes pour survivre. La superbe direction artistique est saluée par la presse spécialisée.",
+    "categories": [
+      "Série"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Cinquante ans de progrès en matière de cancer, en chiffres",
+    "lien": "https://www.courrierinternational.com/grand-format/sante-cinquante-ans-de-progres-en-matiere-de-cancer-en-chiffres_289915",
+    "date": "2026-12-06",
+    "resume": "Nouveaux traitements, techniques chirurgicales perfectionnées, dosages ajustés… En un demi-siècle, le taux de survie à certaines formes de cancer s’est considérablement amélioré aux États-Unis.",
+    "categories": [
+      "Santé"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Le polyester a doublé le coton",
+    "lien": "https://www.courrierinternational.com/grand-format/infographie-le-polyester-a-double-le-coton_288478",
+    "date": "2026-12-06",
+    "resume": "La nature fournit des matières premières pour toutes sortes de tissus depuis des temps immémoriaux. Mais l’avenir appartient probablement au synthétique.",
+    "categories": [
+      "Infographie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Aux Mondiaux de natation, Léon Marchand enchaîne les records du monde “stratosphériques”",
+    "lien": "https://www.courrierinternational.com/article/sport-aux-mondiaux-de-natation-leon-marchand-enchaine-les-records-du-monde-stratospheriques_293044",
+    "date": "2026-12-06",
+    "resume": "Trois médailles d’or et quatre records du monde : le nageur français Léon Marchand a enchaîné cette semaine les résultats “stratosphériques” aux Mondiaux de natation en petit bassin à Pékin.",
+    "categories": [
+      "Sport"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Des chercheurs belges trouvent la formule pour des boissons sans alcool au parfait goût… d’alcool",
+    "lien": "https://www.courrierinternational.com/article/sciences-des-chercheurs-belges-trouvent-la-formule-pour-des-boissons-sans-alcool-au-parfait-gout-d-alcool_293142",
+    "date": "2026-12-06",
+    "resume": "Une équipe belge a, en combinant des composés chimiques naturels, réussi à reconstituer l’arôme, la texture, la sensation en bouche et la sensation de chaleur de l’alcool…. L’alcool sans l’ivresse, en somme.",
+    "categories": [
+      "Sciences"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "“Le pic Le Pen”, “retournement de veste” : la semaine de campagne électorale vue de l’étranger",
+    "lien": "https://www.courrierinternational.com/article/sacres-francais-le-pic-le-pen-retournement-de-veste-la-semaine-de-campagne-electorale-vue-de-l-etranger_292816",
+    "date": "2026-12-06",
+    "resume": "Cette semaine, dans notre newsletter consacrée à ce que la presse étrangère écrit de meilleur et de pire sur l’Hexagone : sacrée campagne (encore vingt semaines) !",
+    "categories": [
+      "Sacrés Français"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Ma visite de Pegasos, clinique du suicide assisté : “Trinquons aux départs que l’on choisit soi-même !”",
+    "lien": "https://www.courrierinternational.com/article/reportage-ma-visite-de-pegasos-clinique-du-suicide-assiste-trinquons-aux-departs-que-l-on-choisit-soi-meme_273949",
+    "date": "2026-12-06",
+    "resume": "Stephen Bleach est le premier journaliste autorisé à visiter une clinique de l’association Pegasos, spécialisée dans le suicide assisté et au cœur de plusieurs controverses. Il y a recueilli pour le “Times” britannique le témoignage de personnes ayant décidé de mettre fin à leurs jours.",
+    "categories": [
+      "Reportage"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Au Kenya, l’expansion de l’Église orthodoxe est aussi une stratégie d’influence russe",
+    "lien": "https://www.courrierinternational.com/article/reportage-au-kenya-l-expansion-de-l-eglise-orthodoxe-est-aussi-une-strategie-d-influence-russe_258294",
+    "date": "2026-12-06",
+    "resume": "En quatre ans, l’Église orthodoxe russe est passée d’une présence quasi nulle en Afrique à plus de 350 paroisses et 250 ecclésiastiques répartis dans 34 pays, indique “The New World”. Une expansion qui profite du manque de moyens de l’Église orthodoxe grecque tout en séduisant les Africains par son attachement ostensible aux valeurs traditionnelles. Derrière cette œuvre pastorale, c’est aussi l’influence de la Russie qui croît sur le continent.",
+    "categories": [
+      "Reportage"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Le hippie de Cologne devenu hôtelier à Bahia",
+    "lien": "https://www.courrierinternational.com/article/portrait-le-hippie-de-cologne-devenu-hotelier-a-bahia_290323",
+    "date": "2026-12-06",
+    "resume": "Horst Drechsler a quitté l’Allemagne en 1982 et a trouvé sur une île du nord-est du Brésil la liberté dont il rêvait, raconte “Der Spiegel”. Mais, quarante ans plus tard, son auberge est devenue un hôtel chic, et l’île ne lui ressemble plus.",
+    "categories": [
+      "Portrait"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Venezuela, Pakistan et Luigi Mangione : les informations de la nuit",
+    "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-venezuela-pakistan-et-luigi-mangione-les-informations-de-la-nuit_293045",
+    "date": "2026-12-06",
+    "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+    "categories": [
+      "Pendant que vous dormiez"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Le “podstakannik”, une chronique métallique de la Russie",
+    "lien": "https://www.courrierinternational.com/article/patrimoine-le-podstakannik-une-chronique-metallique-de-la-russie_290925",
+    "date": "2026-12-06",
+    "resume": "À l’occasion de l’anniversaire de la société qui le produit, le magazine russe “Profil” met à l’honneur le “podstakannik”, porte-verre métallique qui accompagne en Russie les usagers du train. Né à la fin du XIXe siècle, cet ustensile du quotidien est aussi “un véritable objet d’art décoratif”, qui, en traversant les époques, est devenu un symbole national.",
+    "categories": [
+      "Patrimoine"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "En Colombie, la méthode incendiaire d’Abelardo de la Espriella",
+    "lien": "https://www.courrierinternational.com/article/opinion-en-colombie-la-methode-incendiaire-d-abelardo-de-la-espriella_289974",
+    "date": "2026-12-06",
+    "resume": "Le président colombien puise son inspiration à la fois chez Jair Bolsonaro, Nayib Bukele et Javier Milei, et surtout chez le président équatorien. Comme lui, Daniel Noboa a fait de la guerre contre la criminalité une forme de gouvernement. L’important n’est pas l’idéologie mais la méthode : désigner un ennemi avant de se présenter en sauveur, explique cet analyste dans “El Espectador”.",
+    "categories": [
+      "Opinion"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Quinn Shephard, créatrice de la série “The Body” : “J’étais attirée par le désir d’extase”",
+    "lien": "https://www.courrierinternational.com/article/netflix-quinn-shephard-creatrice-de-la-serie-the-body-j-etais-attiree-par-le-desir-d-extase_291441",
+    "date": "2026-12-06",
+    "resume": "La série “The Body”, sur les lycéennes d’un établissement catholique, cartonne sur Netflix. Interrogée par “The New York Times”, Quinn Shephard, sa créatrice, raconte le parcours sinueux de la production. Et comment celle-ci a changé son rapport à la foi.",
+    "categories": [
+      "Netflix"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Israël annonce la mort de Nafez Sabih, chef militaire du Hamas à Gaza",
+    "lien": "https://www.courrierinternational.com/article/moyen-orient-israel-annonce-la-mort-de-nafez-sabih-chef-militaire-du-hamas-a-gaza_293076",
+    "date": "2026-12-06",
+    "resume": "Nafez Sabih est le cinquième chef de la branche militaire du Hamas tué par Israël depuis octobre 2023, ont annoncé Benyamin Nétanyahou et le ministre de la Défense Israël Katz. Tsahal poursuit ses opérations dans l’enclave malgré un cessez-le-feu en vigueur depuis plus d’un an.",
+    "categories": [
+      "Moyen-Orient"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "J’ai osé emmener ma fille à mon cours de sport, et maintenant elle m’accompagnera partout",
+    "lien": "https://www.courrierinternational.com/article/le-courrier-des-parents-j-ai-ose-emmener-ma-fille-a-mon-cours-de-sport-et-maintenant-elle-m-accompagnera-partout_280076",
+    "date": "2026-12-06",
+    "resume": "Une journaliste espagnole du site d’information “Público” s’interroge sur l’exclusion de plus en plus systématique de l’espace public des enfants, de plus en plus cantonnés à des espaces qui leur sont réservés. Pour ce nouveau rendez-vous, chaque dimanche, “Courrier international” sélectionne dans la presse étrangère des témoignages de parents du monde entier.",
+    "categories": [
+      "Le Courrier des parents"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "La nouvelle normalité des pays du Golfe, où “la vie n’est plus ce qu’elle était avant”",
+    "lien": "https://www.courrierinternational.com/article/geopolitique-la-nouvelle-normalite-des-pays-du-golfe-ou-la-vie-n-est-plus-ce-qu-elle-etait-avant_289919",
+    "date": "2026-12-06",
+    "resume": "Passée en basse intensité depuis quelques mois, la guerre entre les États-Unis et l’Iran a bouleversé les pétromonarchies de la région, dont le modèle économique a été fragilisé, et la vie quotidienne de leurs habitants. Elles cherchent désormais à s’adapter à cette nouvelle réalité en espérant que les hostilités à grande échelle ne reprennent pas, raconte “The Financial Times”.",
+    "categories": [
+      "Géopolitique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Nidal Hasan, auteur de la tuerie de Fort Hood, exécuté par l’armée américaine",
+    "lien": "https://www.courrierinternational.com/article/etats-unis-nidal-hasan-auteur-de-la-tuerie-de-fort-hood-execute-par-l-armee-americaine_293043",
+    "date": "2026-12-06",
+    "resume": "Nidal Hasan, auteur en 2009 de la tuerie de Fort Hood au Texas, qui avait fait treize morts et plus de trente blessés, a été fusillé samedi par un peloton d’exécution, une première depuis 1945 pour l’armée américaine.",
+    "categories": [
+      "États-Unis"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "En Australie, Meta a supprimé 1,5 million de comptes de mineurs",
+    "lien": "https://www.courrierinternational.com/article/chiffre-du-jour-en-australie-meta-a-supprime-1-5-million-de-comptes-de-mineurs_293109",
+    "date": "2026-12-06",
+    "resume": "L’Australie a inscrit dans la loi l’interdiction des réseaux sociaux aux adolescents de moins de 16 ans. Reste que la chasse aux comptes ouverts par des mineurs est difficile. Meta annonce avoir supprimé 750 000 d’entre eux depuis juillet, soit un total de 1,5 million en presque un an.",
+    "categories": [
+      "Société"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Une impasse » : le gouvernement aura-t-il recours au 49.3 pour faire passer son budget 2027 ?",
+    "lien": "https://www.challenges.fr/politique/une-impasse-le-gouvernement-aura-t-il-recours-au-493-pour-faire-passer-son-budget-2027_647423",
+    "date": "2026-12-06",
+    "resume": "Le projet de loi de financement de la Sécurité sociale fait son retour à l’Assemblée mardi. En plein mouvement lycéen, la perspective d’une adoption via l’article 49 alinéa 3 de la Constitution devient de plus en plus probable.",
+    "categories": [
+      "Politique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Premier producteur mondial de riz, l’Inde fait face à un redoutable défi climatique que ses petites exploitations agricoles peinent à relever",
+    "lien": "https://www.challenges.fr/monde/premier-producteur-mondial-de-riz-linde-fait-face-a-un-redoutable-defi-climatique-que-ses-petites-exploitations-agricoles-peinent-a-relever_647322",
+    "date": "2026-12-06",
+    "resume": "Premier producteur mondial, le pays émet des tonnes de méthane agricole. Avant la Journée mondiale du climat, ce mardi 8 décembre, zoom sur un modèle décrié.",
+    "categories": [
+      "Monde"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Le Cambodge ne veut pas être dépendant d’un seul pays » : comment la France tente de regagner du terrain face à l’omniprésence économique de la Chine",
+    "lien": "https://www.challenges.fr/monde/le-cambodge-ne-veut-pas-etre-dependant-dun-seul-pays-comment-la-france-tente-de-regagner-du-terrain-face-a-lomnipresence-economique-de-la-chine_647353",
+    "date": "2026-12-06",
+    "resume": "Face aux investissements chinois massifs, Phnom Penh cherche à diversifier ses partenaires pour éviter la dépendance. Une carte à jouer pour les entreprises françaises et l’occasion de retrouver l’influence économique passée.",
+    "categories": [
+      "Monde"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Tout le monde veut du data center » : les data centers deviennent le nouvel eldorado des investisseurs immobiliers, malgré des obstacles grandissants",
+    "lien": "https://www.challenges.fr/immobilier/tout-le-monde-veut-du-data-center-les-data-centers-deviennent-le-nouvel-eldorado-des-investisseurs-immobiliers-malgre-des-obstacles-grandissants_647341",
+    "date": "2026-12-06",
+    "resume": "Dopées par le cloud et l’IA, ces infrastructures rentables attirent les investisseurs. Mais elles souffrent de longs délais et de fortes oppositions sur le terrain.",
+    "categories": [
+      "Immobilier"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Les crédits à taux fixes pourraient disparaître » : Avec la nouvelle réglementation européenne, cette exception française pourrait s’éteindre d’ici à 2032",
+    "lien": "https://www.challenges.fr/immobilier/les-credits-a-taux-fixes-pourraient-disparaitre-avec-la-nouvelle-reglementation-europeenne-cette-exception-francaise-pourrait-seteindre-dici-a-2032_647421",
+    "date": "2026-12-06",
+    "resume": "La nouvelle réglementation du secteur bancaire européen « Bâle IV », dont les mesures s’échelonnent jusqu’en 2032, pourrait rendre impossible l’emprunt immobilier à taux fixes à terme. Pour le président de la Fédération bancaire française, la fin de cette exception nationale inquiète.",
+    "categories": [
+      "Immobilier"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Face au géant Nvidia, le pari à contre-courant de la start-up française SiPearl sur les processeurs pour l’IA",
+    "lien": "https://www.challenges.fr/entreprise/tech-numerique/face-au-geant-nvidia-le-pari-a-contre-courant-de-la-start-up-francaise-sipearl-sur-les-processeurs-pour-lia_647370",
+    "date": "2026-12-06",
+    "resume": "PODCAST – Avec la montée en puissance de l’IA agentique et du calcul scientifique, Philippe Notton, fondateur de SiPearl fait le pari de la technologie du processeur central haute performance. Il est l’invité de DeepTechs, le podcast de Challenges réalisé en partenariat avec Mascaret.",
+    "categories": [
+      "Tech - Numérique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Face à l’addiction aux nouvelles technologies, plongée dans des cures de désintoxication nouvelle génération",
+    "lien": "https://www.challenges.fr/entreprise/tech-numerique/face-a-laddiction-aux-nouvelles-technologies-plongee-dans-des-cures-de-desintoxication-nouvelle-generation_647422",
+    "date": "2026-12-06",
+    "resume": "TikTok, Instagram, Facebook… les utilisateurs français passent en moyenne plus de 5 heures par jour devant les écrans. Alors que les algorithmes sont conçus pour rendre les utilisateurs accros, des cures de désintoxication numériques se développent pour reprendre pied avec la réalité.",
+    "categories": [
+      "Tech - Numérique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Entre offensive digitale et gestion de grandes fortunes : comment LCL réinvente son modèle pour résister à la montée en puissance des néobanques",
+    "lien": "https://www.challenges.fr/entreprise/banque-et-assurance/entre-offensive-digitale-et-gestion-de-grandes-fortunes-comment-lcl-reinvente-son-modele-pour-resister-a-la-montee-en-puissance-des-neobanques_647294",
+    "date": "2026-12-06",
+    "resume": "Pour riposter face aux néobanques, l’établissement a lancé fin septembre une offre 100 % numérique. Sans oublier ses racines de banque patrimoniale, consolidées par le rachat de Milleis.",
+    "categories": [
+      "Banque et Assurance"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "Les panels de L’Agefi s’inquiètent à nouveau pour l’euro",
+    "lien": "https://www.agefi.fr/news/economie-marches/les-panels-de-lagefi-sinquietent-a-nouveau-pour-leuro",
+    "date": "2026-12-06",
+    "resume": "Les panélistes interrogés par L’Agefi n’ont pas trop modifié leurs prévisions sur les taux directeurs des grandes banques centrales, ajoutant seulement une possible hausse pour la Banque d’Angleterre (BoE), ce qui limiterait d’ailleurs celle des taux longs. La monnaie unique ressortirait perdante des resserrements monétaires.",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "Les gestions affichent leur confiance dans les actions américaines et japonaises",
+    "lien": "https://www.agefi.fr/news/economie-marches/les-gestions-affichent-leur-confiance-dans-les-actions-americaines-et-japonaises",
+    "date": "2026-12-06",
+    "resume": "Wall Street et Tokyo pourraient rebondir de 7% en six mois et de 11% en un an, selon le Panel Actions. En revanche, le CAC 40 et l’Euro Stoxx 50 ne progresseraient respectivement que de 5% et 8% sur un an.",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "La Fed a les cartes en main pour relancer un cycle de hausse de taux",
+    "lien": "https://www.agefi.fr/news/economie-marches/la-fed-a-les-cartes-en-main-pour-relancer-un-cycle-de-hausse-de-taux",
+    "date": "2026-12-06",
+    "resume": "Malgré un très mauvais rapport sur les créations d’emplois pour novembre, la croissance et l’inflation aux Etats-Unis devraient amener le Comité monétaire de la Fed à remonter deux ou trois fois les taux dans les prochains mois. En commençant dès mercredi 9 décembre.",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Pour la Science",
     "titre": "« Là où le sol pousse » : une exposition met en scène le sol, « placenta de l’humanité »",
     "lien": "https://www.pourlascience.fr/sr/art-science/la-ou-le-sol-pousse-une-exposition-met-en-scene-le-sol-placenta-de-l-humanite-29865.php",
     "date": "2026-12-05",
@@ -18659,625 +19289,6 @@
     "lien": "http://www.senat.fr/leg/pjl26-165.html",
     "date": "2026-11-23",
     "resume": "Projet de loi visant à renforcer l'investissement publicitaire dans les services de presse en ligne d'information politique et générale : texte N° 165 de Mme Catherine PÉGARD, ministre de la culture, déposé au Sénat le 10 novembre 2026",
-    "categories": [
-      "projet de loi"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Pour la Science",
-    "titre": "Organoïdes : quel statut pour ces « mini-organes » cultivés en laboratoire ?",
-    "lien": "https://www.pourlascience.fr/sr/la-vie-dans-tous-ses-etats/organoides-quel-statut-pour-ces-mini-organes-cultives-en-laboratoire-29793.php",
-    "date": "2026-11-22",
-    "resume": "Les organoïdes, ces structures cellulaires qui imitent le fonctionnement de certains organes humains, sont très utiles à la recherche médicale. Mais leur essor soulève une question délicate : comment définir juridiquement et socialement ces objets vivants ?",
-    "categories": [
-      "La vie dans tous ses états"
-    ]
-  },
-  {
-    "categorie": "blogs",
-    "source": "Me NEUJANICKI|Immobilier",
-    "titre": "Bail commercial : Les documents manquants à la signature ne suffisent pas à entraîner la nullité",
-    "lien": "https://www.neujanicki.com/bail-commercial-absence-dpe-inventaire-des-charges-nullite/",
-    "date": "2026-11-22",
-    "resume": "L’absence de remise ou d’annexion du DPE, de l’inventaire des charges et de l’état prévisionnel des travaux ne suffit pas à entraîner la nullité d’un bail commercial. Le locataire doit établir que le défaut d’information lui a fait commettre une erreur sur une qualité essentielle de la prestation, déterminante de son consentement. 1. Les règles […] L’article Bail commercial : Les documents manquants à la signature ne suffisent pas à entraîner la nullité est apparu en premier sur Neu-Janicki .",
-    "categories": [
-      "Bail commercial"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Impôts 2027 : les avantages fiscaux à connaître si vous êtes né avant 1962",
-    "lien": "https://www.lerevenu.com/reduire-impots/impot-sur-le-revenu/impots-2027-les-avantages-fiscaux-a-connaitre-si-v",
-    "date": "2026-11-22",
-    "resume": "Les Français nés avant 1962 pourraient bénéficier de plusieurs avantages fiscaux en 2027. Un abattement sur les revenus pouvant atteindre 2 882 euros, une réduction de taxe foncière de 100 euros et un éventuel…",
-    "categories": [
-      "Réduire vos impôts",
-      "Impôt sur le revenu"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Taxe sur les logements vacants à Paris : faut-il vendre son bien avant 2027 ?",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/taxe-sur-les-logements-vacants-a-paris-faut-il-ven",
-    "date": "2026-11-22",
-    "resume": "À partir du 1er janvier 2027, la taxe sur les logements vacants augmentera fortement à Paris. Les taux atteindront 30 % de la valeur locative cadastrale la première année d'imposition et 60 % les années suivant…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Immobilier locatif : les 10 villes où les loyers augmentent le plus en 2026",
-    "lien": "https://www.lerevenu.com/investir-immobilier/investissement-locatif/immobilier-locatif-les-10-villes-ou-les-loyers-aug",
-    "date": "2026-11-22",
-    "resume": "Les loyers repartent à la hausse en France en 2026, avec une progression moyenne de 2,1 % sur un an. Marseille arrive en tête des villes les plus touchées (+4,6 %), devant Nice (+4,4 %) et Cannes (+4,3 %). Cett…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Investissement locatif"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Télécoms : la Chine fustige une interdiction américaine visant des géants chinois",
-    "lien": "https://www.latribune.fr/article/tech/telecoms/16086971157381/telecoms-la-chine-fustige-une-interdiction-americaine-visant-des-geants-chinois",
-    "date": "2026-11-22",
-    "resume": "Le ministère du commerce chinois a protesté, ce dimanche 22 novembre, contre la récente décision prise par les États-Unis d'interdire aux grands groupes de télécommunications d'accéder aux lignes téléphoniques américaines.",
-    "categories": [
-      "Tech & IA"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "États-Unis : le gendarme boursier américain va enquêter sur les pratiques comptables de Nvidia, en pleine affaire Huang",
-    "lien": "https://www.latribune.fr/article/tech/intelligence-artificielle/29818797651812/etats-unis-le-gendarme-boursier-americain-va-enqueter-sur-les-pratiques-comptables-de-nvidia-en-pleine-affaire-huang",
-    "date": "2026-11-22",
-    "resume": "Selon plusieurs médias américains, la SEC a lancé une enquête sur les pratiques comptables du géant des puces Nvidia, ébranlé par le départ avec fracas de son patron et fondateur, Jensen Huang.",
-    "categories": [
-      "Tech & IA"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Philippe Diallo humilié par la CAF devant Gianni Infantino",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/1224609217137614/philippe-diallo-humilie-par-la-caf-devant-gianni-infantino",
-    "date": "2026-11-22",
-    "resume": "À Abuja, les fédérations africaines ont apporté leur soutien unanime à Gianni Infantino pour sa réélection à la tête de la Fifa",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Procès d’Émilie König : l’itinéraire de la plus célèbre « revenante » de Daech devant la justice",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/3977532482957714/proces-d-emilie-koenig-l-itineraire-de-la-plus-celebre-revenante-de-daech-devant-la-justice",
-    "date": "2026-11-22",
-    "resume": "Jugée à Paris pour association de malfaiteurs terroriste criminelle, Émilie König fait face à son passé en zone irako-syrienne. De sa jeunesse cabossée en Bretagne à son rôle de propagandiste pour l’État islamique, retour sur le parcours d’une figure complexe du djihadisme français.",
-    "categories": [
-      "La Tribune Dimanche Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Sujets viraux, armée de créatifs, nouveau public… Comment David Lisnard a bâti sa stratégie sur les réseaux sociaux",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3967899253650114/sujets-viraux-armee-de-creatifs-nouveau-public-comment-david-lisnard-a-bati-sa-strategie-sur-les-reseaux-sociaux",
-    "date": "2026-11-22",
-    "resume": "En quelques mois, le maire de Cannes et candidat à l'élection présidentielle, David Lisnard, s’est imposé sur les réseaux sociaux avec une stratégie parfois discutable.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Présidentielle : Marine Le Pen exclut tout voyage à l'étranger, y compris en Ukraine, durant la campagne",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/1400429946437/presidentielle-marine-le-pen-exclut-tout-voyage-a-letranger-y-compris-en-ukraine-durant-la-campagne",
-    "date": "2026-11-22",
-    "resume": "La candidate du RN et favorite des sondages a décliné l'invitation de Volodymyr Zelensky à se rendre à Kiev. En 2017, elle avait été reçue par Vladimir Poutine à Moscou.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Le RN rêve d’abolir la séparation des pouvoirs », par Driss Aït Youssef, docteur en droit public",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/9103490981103/opinion-le-rn-reve-d-abolir-la-separation-des-pouvoirs-par-driss-ait-youssef-docteur-en-droit-public",
-    "date": "2026-11-22",
-    "resume": "Alors qu’un préfet est accusé d’avoir fourni des informations confidentielles à l’extrême droite, le juriste revient sur le devoir de neutralité qui devrait caractériser les hauts fonctionnaires.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "« Stop au harcèlement ! » La chronique de Flora Ghebali",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/359994986082314/stop-au-harcelement-la-chronique-de-flora-ghebali",
-    "date": "2026-11-22",
-    "resume": "Face aux campagnes de dénigrement et de mèmes visant Raphaël Glucksmann en ligne, Flora Ghebali alerte sur l’importation de la « meme war » américaine en France et dénonce un cyberharcèlement qui menace le débat démocratique.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Longévité : la société ne peut attendre », par Sibylle Le Maire, fondatrice du Club Landoy et directrice exécutive chez Bayard",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/26046129992288/opinion-longevite-la-societe-ne-peut-attendre-par-sibylle-le-maire-fondatrice-du-club-landoy-et-directrice-executive-chez-bayard",
-    "date": "2026-11-22",
-    "resume": "Face au vieillissement de la population, Sibylle Le Maire appelle à repenser le travail, la santé et l’éducation financière pour faire de la longévité un véritable projet de société à l’horizon 2027.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Si la France veut plus d’enfants, elle doit leur faire une place » par Constance Bensussan, directrice générale de la CAF",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/14117769651429/opinion-si-la-france-veut-plus-d-enfants-elle-doit-leur-faire-une-place-par-constance-bensussan-directrice-generale-de-la-caf",
-    "date": "2026-11-22",
-    "resume": "La patronne de la Caisse nationale des Allocations familiales alerte sur la mise à l'écart des enfants dans l'espace public et présente la démarche nationale « Place des enfants » déployée dans les accueils de l'organisme.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Anne Le Hénanff, ministre déléguée chargée de l’IA et du numérique : « Le modèle américain des data centers n’a rien à voir avec le nôtre »",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dimanche-eco/1210715708809914/anne-le-henanff-ministre-deleguee-chargee-de-l-ia-et-du-numerique-le-modele-americain-des-data-centers-n-a-rien-a-voir-avec-le-notre",
-    "date": "2026-11-22",
-    "resume": "Alors que la contestation enfle, la ministre défend l’implantation à grande échelle de ces infrastructures dans les territoires.",
-    "categories": [
-      "La Tribune Dimanche Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Le Rwanda, sous-traitant de l’immigration européenne",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/666923557871/le-rwanda-sous-traitant-de-l-immigration-europeenne",
-    "date": "2026-11-22",
-    "resume": "Cinq pays de l’UE dont l’Allemagne envisagent d’envoyer à Kigali dès 2027 une partie de leurs déboutés de l’asile. Un projet qui offrirait des gains diplomatiques à Kigali.",
-    "categories": [
-      "La Tribune Dimanche Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Pour une AMF libre, forte et indépendante, nous choisissons Philippe Laurent »",
-    "lien": "https://www.latribune.fr/article/idees/79487696893604/opinion-pour-une-amf-libre-forte-et-independante-nous-choisissons-philippe-laurent",
-    "date": "2026-11-22",
-    "resume": "Notre pays traverse une période de tensions politiques, sociales et démocratiques profondes. Dans ce climat d'incertitude, les communes demeurent l'un des derniers lieux où la confiance entre les citoyens et les institutions résiste.",
-    "categories": [
-      "Idées & Débats"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "OPINION. « Avec David Lisnard à l'AMF, la voix des maires ne s'éteindra pas »",
-    "lien": "https://www.latribune.fr/article/idees/427230858003514/opinion-avec-david-lisnard-a-lamf-la-voix-des-maires-ne-seteindra-pas",
-    "date": "2026-11-22",
-    "resume": "La voix des maires ne doit pas s'éteindre, parce qu'elle est celle de la réalité du pays. Parce que les communes sont plus que jamais nécessaires pour retrouver de l'efficacité, de la prospérité, du civisme, de l'unité.",
-    "categories": [
-      "Idées & Débats"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Choose France : un sommet aux allures de bilan, alors que les investissements sont à l'arrêt",
-    "lien": "https://www.latribune.fr/article/entreprises-finance/industrie/19442501975702/choose-france-un-sommet-aux-allures-de-bilan-alors-que-les-investissements-sont-a-larret",
-    "date": "2026-11-22",
-    "resume": "Organisé pour la deuxième fois, le sommet Choose France-édition France, qui s'ouvre ce lundi 23 novembre, doit réunir plus de 250 dirigeants d'entreprises, dans un contexte économique empreint d'incertitudes.",
-    "categories": [
-      "Energie et Industrie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "La Haye, Copenhague, Cali... Avant Antalya, ces autres COP qui se sont soldées par un échec",
-    "lien": "https://www.latribune.fr/article/economie/international/40372086042882/la-haye-copenhague-cali-avant-antalya-ces-autres-cop-qui-se-sont-soldees-par-un-echec",
-    "date": "2026-11-22",
-    "resume": "Alors que la COP31 est partie pour s'enliser dans une impasse, d'autres conférences environnementales organisées par l'ONU n'ont pas obtenu les résultats escomptés. Tour d'horizon.",
-    "categories": [
-      "Économie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Mer Baltique : le cargo russe en feu après une attaque de drone remorqué vers la Russie",
-    "lien": "https://www.latribune.fr/article/economie/international/39892856295182/mer-baltique-le-cargo-russe-en-feu-apres-une-attaque-de-drone-remorque-vers-la-russie",
-    "date": "2026-11-22",
-    "resume": "Attaqué par un drone ukrainien, samedi, un navire marchand russe, Sparta II, est actuellement en cours de remorquage vers les eaux territoriales russes. À ce stade, les garde-frontières finlandais ne sont pas en mesure de préciser la nature de la cargaison.",
-    "categories": [
-      "Économie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "« Des dégâts matériels, sans blessures signalées » : Bahreïn accuse l’Iran d’avoir frappé l’un de ses sites industriels",
-    "lien": "https://www.latribune.fr/article/economie/international/12272799802887/des-degats-materiels-sans-blessures-signalees-bahrein-accuse-l-iran-d-avoir-frappe-l-un-de-ses-sites-industriels",
-    "date": "2026-11-22",
-    "resume": "Un frappe iranienne a provoqué, samedi 21 novembre, un incendie sur un site industriel du Bahreïn. En réponse, Téhéran affirme riposter à des tirs américains.",
-    "categories": [
-      "Économie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "La COP31 s'achève sans accord sur la sortie des énergies fossiles",
-    "lien": "https://www.latribune.fr/article/climat/transitions-ecologiques/4054031147322914/cop31-un-projet-de-texte-final-propose-sans-mention-de-la-sortie-des-energies-fossiles",
-    "date": "2026-11-22",
-    "resume": "Après plus de deux semaines de négociations, la 31e conférence internationale pour le climat, organisée à Antalya, s’est officiellement conclue sans accord sur le texte final, qui ne mentionnait pas le pétrole, le gaz et le charbon.",
-    "categories": [
-      "Climat"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "L’élection historique de Crystalyne Curley à la tête de la Nation navajo",
-    "lien": "https://www.courrierinternational.com/stories/video-l-election-historique-de-crystalyne-curley-a-la-tete-de-la-nation-navajo_288473",
-    "date": "2026-11-22",
-    "resume": "Les élections du 3 novembre sont un véritable tournant pour la Nation navajo, dont le gouvernement moderne a toujours été dirigé par des hommes. Crystalyne Curley a battu son opposant Justin Jones avec environ 1 000 voix d’avance. Mais il refuse d’admettre sa défaite et demande un recomptage. En attendant, Crystalyne Curley est toujours considérée comme la présidente élue.",
-    "categories": [
-      "Vidéo"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Les bols de houmous ou de sauces à partager sont-ils des nids à microbes ?",
-    "lien": "https://www.courrierinternational.com/article/vrai-ou-faux-les-bols-de-houmous-ou-de-sauces-a-partager-sont-ils-des-nids-a-microbes_285487",
-    "date": "2026-11-22",
-    "resume": "Dans sa rubrique “Est-il vrai que… ?”, le quotidien britannique “The Guardian” tente de répondre aux questions que l’on s’est toutes et tous déjà posées. Cette semaine, tremper sa chips dans une sauce partagée n’est pas sans risque, mais pas de raison de paniquer.",
-    "categories": [
-      "Vrai ou faux"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Au Portugal, la révolte contre les mégaprojets gagne du terrain",
-    "lien": "https://www.courrierinternational.com/article/une-du-jour-au-portugal-la-revolte-contre-les-megaprojets-gagne-du-terrain_288786",
-    "date": "2026-11-22",
-    "resume": "Mines de lithium, centrales solaires géantes, parcs éoliens ou complexes touristiques : les projets se multiplient, tout comme les résistances locales. À la veille d’une mobilisation nationale à Lisbonne, l’hebdomadaire “Visão” raconte cette fronde citoyenne contre la transformation accélérée du territoire.",
-    "categories": [
-      "Une du jour"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "En Iran, la Gen Z est toujours déterminée à en découdre avec les mollahs",
-    "lien": "https://www.courrierinternational.com/article/temoignages-en-iran-la-gen-z-est-toujours-determinee-a-en-decoudre-avec-les-mollahs_285491",
-    "date": "2026-11-22",
-    "resume": "Alors que la répression et la censure sévissent dans le pays, certains jeunes refusent de baisser les bras. Ils disent leur refus d’être “muselés par la peur et la violence”, et leur détermination à inverser le cours de l’histoire, raconte “Independent Persian”.",
-    "categories": [
-      "Témoignages"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Au Japon, l’essor des cafés nocturnes pour parents au bord de la crise de nerfs",
-    "lien": "https://www.courrierinternational.com/article/societe-au-japon-l-essor-des-cafes-nocturnes-pour-parents-au-bord-de-la-crise-de-nerfs_288250",
-    "date": "2026-11-22",
-    "resume": "Les “yonaki cafés”, qui gagnent en popularité dans l’archipel, permettent aux couples débordés de se reposer et de discuter avec d’autres adultes, tout en recevant des conseils de professionnels de santé. Une solution qui permet à la fois de lutter contre la solitude des parents et de combler l’insuffisance des structures publiques, fermées la nuit, salue la presse japonaise.",
-    "categories": [
-      "Société"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "L’abondante littérature de nos élus",
-    "lien": "https://www.courrierinternational.com/article/sacres-francais-l-abondante-litterature-de-nos-elus_288895",
-    "date": "2026-11-22",
-    "resume": "Cette semaine, dans notre newsletter consacrée à ce que la presse étrangère écrit de meilleur et de pire sur l’Hexagone : une machine éditoriale électorale.",
-    "categories": [
-      "Sacrés Français"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Pour le Moscovite d’aujourd’hui, “l’essentiel est de vivre sa vie sans incidents majeurs”",
-    "lien": "https://www.courrierinternational.com/article/russie-pour-le-moscovite-d-aujourd-hui-l-essentiel-est-de-vivre-sa-vie-sans-incidents-majeurs_278688",
-    "date": "2026-11-22",
-    "resume": "Pour faire face à une actualité de plus en plus anxiogène, les habitants de la capitale russe se replient plus que jamais sur leur quotidien : les nouvelles moroses du monde extérieur ne doivent surtout pas s’immiscer dans leur vie rangée, estime ce chroniqueur de “Moskvitch Mag”, une publication lifestyle de la capitale, dans une évocation voilée de la Russie en guerre.",
-    "categories": [
-      "Russie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "À l’écran, le tsar Pierre le Grand transformé en “héros de la propagande poutinienne”",
-    "lien": "https://www.courrierinternational.com/article/russie-a-l-ecran-le-tsar-pierre-le-grand-transforme-en-heros-de-la-propagande-poutinienne_288357",
-    "date": "2026-11-22",
-    "resume": "Sortie le 29 octobre en Russie, la superproduction historique “La Naissance de l’empire” raconte la façon dont le tsar Pierre le Grand (1672-1725) a posé les fondations de l’État russe moderne et mené la grande guerre du Nord contre les Suédois. La presse indépendante s’étrangle : au-delà des erreurs factuelles, elle attire l’attention sur la façon dont cette page de l’histoire est travestie pour justifier la politique actuelle du Kremlin.",
-    "categories": [
-      "Russie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "En Afghanistan un décret ordonne de remplacer le nom des femmes par des surnoms",
-    "lien": "https://www.courrierinternational.com/article/repression-en-afghanistan-un-decret-ordonne-de-remplacer-le-nom-des-femmes-par-des-surnoms_289182",
-    "date": "2026-11-22",
-    "resume": "Après avoir progressivement restreint leurs libertés, les talibans s’attaquent désormais à l’identité même des Afghanes. Dans une province du nord du pays, leurs noms sont désormais bannis des documents officiels.",
-    "categories": [
-      "Répression"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "En Kabylie, des jours de marché réservés aux étals des femmes rurales",
-    "lien": "https://www.courrierinternational.com/article/reportage-en-kabylie-des-jours-de-marche-reserves-aux-etals-des-femmes-rurales_285984",
-    "date": "2026-11-22",
-    "resume": "Dans la région de la Grande Kabylie, la ville de Boudjima a lancé une initiative originale. Un jour par semaine, le marché est réservé aux produits vendus par les femmes de la région, qui peuvent ainsi écouler leurs productions et s’assurer une indépendance financière, relate “Maghreb émergent”.",
-    "categories": [
-      "Reportage"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Chats, chiens et hérissons : ces animaux qui épaulent les soldats ukrainiens au front",
-    "lien": "https://www.courrierinternational.com/article/reconfort-chats-chiens-et-herissons-ces-animaux-qui-epaulent-les-soldats-ukrainiens-au-front_288869",
-    "date": "2026-11-22",
-    "resume": "Beaucoup de ces animaux venus d’eux-mêmes, ou ont été récupérés dans les villages abandonnés prêts du front. Ils jouent aujourd’hui un rôle clé pour le moral des combattants, et certains sont même devenus des stars sur les réseaux sociaux.",
-    "categories": [
-      "Réconfort"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Liban, Jair Bolsonaro, Nvidia : les informations de la nuit",
-    "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-liban-jair-bolsonaro-nvidia-les-informations-de-la-nuit_289083",
-    "date": "2026-11-22",
-    "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
-    "categories": [
-      "Pendant que vous dormiez"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Main-d’œuvre et développement économique : la tentation des liens du sang",
-    "lien": "https://www.courrierinternational.com/article/migrations-main-d-uvre-et-developpement-economique-la-tentation-des-liens-du-sang_288660",
-    "date": "2026-11-22",
-    "resume": "Face aux pénuries de main-d’œuvre, deux logiques s’opposent : ouvrir les frontières aux compétences ou parier sur ceux qui partagent une origine avec le pays. Hong Kong a choisi la première approche, mais ce n’est pas le cas partout. Explications.",
-    "categories": [
-      "Migrations"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "La légende noire de Gilles de Rais",
-    "lien": "https://www.courrierinternational.com/article/histoire-la-legende-noire-de-gilles-de-rais_284830",
-    "date": "2026-11-22",
-    "resume": "XVᵉ siècle – France. Ancien compagnon de Jeanne d’Arc, ce seigneur féodal riche et puissant finit exécuté à l’issue d’un procès où il est accusé d’avoir sacrifié des enfants au diable. Son destin serait à l’origine du personnage de Barbe-Bleue des contes de Perrault.",
-    "categories": [
-      "Histoire"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Une “révélation royalement surprenante” : Kate Middleton évoque son cancer dans un documentaire",
-    "lien": "https://www.courrierinternational.com/article/famille-royale-une-revelation-royalement-surprenante-kate-middleton-evoque-son-cancer-dans-un-documentaire_289116",
-    "date": "2026-11-22",
-    "resume": "Le cancer de la princesse de Galles avait été diagnostiqué en 2024. Guérie, elle a gravi trois montagnes britanniques dans le cadre d’une action caritative l’été dernier. Ces ascensions sont au cœur de “Heal”.",
-    "categories": [
-      "Famille royale"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "“John, fils de John” de Douglas Stuart, ou la rudesse du lien père-fils",
-    "lien": "https://www.courrierinternational.com/article/en-librairie-john-fils-de-john-de-douglas-stuart-ou-la-rudesse-du-lien-pere-fils_279240",
-    "date": "2026-11-22",
-    "resume": "Troisième roman de l’écrivain écossais Douglas Stuart, “John, fils de John” s’intéresse à la relation tout en aspérités entre un père pasteur et son fils homosexuel. Cette fiction, qui a enthousiasmé la presse britannique, est traduite en français aux éditions Globe.",
-    "categories": [
-      "En librairie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Après les frigos, des pirates vont-ils prendre le contrôle de votre voiture ?",
-    "lien": "https://www.courrierinternational.com/article/cybersecurite-apres-les-frigos-des-pirates-vont-ils-prendre-le-controle-de-votre-voiture_287864",
-    "date": "2026-11-22",
-    "resume": "Des chercheurs en cybersécurité ont réussi à pirater une Volkswagen électrique pour écouter les conversations, et commander des fonctions à distance. Une démonstration qui révèle les vulnérabilités des voitures connectées, et les lenteurs de leur sécurisation, explique “The Times”, de Londres.",
-    "categories": [
-      "Cybersécurité"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Séoul mise sur la vie nocturne pour relancer sa croissance",
-    "lien": "https://www.courrierinternational.com/article/coree-du-sud-seoul-mise-sur-la-vie-nocturne-pour-relancer-sa-croissance_288883",
-    "date": "2026-11-22",
-    "resume": "En choisissant la nuit comme nouveau moteur de son économie, la capitale de la Corée du Sud cible tout autant les Séouliens que les touristes étrangers, notamment pour redynamiser les commerces locaux. Certains habitants se plaignent toutefois de nuisances.",
-    "categories": [
-      "Corée du Sud"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Échec à la COP31 : la dernière version du projet d’accord rejetée par nombreux pays, dont les États membres de l’UE",
-    "lien": "https://www.courrierinternational.com/article/climat-echec-a-la-cop31-la-derniere-version-du-projet-d-accord-rejetee-par-nombreux-pays-dont-les-etats-membres-de-l-ue_289215",
-    "date": "2026-11-22",
-    "resume": "Après deux semaines de discussions, les participants de la COP 31 échouent à s’entendre sur une déclaration finale.",
-    "categories": [
-      "Climat"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "À la Cop31, “une seconde nuit de prolongation” en quête d’un accord",
-    "lien": "https://www.courrierinternational.com/article/climat-a-la-cop31-une-seconde-nuit-de-prolongation-en-quete-d-un-accord_289149",
-    "date": "2026-11-22",
-    "resume": "Les présidences turque et australienne de la conférence sur le climat ont présenté une troisième déclaration dans l’espoir d’obtenir un consensus avec les 200 nations participantes. Mais le texte ne mentionne toujours pas la sortie des énergies fossiles. Il sera normalement soumis au vote en séance plénière ce dimanche.",
-    "categories": [
-      "Climat"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Les conflits sur Terre dépendent des satellites » : dans les rangs des guerriers allemands de l’espace",
-    "lien": "https://www.challenges.fr/monde/les-conflits-sur-terre-dependent-des-satellites-dans-les-rangs-des-guerriers-allemands-de-lespace_647032",
-    "date": "2026-11-22",
-    "resume": "Pour la première fois, Berlin développe massivement ses capacités offensives spatiales. Et forme une nouvelle catégorie d’officiers capables de répondre aux menaces contemporaines. Immersion dans leur quotidien.",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Difficultés à trouver un emploi et accéder à la propriété, censure, solitude… Les podcasts, refuge de la jeunesse chinoise",
-    "lien": "https://www.challenges.fr/monde/difficultes-a-trouver-un-emploi-et-acceder-a-la-propriete-censure-solitude-les-podcasts-refuge-de-la-jeunesse-chinoise_647036",
-    "date": "2026-11-22",
-    "resume": "Lancés depuis 2020 dans l’empire du Milieu, les podcasts connaissent un succès croissant et offrent à toute une génération une échappatoire. Mais cet espace de liberté attire désormais l’attention du régime chinois.",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Les futurs hubs devraient voir leurs prix et leurs loyers croître » : la rentabilité immobilière passe par le Grand Paris Express",
-    "lien": "https://www.challenges.fr/immobilier/les-futurs-hubs-devraient-voir-leurs-prix-et-leurs-loyers-croitre-la-rentabilite-immobiliere-passe-par-le-grand-paris-express_647035",
-    "date": "2026-11-22",
-    "resume": "Le Grand Paris Express, l’immense réseau de métro autour de la capitale, comptera 68 gares et autant de nouveaux quartiers. Une opportunité pour les investisseurs immobiliers, à condition de viser les bonnes destinations.",
-    "categories": [
-      "Immobilier"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Des studios sortent des épisodes de séries deux fois plus vite » : l’IA est-elle un atout ou va-t-elle tuer la création ?",
-    "lien": "https://www.challenges.fr/entreprise/tech-numerique/des-studios-sortent-des-episodes-de-series-deux-fois-plus-vite-lia-est-elle-un-atout-ou-va-t-elle-tuer-la-creation_647073",
-    "date": "2026-11-22",
-    "resume": "PODCAST – Entre la Silicon Valley et Hollywood, Luma s’impose comme l’un des laboratoires les plus en pointe de l’intelligence artificielle générative. Hans Weiss, son directeur créatif, raconte comment cette technologie redéfinit les frontières du cinéma et de la publicité. Il est l’invité de DeepTechs, le podcast de Challenges réalisé en partenariat avec Mascaret.",
-    "categories": [
-      "Tech - Numérique"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Près de 48 heures de retard, pas d’accord : la COP31 « prise en otage par les Etats pétroliers »",
-    "lien": "https://www.challenges.fr/entreprise/pres-de-48-heures-de-retard-pas-daccord-la-cop31-devient-la-plus-longue-de-lhistoire-pour-rien_647105",
-    "date": "2026-11-22",
-    "resume": "Tout ça pour ça. Alors que les négociations se sont prolongées sur près de 48 heures après la fin théorique de la COP31 à Antalya, en faisant la plus longue de l’Histoire, les 197 pays et l’Union européenne se sont quittés sans accord dimanche.",
-    "categories": [
-      "Entreprise"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "En Amérique du Nord, où « les pick-up représentent 16 % des ventes et 40 % des profits », le V8 de Stellantis retrouve sa priorité",
-    "lien": "https://www.challenges.fr/automobile/en-amerique-du-nord-ou-les-pick-up-representent-16-des-ventes-et-40-des-profits-le-v8-de-stellantis-retrouve-sa-priorite_647018",
-    "date": "2026-11-22",
-    "resume": "Symboles de la culture américaine de la voiture, les V8, ces moteurs surpuissants un temps stoppés, reviennent en force. Le groupe Stellantis renoue avec la poule aux œufs d’or.",
-    "categories": [
-      "Automobile"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "Sommet UE-UK, le retour de la libre circulation sélective",
-    "lien": "https://www.agefi.fr/news/economie-marches/sommet-ue-uk-le-retour-de-la-libre-circulation-selective",
-    "date": "2026-11-22",
-    "resume": "Un nouveau partenariat stratégique entre l'Union européenne et le Royaume-Uni prend forme à la suite de cette deuxième rencontre bipartite. Les principales avancées concernent les échanges de jeunes, la circulation des produits alimentaires et la lutte contre l’immigration illégale.",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "« Nous entendons conserver une orientation défensive face à la volatilité des marchés »",
-    "lien": "https://www.agefi.fr/news/economie-marches/nous-entendons-conserver-une-orientation-defensive-face-a-la-volatilite-des-marches",
-    "date": "2026-11-22",
-    "resume": "Alexandre Neuvy, directeur de la gestion sous mandat et associé chez Amplegest.",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "La COP31 échoue à trouver un accord politique sur le climat",
-    "lien": "https://www.agefi.fr/news/economie-marches/la-cop31-echoue-a-trouver-un-accord-politique-sur-le-climat",
-    "date": "2026-11-22",
-    "resume": "Les participants du sommet sur le climat organisé en Turquie n'ont finalement pas réussi à se mettre d'accord sur le texte présenté jeudi 19 novembre qui, selon l'Union européenne, constituait un retour en arrière.",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "«Il faudrait une forte dégradation du cycle économique pour annuler le rendement généreux du haut rendement»",
-    "lien": "https://www.agefi.fr/news/economie-marches/il-faudrait-une-forte-degradation-du-cycle-economique-pour-annuler-le-rendement-genereux-du-haut-rendement",
-    "date": "2026-11-22",
-    "resume": "Erick Muller, stratégiste allocation obligataire chez Muzinich",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Cauchemar céleste",
-    "lien": "https://air-cosmos.latribune.fr/article/espace/32623174671464/cauchemar-celeste",
-    "date": "2026-11-22",
-    "resume": "Chaque fin de semaine, une image qui a fait l’actualité ou retenu notre attention. Celle d'un ciel nocturne en Nouvelle-Zélande zébré par des milliers de traces de satellites, réalisée par l'astrophotographe néo-zélandais Brendan Larsen, constitue une terrible illustration d'une pollution réelle et tangible.",
-    "categories": [
-      "Air & Cosmos Premium"
-    ]
-  },
-  {
-    "categorie": "institutions",
-    "source": "Sénat|Textes",
-    "titre": "Projet de loi de finances de fin de gestion pour 2026 - texte de la commission N° 187",
-    "lien": "http://www.senat.fr/leg/pjl26-187.html",
-    "date": "2026-11-22",
-    "resume": "Projet de loi de finances de fin de gestion pour 2026 : texte de la commission N° 187 déposé le 20 novembre 2026",
     "categories": [
       "projet de loi"
     ]
