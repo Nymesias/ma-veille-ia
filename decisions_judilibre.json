@@ -1,130 +1,20 @@
 {
-  "mis_a_jour": "2026-12-07T05:09:40",
-  "date_cible": "2026-12-03",
-  "date_recherche_initiale": "2026-12-06",
-  "total": 11,
+  "mis_a_jour": "2026-12-08T09:07:17",
+  "date_cible": "2026-12-04",
+  "date_recherche_initiale": "2026-12-07",
+  "total": 1,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
     {
-      "id": "6b11413c6c2e177812822288",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-17.401",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Fait une exacte application des articles L. 1242-12 et L. 4154-3 du code du travail, la cour d'appel qui retient qu'un employeur n'est pas fondé à se prévaloir de l'absence de signature par son salarié d'un contrat à durée déterminée et décide, après avoir constaté que ce dernier, bien qu'exposé à un risque particulier pour sa santé et sa sécurité, n'avait pas bénéficié d'une formation renforcée à la sécurité, que la présomption de faute inexcusable prévue par le second de ces textes devait s'appliquer",
-      "url": "https://www.courdecassation.fr/decision/6b11413c6c2e177812822288"
-    },
-    {
-      "id": "6b1141356c2e1778128220db",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-13.848",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b1141356c2e1778128220db"
-    },
-    {
-      "id": "6b1141466c2e17781282248f",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-13.687",
+      "id": "6b1305d46c2e17781294c752",
+      "date": "2026-12-04",
+      "chambre": "Assemblée plénière",
+      "formation": "",
+      "numero": "21-21.615",
       "solution": "Cassation",
-      "publication": "Publié au Bulletin",
-      "sommaire": "L'équivalence instituée par l'article R. 313-8 du code de la sécurité sociale, pour chaque journée indemnisée au titre de l'invalidité, n'a pour but que de permettre à l'assuré qui, malgré son incapacité, a poursuivi une activité salariée, de compléter des heures travaillées pour atteindre le minimum d'heures travaillées ou assimilées pendant la période de référence",
-      "url": "https://www.courdecassation.fr/decision/6b1141466c2e17781282248f"
-    },
-    {
-      "id": "6b1141326c2e177812822029",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-15.778",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b1141326c2e177812822029"
-    },
-    {
-      "id": "6b11412e6c2e177812821f59",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "23-17.934",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b11412e6c2e177812821f59"
-    },
-    {
-      "id": "6b1141246c2e177812821d1b",
-      "date": "2026-12-03",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "25-11.369",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin",
-      "sommaire": "La conclusion d'un bail emphytéotique sur un fonds bénéficiant d'une servitude n'a pas pour effet de priver le propriétaire du fonds servant de son droit d'agir contre le propriétaire du fonds dominant en paiement des frais d'entretien de la servitude",
-      "url": "https://www.courdecassation.fr/decision/6b1141246c2e177812821d1b"
-    },
-    {
-      "id": "6b1141426c2e1778128223dc",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-13.459",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b1141426c2e1778128223dc"
-    },
-    {
-      "id": "6b11413f6c2e17781282233f",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-12.051",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b11413f6c2e17781282233f"
-    },
-    {
-      "id": "6b1141386c2e1778128221ac",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "24-16.520",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b1141386c2e1778128221ac"
-    },
-    {
-      "id": "6b11412b6c2e177812821e6e",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "23-22.243",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b11412b6c2e177812821e6e"
-    },
-    {
-      "id": "6b1141286c2e177812821d7f",
-      "date": "2026-12-03",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation de section",
-      "numero": "23-22.075",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre",
-      "sommaire": "Il résulte de l'avis de la chambre sociale (Soc., 9 juillet 2026, pourvoi n° 23-22.075) que la société Compagnie nationale du Rhône était soumise, au titre des années 2011 à 2013, à l'obligation d'engager une négociation annuelle obligatoire portant sur les salaires effectifs à l'égard de son personnel non statutaire, à la condition qu'aient été constituées dans l'entreprise une ou plusieurs sections syndicales d'organisations représentatives. Dès lors, fait une exacte application des dispositions de l'article L. 241-13 du code de la sécurité sociale subordonnant l'entier bénéfice de la réduction générale des cotisations patronales sur les bas salaires à l'obligation pour l'employeur d'engag",
-      "url": "https://www.courdecassation.fr/decision/6b1141286c2e177812821d7f"
+      "publication": "Publié au Bulletin - Publié au Rapport",
+      "sommaire": "La Cour de justice de l'Union européenne a dit pour droit (CJUE, arrêt du 19 mai 2026, C-350/24) que l'article 288 TFUE doit être interprété en ce sens que lorsque la juridiction d'un État membre interprète et applique le droit d'un autre État membre qui met en oeuvre une directive, elle est tenue, comme lorsqu'elle interprète et applique son propre droit, de respecter le principe d'interprétation du droit national de manière conforme au droit de l'Union. Elle a aussi énoncé que le contrôle effectué par le juge de cassation en réponse à un moyen tiré de l'interprétation, par une juridiction de degré inférieur, du droit d'un autre État membre en violation d'une directive ne saurait être limit",
+      "url": "https://www.courdecassation.fr/decision/6b1305d46c2e17781294c752"
     }
   ]
 }
