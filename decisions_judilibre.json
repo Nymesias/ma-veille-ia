@@ -1,20 +1,53 @@
 {
-  "mis_a_jour": "2026-12-08T09:07:17",
-  "date_cible": "2026-12-04",
-  "date_recherche_initiale": "2026-12-07",
-  "total": 1,
+  "mis_a_jour": "2026-12-09T08:37:30",
+  "date_cible": "2026-12-08",
+  "date_recherche_initiale": "2026-12-08",
+  "total": 4,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
     {
-      "id": "6b1305d46c2e17781294c752",
-      "date": "2026-12-04",
-      "chambre": "Assemblée plénière",
-      "formation": "",
-      "numero": "21-21.615",
+      "id": "6b17c45a6c2e177812b6d711",
+      "date": "2026-12-08",
+      "chambre": "Chambre criminelle",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "25-87.376",
+      "solution": "Rejet",
+      "publication": "Publié au Bulletin",
+      "sommaire": "Commet le délit de détournement d'objet placé sous main de justice le prévenu qui, alors qu'il a connaissance de la décision de saisie du juge des libertés et de la détention des sommes figurant sur le compte de la société dont il est le gérant, procède à des virements depuis ce compte, peu important que l'établissement bancaire n'ait pas mis à exécution la décision de saisie ou ne se soit pas opposé au virement des sommes y figurant",
+      "url": "https://www.courdecassation.fr/decision/6b17c45a6c2e177812b6d711"
+    },
+    {
+      "id": "6b17c45e6c2e177812b6d72a",
+      "date": "2026-12-08",
+      "chambre": "Chambre criminelle",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "25-86.724",
+      "solution": "Rejet",
+      "publication": "Publié au Bulletin",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b17c45e6c2e177812b6d72a"
+    },
+    {
+      "id": "6b17c4646c2e177812b6d761",
+      "date": "2026-12-08",
+      "chambre": "Chambre criminelle",
+      "formation": "Formation de section",
+      "numero": "26-81.095",
       "solution": "Cassation",
-      "publication": "Publié au Bulletin - Publié au Rapport",
-      "sommaire": "La Cour de justice de l'Union européenne a dit pour droit (CJUE, arrêt du 19 mai 2026, C-350/24) que l'article 288 TFUE doit être interprété en ce sens que lorsque la juridiction d'un État membre interprète et applique le droit d'un autre État membre qui met en oeuvre une directive, elle est tenue, comme lorsqu'elle interprète et applique son propre droit, de respecter le principe d'interprétation du droit national de manière conforme au droit de l'Union. Elle a aussi énoncé que le contrôle effectué par le juge de cassation en réponse à un moyen tiré de l'interprétation, par une juridiction de degré inférieur, du droit d'un autre État membre en violation d'une directive ne saurait être limit",
-      "url": "https://www.courdecassation.fr/decision/6b1305d46c2e17781294c752"
+      "publication": "Publié au Bulletin",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b17c4646c2e177812b6d761"
+    },
+    {
+      "id": "6b17c4616c2e177812b6d746",
+      "date": "2026-12-08",
+      "chambre": "Chambre criminelle",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "26-80.036",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "Il se déduit de l'article 9-3 du code de procédure pénale que la prescription trimestrielle prévue par l'article 65 de la loi du 29 juillet 1881 sur la liberté de la presse est suspendue entre la date de délivrance du réquisitoire aux fins d'informer et son versement au dossier de la procédure, période pendant laquelle la partie civile ne dispose d'aucun moyen de droit pour obliger le juge d'instruction à accomplir un acte interruptif de prescription. Encourt la censure l'arrêt attaqué qui conclut que la prescription de l'action publique est acquise alors que, si le délai de la prescription trimestrielle a été interrompu à la date de la délivrance du réquisitoire aux fins d'informer, le 12 f",
+      "url": "https://www.courdecassation.fr/decision/6b17c4616c2e177812b6d746"
     }
   ]
 }
