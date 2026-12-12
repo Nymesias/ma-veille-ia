@@ -1,7 +1,7 @@
 {
-  "mis_a_jour": "2026-12-11T12:58:58",
+  "mis_a_jour": "2026-12-12T13:16:25",
   "date_cible": "2026-12-08",
-  "total": 1,
+  "total": 4,
   "source": "https://opendata.justice-administrative.fr/recherche",
   "juridiction": "toutes",
   "filtres": {
@@ -25,9 +25,54 @@
       "publication": "Mentionné aux tables du recueil Lebon",
       "code_publication": "B",
       "code_juridiction": "CE",
-      "mis_en_ligne": "2026-12-09",
+      "mis_en_ligne": "2026-12-11",
       "resume": "",
       "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_515874_20261208.xml_CE"
+    },
+    {
+      "id": "DCA_24TL02950_20261208.xml",
+      "date": "2026-12-08",
+      "numero": "24TL02950",
+      "juridiction": "Cour administrative d'appel de Toulouse",
+      "formation": "4ème chambre",
+      "type": "Décision",
+      "ecli": "",
+      "publication": "Code C+",
+      "code_publication": "C+",
+      "code_juridiction": "CAA31",
+      "mis_en_ligne": "2026-12-12",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCA_24TL02950_20261208.xml_CAA31"
+    },
+    {
+      "id": "DCA_24NT02678_20261208.xml",
+      "date": "2026-12-08",
+      "numero": "24NT02678",
+      "juridiction": "Cour Administrative d'Appel de Nantes",
+      "formation": "3ème Chambre",
+      "type": "Décision",
+      "ecli": "",
+      "publication": "Code C+",
+      "code_publication": "C+",
+      "code_juridiction": "CAA44",
+      "mis_en_ligne": "2026-12-11",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCA_24NT02678_20261208.xml_CAA44"
+    },
+    {
+      "id": "DCA_24NT01675_20261208.xml",
+      "date": "2026-12-08",
+      "numero": "24NT01675",
+      "juridiction": "Cour Administrative d'Appel de Nantes",
+      "formation": "3ème Chambre",
+      "type": "Décision",
+      "ecli": "",
+      "publication": "Code C+",
+      "code_publication": "C+",
+      "code_juridiction": "CAA44",
+      "mis_en_ligne": "2026-12-12",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCA_24NT01675_20261208.xml_CAA44"
     }
   ]
 }
