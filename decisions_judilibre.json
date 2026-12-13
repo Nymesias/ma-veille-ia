@@ -1,7 +1,7 @@
 {
-  "mis_a_jour": "2026-12-12T13:16:25",
+  "mis_a_jour": "2026-12-13T10:57:52",
   "date_cible": "2026-12-10",
-  "date_recherche_initiale": "2026-12-11",
+  "date_recherche_initiale": "2026-12-12",
   "total": 10,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
@@ -61,6 +61,17 @@
       "url": "https://www.courdecassation.fr/decision/6b1a7f146c2e177812d81ab6"
     },
     {
+      "id": "6b1a84426c2e177812d85a03",
+      "date": "2026-12-10",
+      "chambre": "Deuxième chambre civile",
+      "formation": "Formation restreinte hors RNSM/NA",
+      "numero": "23-21.905",
+      "solution": "Rejet",
+      "publication": "Publié au Bulletin - Publié aux Lettres de chambre - Communiqué",
+      "sommaire": "",
+      "url": "https://www.courdecassation.fr/decision/6b1a84426c2e177812d85a03"
+    },
+    {
       "id": "6b1a84456c2e177812d85a27",
       "date": "2026-12-10",
       "chambre": "Deuxième chambre civile",
@@ -103,17 +114,6 @@
       "publication": "Publié au Bulletin",
       "sommaire": "Il résulte des articles 642 et 642-1 du code de procédure civile que la demande de renouvellement d'une inscription d'hypothèque doit pouvoir être déposée jusqu'à vingt-quatre heures le dernier jour du délai, y compris par une télétransmission au moyen du service mis à disposition des notaires pour ce type de formalité. Viole dès lors ces dispositions la cour d'appel qui, pour valider le refus d'une demande de renouvellement d'inscription d'hypothèque conventionnelle transmise au moyen de Télé@ctes le dernier jour du délai après l'heure de fermeture au public du service de la publicité foncière, retient que, selon la convention régissant ce service de traitement des données, le dépôt accepté",
       "url": "https://www.courdecassation.fr/decision/6b1a7f076c2e177812d81a09"
-    },
-    {
-      "id": "6b1a84426c2e177812d85a03",
-      "date": "2026-12-10",
-      "chambre": "Deuxième chambre civile",
-      "formation": "Formation restreinte hors RNSM/NA",
-      "numero": "23-21.905",
-      "solution": "Rejet",
-      "publication": "Publié au Bulletin - Publié aux Lettres de chambre - Communiqué",
-      "sommaire": "",
-      "url": "https://www.courdecassation.fr/decision/6b1a84426c2e177812d85a03"
     }
   ]
 }
