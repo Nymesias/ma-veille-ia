@@ -1,10 +1,21 @@
 {
-  "mis_a_jour": "2026-12-14T11:38:17",
+  "mis_a_jour": "2026-12-15T17:39:37",
   "date_cible": "2026-12-10",
-  "date_recherche_initiale": "2026-12-13",
+  "date_recherche_initiale": "2026-12-14",
   "total": 10,
   "source": "https://www.courdecassation.fr/recherche-judilibre",
   "decisions": [
+    {
+      "id": "6b1a7f036c2e177812d819ea",
+      "date": "2026-12-10",
+      "chambre": "Troisième chambre civile",
+      "formation": "Formation de section",
+      "numero": "22-21.058",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "Les recours du vendeur d'immeuble à construire contre les constructeurs sur le fondement de leur responsabilité contractuelle de droit commun, au titre de désordres ayant fait l'objet de réserves à la réception, se prescrivent par un délai de dix ans à compter de celle-ci",
+      "url": "https://www.courdecassation.fr/decision/6b1a7f036c2e177812d819ea"
+    },
     {
       "id": "6b1a7f1b6c2e177812d81af2",
       "date": "2026-12-10",
@@ -39,17 +50,6 @@
       "url": "https://www.courdecassation.fr/decision/6b1a7f0e6c2e177812d81a61"
     },
     {
-      "id": "6b1a7f036c2e177812d819ea",
-      "date": "2026-12-10",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "22-21.058",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin",
-      "sommaire": "Les recours du vendeur d'immeuble à construire contre les constructeurs sur le fondement de leur responsabilité contractuelle de droit commun, au titre de désordres ayant fait l'objet de réserves à la réception, se prescrivent par un délai de dix ans à compter de celle-ci",
-      "url": "https://www.courdecassation.fr/decision/6b1a7f036c2e177812d819ea"
-    },
-    {
       "id": "6b1a7f146c2e177812d81ab6",
       "date": "2026-12-10",
       "chambre": "Deuxième chambre civile",
@@ -70,6 +70,17 @@
       "publication": "Publié au Bulletin - Publié aux Lettres de chambre - Communiqué",
       "sommaire": "",
       "url": "https://www.courdecassation.fr/decision/6b1a84426c2e177812d85a03"
+    },
+    {
+      "id": "6b1a7f076c2e177812d81a09",
+      "date": "2026-12-10",
+      "chambre": "Troisième chambre civile",
+      "formation": "Formation de section",
+      "numero": "24-16.096",
+      "solution": "Cassation",
+      "publication": "Publié au Bulletin",
+      "sommaire": "Il résulte des articles 642 et 642-1 du code de procédure civile que la demande de renouvellement d'une inscription d'hypothèque doit pouvoir être déposée jusqu'à vingt-quatre heures le dernier jour du délai, y compris par une télétransmission au moyen du service mis à disposition des notaires pour ce type de formalité. Viole dès lors ces dispositions la cour d'appel qui, pour valider le refus d'une demande de renouvellement d'inscription d'hypothèque conventionnelle transmise au moyen de Télé@ctes le dernier jour du délai après l'heure de fermeture au public du service de la publicité foncière, retient que, selon la convention régissant ce service de traitement des données, le dépôt accepté",
+      "url": "https://www.courdecassation.fr/decision/6b1a7f076c2e177812d81a09"
     },
     {
       "id": "6b1a84456c2e177812d85a27",
@@ -103,17 +114,6 @@
       "publication": "Publié au Bulletin - Publié au Rapport - Publié aux Lettres de chambre",
       "sommaire": "",
       "url": "https://www.courdecassation.fr/decision/6b1a7f0b6c2e177812d81a3e"
-    },
-    {
-      "id": "6b1a7f076c2e177812d81a09",
-      "date": "2026-12-10",
-      "chambre": "Troisième chambre civile",
-      "formation": "Formation de section",
-      "numero": "24-16.096",
-      "solution": "Cassation",
-      "publication": "Publié au Bulletin",
-      "sommaire": "Il résulte des articles 642 et 642-1 du code de procédure civile que la demande de renouvellement d'une inscription d'hypothèque doit pouvoir être déposée jusqu'à vingt-quatre heures le dernier jour du délai, y compris par une télétransmission au moyen du service mis à disposition des notaires pour ce type de formalité. Viole dès lors ces dispositions la cour d'appel qui, pour valider le refus d'une demande de renouvellement d'inscription d'hypothèque conventionnelle transmise au moyen de Télé@ctes le dernier jour du délai après l'heure de fermeture au public du service de la publicité foncière, retient que, selon la convention régissant ce service de traitement des données, le dépôt accepté",
-      "url": "https://www.courdecassation.fr/decision/6b1a7f076c2e177812d81a09"
     }
   ]
 }
