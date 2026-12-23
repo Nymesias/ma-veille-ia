@@ -1,7 +1,7 @@
 {
-  "mis_a_jour": "2026-12-22T04:47:55",
-  "date_cible": "2026-12-18",
-  "total": 1,
+  "mis_a_jour": "2026-12-23T04:15:25",
+  "date_cible": "2026-12-21",
+  "total": 5,
   "source": "https://opendata.justice-administrative.fr/recherche",
   "juridiction": "toutes",
   "filtres": {
@@ -15,19 +15,79 @@
   },
   "decisions": [
     {
-      "id": "DCA_24NC01802_20261218.xml",
-      "date": "2026-12-18",
-      "numero": "24NC01802",
+      "id": "DCE_512045_20261221.xml",
+      "date": "2026-12-21",
+      "numero": "512045",
+      "juridiction": "Section du Contentieux",
+      "formation": "3ème et 8ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:512045.20261221",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-22",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_512045_20261221.xml_CE"
+    },
+    {
+      "id": "DCE_507360_20261221.xml",
+      "date": "2026-12-21",
+      "numero": "507360",
+      "juridiction": "Section du Contentieux",
+      "formation": "3ème et 8ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:507360.20261221",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-22",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_507360_20261221.xml_CE"
+    },
+    {
+      "id": "DCE_505402_20261221.xml",
+      "date": "2026-12-21",
+      "numero": "505402",
+      "juridiction": "Section du Contentieux",
+      "formation": "3ème et 8ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:505402.20261221",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-22",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_505402_20261221.xml_CE"
+    },
+    {
+      "id": "DCE_504249_20261221.xml",
+      "date": "2026-12-21",
+      "numero": "504249",
+      "juridiction": "Section du Contentieux",
+      "formation": "3ème et 8ème chambres réunies",
+      "type": "Décision",
+      "ecli": "ECLI:FR:CECHR:2026:504249.20261221",
+      "publication": "Mentionné aux tables du recueil Lebon",
+      "code_publication": "B",
+      "code_juridiction": "CE",
+      "mis_en_ligne": "2026-12-22",
+      "resume": "",
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCE_504249_20261221.xml_CE"
+    },
+    {
+      "id": "DCA_24NC02895_20261221.xml",
+      "date": "2026-12-21",
+      "numero": "24NC02895",
       "juridiction": "Cour Administrative d'Appel de Nancy",
-      "formation": "2ème chambre - formation à 3",
+      "formation": "3ème chambre - formation à 3",
       "type": "Décision",
       "ecli": "",
       "publication": "Code C+",
       "code_publication": "C+",
       "code_juridiction": "CAA54",
-      "mis_en_ligne": "2026-12-19",
+      "mis_en_ligne": "2026-12-22",
       "resume": "",
-      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCA_24NC01802_20261218.xml_CAA54"
+      "url": "https://opendata.justice-administrative.fr/recherche/shareFile/DCA_24NC02895_20261221.xml_CAA54"
     }
   ]
 }
