@@ -49,21 +49,57 @@
       "nom_site": "Vie Publique|Lois",
       "articles": [
         {
-          "t": "Projet de loi de finances pour 2027",
-          "l": "https://www.vie-publique.fr/loi/305240-budget-2027-projet-de-loi-de-finances-plf?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-          "d": "2026-12-22",
-          "r": "Maîtrise des dépenses de l'État hors Défense, plafond de l'abattement fiscal de 10% sur les retraites, nouveau prêt à taux zéro \"parentalité\", mise à contribution des grandes entreprises… Que contient le projet de loi de finances (PLF) qui entend contenir le déficit public à 5% du PIB en 2027 ?",
+          "t": "Loi du 23 décembre 2026 visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+          "l": "https://www.vie-publique.fr/loi/304942-moderniser-et-reequilibrer-le-titre-restaurant-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+          "d": "2026-12-24",
+          "r": "Le texte pérennise l'utilisation des titres-restaurant pour l'achat de produits alimentaires, même non directement consommables. À partir de 2028, ils pourront être utilisés tous les jours de la semaine, y compris le dimanche et les jours fériés. Leur utilisation sera plafonnée, avec des montants différents pour les supermarchés et les restaurants.",
           "c": [
-            "Dette publique, Budget de l'État, Impôt"
+            "Alimentation, Conditions de travail"
           ]
         },
         {
-          "t": "Projet de loi de financement de la sécurité sociale pour 2027",
-          "l": "https://www.vie-publique.fr/loi/305082-projet-de-loi-de-financement-de-la-securite-sociale-pour-plfss-2027?egn-publisher=dila_vp&egn-name=informer_rss_lois",
-          "d": "2026-12-22",
-          "r": "Réduction du déficit de la sécurité sociale, gel des allocations familiales, baisse du remboursement de certains soins, prorogation de la contribution exceptionnelle des organismes complémentaires... Que contient le projet de loi de financement de la sécurité sociale pour 2027 ?",
+          "t": "Loi du 23 décembre 2026 visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions",
+          "l": "https://www.vie-publique.fr/loi/303979-loi-presomption-legitime-defense-police-forces-de-lordre?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+          "d": "2026-12-24",
+          "r": "La loi précise les conditions d'usage de leurs armes à feu par les policiers et les gendarmes. Elle instaure une \"présomption d’usage légitime\" de leurs armes dans les 5 cas autorisés par le droit actuel (par exemple si leur vie est menacée ou en cas de périple meurtrier). Cette présomption simple sera renversable à tout moment.",
           "c": [
-            "Sécurité sociale, Retraite, Soin médical, Prestation sociale"
+            "Police, Gendarmerie, Ordre public"
+          ]
+        },
+        {
+          "t": "Loi du 23 décembre 2026 visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+          "l": "https://www.vie-publique.fr/loi/303206-loi-violences-sexuelles-information-victimes-liberation-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+          "d": "2026-12-24",
+          "r": "La loi impose à la justice d'informer les victimes de violences sexuelles et sexistes de la libération de l'auteur condamné ou mis en cause. Le dispositif du téléphone grave danger (TGD) est élargi afin de mieux protéger les victimes au moment de la libération. L'auteur libéré sera interdit d'entrer en relation avec la victime.",
+          "c": [
+            "Justice, Violence, Femme"
+          ]
+        },
+        {
+          "t": "Loi du 23 décembre 2026 visant à mettre fin au devoir conjugal",
+          "l": "https://www.vie-publique.fr/loi/301841-loi-fin-du-devoir-conjugal-loi-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+          "d": "2026-12-24",
+          "r": "La loi modifie le code civil en précisant que la communauté de vie entre époux n'impose pas d'avoir des relations sexuelles.",
+          "c": [
+            "Famille"
+          ]
+        },
+        {
+          "t": "Loi du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+          "l": "https://www.vie-publique.fr/loi/295752-loi-resilience-infrastructures-critiques-cybersecurite-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+          "d": "2026-12-24",
+          "r": "L'objet de la loi est de transposer trois directives européennes. Ces directives viennent renforcer les dispositifs nationaux de sécurité des activités d'importance vitale (SAIV) et de lutte contre les menaces cyber.",
+          "c": [
+            "Cybercriminalité, Droit européen"
+          ]
+        },
+        {
+          "t": "Loi du 23 décembre 2026 visant à conforter la filière cinématographique en France",
+          "l": "https://www.vie-publique.fr/loi/292986-filiere-du-cinema-loi-du-23-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_lois",
+          "d": "2026-12-24",
+          "r": "La loi modifie le code du cinéma et de l'image animée (CCIA) pour permettre au cinéma de s'adapter aux nouveaux modes de consommation des produits culturels tout en conservant un ancrage territorial. Elle prévoit également le retrait des subventions du CNC aux producteurs en cas de violences sexuelles lors d'un tournage.",
+          "c": [
+            "Cinéma, Industrie culturelle"
           ]
         }
       ]
@@ -150,19 +186,19 @@
       "nom_site": "CJUE",
       "articles": [
         {
-          "t": "CELEX:62025CJ0748: Arrêt de la Cour (septième chambre) du 17 décembre 2026 — Association pour la promotion du sel artisanal contre Commission européenne",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0748",
+          "t": "CELEX:62025CJ0520: Arrêt de la Cour (huitième chambre) du 17 décembre 2026 — JJBP contre Ministerio de Inclusión, Seguridad Social y Migraciones",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0520",
           "d": "2026-12-17",
-          "r": "Pourvoi – Agriculture – Indications géographiques protégées – Règlement d’exécution (UE) 2024/423 – Enregistrement de la dénomination “Sel de Camargue/Fleur de sel de Camargue” – Irrecevabilité d’un recours en annulation – Article 263, quatrième alinéa, dernier membre de phrase, TFUE – Qualité pour agir – Personne morale non directement concernée par le règlement d’exécution 2024/423 – Association professionnelle — Affaire C-748/25 P",
+          "r": "Renvoi préjudiciel – Directive (UE) 2021/1883 – Conditions d’entrée et de séjour des ressortissants de pays tiers aux fins d’un emploi hautement qualifié – Article 8 – Motifs de retrait ou de non‑renouvellement d’une carte bleue européenne – Applicabilité – Réglementation nationale régissant à la fois la carte bleue européenne et un autre type de titre de séjour — Affaire C-520/25",
           "c": [
             "6"
           ]
         },
         {
-          "t": "CELEX:62025CJ0520: Arrêt de la Cour (huitième chambre) du 17 décembre 2026 — JJBP contre Ministerio de Inclusión, Seguridad Social y Migraciones",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0520",
+          "t": "CELEX:62025CJ0748: Arrêt de la Cour (septième chambre) du 17 décembre 2026 — Association pour la promotion du sel artisanal contre Commission européenne",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0748",
           "d": "2026-12-17",
-          "r": "Renvoi préjudiciel – Directive (UE) 2021/1883 – Conditions d’entrée et de séjour des ressortissants de pays tiers aux fins d’un emploi hautement qualifié – Article 8 – Motifs de retrait ou de non‑renouvellement d’une carte bleue européenne – Applicabilité – Réglementation nationale régissant à la fois la carte bleue européenne et un autre type de titre de séjour — Affaire C-520/25",
+          "r": "Pourvoi – Agriculture – Indications géographiques protégées – Règlement d’exécution (UE) 2024/423 – Enregistrement de la dénomination “Sel de Camargue/Fleur de sel de Camargue” – Irrecevabilité d’un recours en annulation – Article 263, quatrième alinéa, dernier membre de phrase, TFUE – Qualité pour agir – Personne morale non directement concernée par le règlement d’exécution 2024/423 – Association professionnelle — Affaire C-748/25 P",
           "c": [
             "6"
           ]
@@ -195,15 +231,6 @@
           ]
         },
         {
-          "t": "CELEX:62025CJ0752: Arrêt de la Cour (septième chambre) du 17 décembre 2026 — Syndicat de défense et de promotion des charcuteries corses AOP « Salameria de Corsica » contre Commission européenne",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0752",
-          "d": "2026-12-17",
-          "r": "Pourvoi – Agriculture – Indications géographiques protégées (IGP) – Règlement (UE) no 1151/2012 – Article 7, paragraphe 1, sous a) – Enregistrement de dénominations – Conditions d’enregistrement d’une IGP – Utilisation de la dénomination antérieurement à la demande d’enregistrement – Évocation des appellations d’origine protégées antérieures “Lonzo de Corse”/“Lonzo de Corse – Lonzu”, “Jambon sec de Corse”/“Jambon sec de Corse – Prisuttu” et “Coppa de Corse”/“Coppa de Corse – Coppa di Corsica” — Affaire C-752/25 P",
-          "c": [
-            "6"
-          ]
-        },
-        {
           "t": "CELEX:62025CJ0179: Arrêt de la Cour (cinquième chambre) du 17 décembre 2026 — Marina Tauber contre Conseil de l'Union européenne",
           "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0179",
           "d": "2026-12-17",
@@ -213,28 +240,19 @@
           ]
         },
         {
+          "t": "CELEX:62025CJ0752: Arrêt de la Cour (septième chambre) du 17 décembre 2026 — Syndicat de défense et de promotion des charcuteries corses AOP « Salameria de Corsica » contre Commission européenne",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0752",
+          "d": "2026-12-17",
+          "r": "Pourvoi – Agriculture – Indications géographiques protégées (IGP) – Règlement (UE) no 1151/2012 – Article 7, paragraphe 1, sous a) – Enregistrement de dénominations – Conditions d’enregistrement d’une IGP – Utilisation de la dénomination antérieurement à la demande d’enregistrement – Évocation des appellations d’origine protégées antérieures “Lonzo de Corse”/“Lonzo de Corse – Lonzu”, “Jambon sec de Corse”/“Jambon sec de Corse – Prisuttu” et “Coppa de Corse”/“Coppa de Corse – Coppa di Corsica” — Affaire C-752/25 P",
+          "c": [
+            "6"
+          ]
+        },
+        {
           "t": "CELEX:62024CJ0641: Arrêt de la Cour (cinquième chambre) du 17 décembre 2026 — Hongrie contre Commission européenne",
           "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62024CJ0641",
           "d": "2026-12-17",
           "r": "Pourvoi – Accès aux documents – Règlement (CE) no 1049/2001 – Fonds structurels et d’investissement européens – Règlement (UE) no 1303/2013 – Programme opérationnel – Demande d’accès à la correspondance entre la Hongrie et la Commission européenne relative à un projet d’appel à propositions – Objections de cet État membre à la divulgation des documents concernés – Décision de la Commission rejetant ces objections et octroyant un accès à ces documents – Protection des intérêts légitimes des États membres – Obligation de motivation – Article 4, paragraphe 3, premier alinéa, du règlement no 1049/2001 – Champ d’application – Processus décisionnel en cours d’une institution – Notion de “décision”",
-          "c": [
-            "6"
-          ]
-        },
-        {
-          "t": "CELEX:62024CJ0799: Arrêt de la Cour (première chambre) du 17 décembre 2026 — Babcock Montajes S.A. contre Kanadevia Inova Steinmüller GmbH",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62024CJ0799",
-          "d": "2026-12-17",
-          "r": "Renvoi préjudiciel – Coopération judiciaire en matière civile et commerciale – Compétence judiciaire, reconnaissance et exécution des décisions en matière civile et commerciale – Règlement (UE) no 1215/2012 – Notion de “décision” – Article 2, sous a) – Décision devant être reconnue – Article 36, paragraphe 1 – Décision interlocutoire d’une juridiction d’un État membre se déclarant internationalement compétente en méconnaissance d’une convention attributive de juridiction – Article 25, paragraphe 1 – Litispendance – Article 29, paragraphes 1 et 3 – Article 31, paragraphe 2 – Reconnaissance des décisions de justice – Article 45 – Motifs de refus de reconnaissance – Caractère définitif de la dé",
-          "c": [
-            "6"
-          ]
-        },
-        {
-          "t": "CELEX:62024CJ0440: Arrêt de la Cour (cinquième chambre) du 17 décembre 2026 — République de Lettonie contre Conseil de l'Union européenne",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62024CJ0440",
-          "d": "2026-12-17",
-          "r": "Pourvoi – Mesures restrictives prises au regard de la situation en Ukraine – Gel de fonds et de ressources économiques – Décision 2014/145/PESC – Article 2, paragraphe 1, sous a) – Soutien à des actions et à des politiques compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine – Article 2, paragraphe 1, sous d) – Soutien matériel ou financier aux décideurs russes responsables de l’annexion de la Crimée ou de la déstabilisation de l’Ukraine – Avantage tiré de ces décideurs — Affaire C-440/24 P",
           "c": [
             "6"
           ]
@@ -253,6 +271,24 @@
           "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62024CJ0831",
           "d": "2026-12-17",
           "r": "Renvoi préjudiciel – Protection des consommateurs – Contrats de crédit aux consommateurs – Directive 2008/48/CE – Article 10, paragraphe 2 – Obligation d’information – Examen d’office – Remboursement anticipé – Procédure à suivre – Article 23 – Régime de sanctions national – Sanction en cas de violation des dispositions de la réglementation nationale – Sanction dite “du crédit gratuit” – Proportionnalité — Affaire C-831/24",
+          "c": [
+            "6"
+          ]
+        },
+        {
+          "t": "CELEX:62024CJ0799: Arrêt de la Cour (première chambre) du 17 décembre 2026 — Babcock Montajes S.A. contre Kanadevia Inova Steinmüller GmbH",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62024CJ0799",
+          "d": "2026-12-17",
+          "r": "Renvoi préjudiciel – Coopération judiciaire en matière civile et commerciale – Compétence judiciaire, reconnaissance et exécution des décisions en matière civile et commerciale – Règlement (UE) no 1215/2012 – Notion de “décision” – Article 2, sous a) – Décision devant être reconnue – Article 36, paragraphe 1 – Décision interlocutoire d’une juridiction d’un État membre se déclarant internationalement compétente en méconnaissance d’une convention attributive de juridiction – Article 25, paragraphe 1 – Litispendance – Article 29, paragraphes 1 et 3 – Article 31, paragraphe 2 – Reconnaissance des décisions de justice – Article 45 – Motifs de refus de reconnaissance – Caractère définitif de la dé",
+          "c": [
+            "6"
+          ]
+        },
+        {
+          "t": "CELEX:62024CJ0440: Arrêt de la Cour (cinquième chambre) du 17 décembre 2026 — République de Lettonie contre Conseil de l'Union européenne",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62024CJ0440",
+          "d": "2026-12-17",
+          "r": "Pourvoi – Mesures restrictives prises au regard de la situation en Ukraine – Gel de fonds et de ressources économiques – Décision 2014/145/PESC – Article 2, paragraphe 1, sous a) – Soutien à des actions et à des politiques compromettant ou menaçant l’intégrité territoriale, la souveraineté et l’indépendance de l’Ukraine – Article 2, paragraphe 1, sous d) – Soutien matériel ou financier aux décideurs russes responsables de l’annexion de la Crimée ou de la déstabilisation de l’Ukraine – Avantage tiré de ces décideurs — Affaire C-440/24 P",
           "c": [
             "6"
           ]
@@ -303,19 +339,19 @@
           ]
         },
         {
-          "t": "CELEX:62025CJ0308: Arrêt de la Cour (première chambre) du 17 décembre 2026 — Agenzia delle Entrate – Direzione Provinciale di Bergamo contre Isolanti Group Srl",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0308",
+          "t": "CELEX:62025CJ0644: Arrêt de la Cour (huitième chambre) du 17 décembre 2026 — UCB Biopharma SARL et Université de Namur ASBL contre Région wallonne",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0644",
           "d": "2026-12-17",
-          "r": "Renvoi préjudiciel – Article 4, paragraphe 3, TUE – Obligation de garantir un prélèvement efficace des ressources propres de l’Union européenne – Système commun de taxe sur la valeur ajoutée (TVA) – Directive 2006/112/CE – Obligation des États membres de garantir la perception de l’intégralité de la TVA – Articles 250 et 273 – Principes de neutralité fiscale et de proportionnalité – Réglementation nationale permettant le règlement simplifié des litiges fiscaux — Affaire C-308/25",
+          "r": "Renvoi préjudiciel – Protection des animaux utilisés à des fins scientifiques – Directive 2010/63/UE – Article 36 – Évaluation et autorisation de projets impliquant l’utilisation d’animaux à des fins expérimentales ou à d’autres fins scientifiques – Obligation d’autorisation préalable octroyée par une autorité compétente – Article 3, point 7, et article 59 – Notion d’“autorité compétente” — Affaires jointes C-644/25 et C-645/25",
           "c": [
             "6"
           ]
         },
         {
-          "t": "CELEX:62025CJ0644: Arrêt de la Cour (huitième chambre) du 17 décembre 2026 — UCB Biopharma SARL et Université de Namur ASBL contre Région wallonne",
-          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0644",
+          "t": "CELEX:62025CJ0308: Arrêt de la Cour (première chambre) du 17 décembre 2026 — Agenzia delle Entrate – Direzione Provinciale di Bergamo contre Isolanti Group Srl",
+          "l": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:62025CJ0308",
           "d": "2026-12-17",
-          "r": "Renvoi préjudiciel – Protection des animaux utilisés à des fins scientifiques – Directive 2010/63/UE – Article 36 – Évaluation et autorisation de projets impliquant l’utilisation d’animaux à des fins expérimentales ou à d’autres fins scientifiques – Obligation d’autorisation préalable octroyée par une autorité compétente – Article 3, point 7, et article 59 – Notion d’“autorité compétente” — Affaires jointes C-644/25 et C-645/25",
+          "r": "Renvoi préjudiciel – Article 4, paragraphe 3, TUE – Obligation de garantir un prélèvement efficace des ressources propres de l’Union européenne – Système commun de taxe sur la valeur ajoutée (TVA) – Directive 2006/112/CE – Obligation des États membres de garantir la perception de l’intégralité de la TVA – Articles 250 et 273 – Principes de neutralité fiscale et de proportionnalité – Réglementation nationale permettant le règlement simplifié des litiges fiscaux — Affaire C-308/25",
           "c": [
             "6"
           ]
@@ -841,11 +877,6 @@
           "d": "2026-12-23"
         },
         {
-          "t": "Amende de 9 000 € prononcée à l’encontre de la société SAS MACHAON (numéro de SIRET : 79929748600026)",
-          "l": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-9-000-eur-prononcee-lencontre-de-la-societe-sas-machaon-numero-de-siret-79929748600026",
-          "d": "2026-12-23"
-        },
-        {
           "t": "Amende de 24 000 € prononcée à l’encontre de la société INTER CAVES (numéro de SIRET : 31199931200557)",
           "l": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-24-000-eur-prononcee-lencontre-de-la-societe-inter-caves-numero-de-siret",
           "d": "2026-12-23"
@@ -858,6 +889,11 @@
         {
           "t": "Amende de 69 000 € prononcée à l’encontre de la société SAS BONDUELLE TRAITEUR INTERNATIONAL (numéro de SIRET : 95780241600058)",
           "l": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-69-000-eur-prononcee-lencontre-de-la-societe-sas-bonduelle-traiteur-international",
+          "d": "2026-12-23"
+        },
+        {
+          "t": "Amende de 9 000 € prononcée à l’encontre de la société SAS MACHAON (numéro de SIRET : 79929748600026)",
+          "l": "https://www.economie.gouv.fr/dgccrf/laction-de-la-dgccrf/injonctions-et-sanctions/amende-de-9-000-eur-prononcee-lencontre-de-la-societe-sas-machaon-numero-de-siret-79929748600026",
           "d": "2026-12-23"
         },
         {
@@ -994,34 +1030,10 @@
       "nom_site": "AN|Documents",
       "articles": [
         {
-          "t": "N° 3691 - Proposition de résolution de M. Olivier Fayssat visant à prévenir les occupations sans droit ni titre en encadrant la souscription des contrats essentiels,",
-          "l": "https://www.assemblee-nationale.fr/17/propositions/pion3691.asp",
-          "d": "2026-12-23",
-          "r": "N° 3691 - Proposition de résolution de M. Olivier Fayssat visant à prévenir les occupations sans droit ni titre en encadrant la souscription des contrats essentiels,"
-        },
-        {
-          "t": "N° 3692 - Proposition de résolution de M. Éric Ciotti visant à mettre fin au financement par le contribuable français des entités liées aux Frères musulmans dans l'Union européenne.",
-          "l": "https://www.assemblee-nationale.fr/17/propositions/pion3692.asp",
-          "d": "2026-12-23",
-          "r": "N° 3692 - Proposition de résolution de M. Éric Ciotti visant à mettre fin au financement par le contribuable français des entités liées aux Frères musulmans dans l'Union européenne."
-        },
-        {
-          "t": "N° 3690 - Proposition de résolution de M. Charles Alloncle visant à prévenir les conflits d'intérêts dans les sociétés nationales de programme",
-          "l": "https://www.assemblee-nationale.fr/17/propositions/pion3690.asp",
-          "d": "2026-12-23",
-          "r": "N° 3690 - Proposition de résolution de M. Charles Alloncle visant à prévenir les conflits d'intérêts dans les sociétés nationales de programme"
-        },
-        {
-          "t": "N° 3689 - Proposition de résolution de M. Matthieu Bloch invitant le Gouvernement de la République française à faire de la lutte contre l'usurpation d'identité et de la protection des victimes une priorité nationale",
-          "l": "https://www.assemblee-nationale.fr/17/propositions/pion3689.asp",
-          "d": "2026-12-23",
-          "r": "N° 3689 - Proposition de résolution de M. Matthieu Bloch invitant le Gouvernement de la République française à faire de la lutte contre l'usurpation d'identité et de la protection des victimes une priorité nationale"
-        },
-        {
-          "t": "N° 3688 - Proposition de résolution de M. Éric Ciotti visant à favoriser la construction de logements neufs par l'exonération des droits de succession et de donation applicables à leur première transmission familiale",
-          "l": "https://www.assemblee-nationale.fr/17/propositions/pion3688.asp",
-          "d": "2026-12-23",
-          "r": "N° 3688 - Proposition de résolution de M. Éric Ciotti visant à favoriser la construction de logements neufs par l'exonération des droits de succession et de donation applicables à leur première transmission familiale"
+          "t": "N° 3693 - Proposition de loi constitutionnelle de Mme Laure Miller visant à garantir le respect de la dignité de la personne humaine dans l'environnement numérique",
+          "l": "https://www.assemblee-nationale.fr/17/propositions/pion3693.asp",
+          "d": "2026-12-24",
+          "r": "N° 3693 - Proposition de loi constitutionnelle de Mme Laure Miller visant à garantir le respect de la dignité de la personne humaine dans l'environnement numérique"
         }
       ]
     },
@@ -1339,100 +1351,10 @@
       "nom_site": "Sénat|Textes",
       "articles": [
         {
-          "t": "Obligation de débroussaillement débordant sur un fonds voisin - texte N° 25",
-          "l": "http://www.senat.fr/leg/ppl26-025.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à attacher à une obligation de débroussaillement débordant sur un fonds voisin le bénéfice d'un droit de préférence en cas d'aliénation dudit fonds : texte N° 25 de M. Laurent BURGOA, déposé au Sénat le 12 octobre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Rétablir les règles d'exigibilité de la taxe d'aménagement - texte N° 130",
-          "l": "http://www.senat.fr/leg/ppl26-130.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à rétablir les règles d'exigibilité de la taxe d'aménagement dans l'intérêt des collectivités locales : texte N° 130 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 30 octobre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Indemnisation des dégâts de grand gibier - texte N° 26",
-          "l": "http://www.senat.fr/leg/ppl26-026.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à réformer et à moderniser le régime d'indemnisation des dégâts de grand gibier : texte N° 26 de M. Laurent BURGOA, déposé au Sénat le 12 octobre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Lutte contre les dépôts illégaux de déchets - texte N° 44",
-          "l": "http://www.senat.fr/leg/ppl26-044.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à renforcer l'efficacité de la lutte contre les dépôts illégaux de déchets : texte N° 44 de Mme Laure DARCOS, déposé au Sénat le 13 octobre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Améliorer les critères d'éligibilité au prélèvement sur recettes de l'État - texte N° 129",
-          "l": "http://www.senat.fr/leg/ppl26-129.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à améliorer les critères d'éligibilité au prélèvement sur recettes de l'État lié au fonds national de garantie individuelle des ressources : texte N° 129 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 30 octobre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Communes de moins de cent habitants et passation des marchés publics - texte N° 136",
-          "l": "http://www.senat.fr/leg/ppl26-136.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à exempter les communes de moins de cent habitants des procédures de passation des marchés publics : texte N° 136 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 2 novembre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Revaloriser les indemnités des maires des petites communes - texte N° 135",
-          "l": "http://www.senat.fr/leg/ppl26-135.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à compenser la perte de salaire des maires des communes de moins de 3 500 habitants et à revaloriser les indemnités des maires de petites villes : texte N° 135 de Mme Valérie BAZIN-MALGRAS, déposé au Sénat le 2 novembre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Étendre les attributions du Parquet européen - texte N° 108",
-          "l": "http://www.senat.fr/leg/ppr26-108.html",
-          "d": "2026-12-23",
-          "r": "Proposition de résolution en application de l'article 73 quinquies C du Règlement, visant à étendre les attributions du Parquet européen aux infractions graves de violation des mesures restrictives de l'Union européenne affectant plusieurs États membres : texte N° 108 de M. Raphaël DAUBET et Mme Nathalie GOULET, déposé au Sénat le 27 octobre 2026",
-          "c": [
-            "proposition de résolution"
-          ]
-        },
-        {
-          "t": "Convention judiciaire d'intérêt public et domaine de la cybercriminalité - texte N° 178",
-          "l": "http://www.senat.fr/leg/ppl26-178.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi visant à étendre la convention judiciaire d'intérêt public au domaine de la cybercriminalité : texte N° 178 de Mme Nadège HAVET, déposé au Sénat le 17 novembre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Boisement en zone libre - texte N° 22",
-          "l": "http://www.senat.fr/leg/ppl26-022.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi définissant la distance minimale de recul de 100 mètres à respecter pour un boisement en zone libre lorsque le fonds voisin est une habitation : texte N° 22 de M. Patrice JOLY, déposé au Sénat le 11 octobre 2026",
-          "c": [
-            "proposition de loi"
-          ]
-        },
-        {
-          "t": "Remboursement des frais de transport dans les déserts médicaux - texte N° 23",
-          "l": "http://www.senat.fr/leg/ppl26-023.html",
-          "d": "2026-12-23",
-          "r": "Proposition de loi permettant aux patients résidant dans un « désert médical » et ne parvenant pas à trouver un médecin traitant le remboursement de leurs frais de transport pour accéder à des soins éloignés de leur domicile : texte N° 23 de M. Patrice JOLY, déposé au Sénat le 11 octobre 2026",
+          "t": "Indemnités de rupture du contrat de travail et de cessation de fonctions - texte N° 289",
+          "l": "http://www.senat.fr/leg/ppl26-289.html",
+          "d": "2026-12-24",
+          "r": "Proposition de loi visant à sécuriser l'application dans le temps du régime fiscal des indemnités de rupture du contrat de travail et de cessation de fonctions : texte N° 289 de Mme Marie-Claire CARRÈRE-GÉE, déposé au Sénat le 18 décembre 2026",
           "c": [
             "proposition de loi"
           ]
@@ -1443,184 +1365,184 @@
       "nom_site": "Sénat|Questions et réponses",
       "articles": [
         {
-          "t": "Question n° 11177 — Atténuation des hausses de taxe d'enlèvement des ordures ménagères après l'abandon de la redevance",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211177.html",
-          "d": "2026-12-17",
-          "r": "11177 de Mme Nathalie Goulet"
+          "t": "Question n° 11306 — Conséquences, pour les collectivités territoriales, de l'accord franco-suisse du 23 mars 2017 relatif à la fiscalité applicable dans l'enceinte de l'aéroport de Bâle-Mulhouse",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211306.html",
+          "d": "2026-12-24",
+          "r": "11306 de Mme Sabine Drexler"
         },
         {
-          "t": "Question n° 11192 — Maintien du paiement par chèque pour les usagers",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211192.html",
-          "d": "2026-12-17",
-          "r": "11192 de M. François Bonhomme"
+          "t": "Question n° 11316 — Répercussion sur l'usager de la taxe sur les sociétés autoroutières",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211316.html",
+          "d": "2026-12-24",
+          "r": "11316 de M. Hervé Maurey"
         },
         {
-          "t": "Question n° 11201 — TVA due par des vendeurs d'eSIM étrangers non perçue par l'État",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211201.html",
-          "d": "2026-12-17",
-          "r": "11201 de M. Michel Canévet"
+          "t": "Question n° 11320 — Caractère obligatoire et fiscalité de la prime de reconnaissance des attributions exercées par le maire au nom de l'État",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211320.html",
+          "d": "2026-12-24",
+          "r": "11320 de M. Hervé Maurey"
         },
         {
-          "t": "Question n° 11216 — Politique de fin de l'encaissement des chèques destinés au paiement des services publics locaux",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211216.html",
-          "d": "2026-12-17",
-          "r": "11216 de Mme Sylvie Goy-Chavent"
+          "t": "Question n° 11339 — Simplification des modalités de recrutement dans la fonction publique territoriale des professionnels titulaires d'un diplôme d'État",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211339.html",
+          "d": "2026-12-24",
+          "r": "11339 de M. Guillaume Chevrollier"
         },
         {
-          "t": "Question n° 11225 — Prise en compte de l'indemnité différentielle dans les droits à la retraite des agents territoriaux",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211225.html",
-          "d": "2026-12-17",
-          "r": "11225 de M. Mickaël Vallet"
+          "t": "Question n° 11354 — Fin du paiement par chèque dans les collectivités territoriales",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211354.html",
+          "d": "2026-12-24",
+          "r": "11354 de Mme Valérie Bazin-Malgras"
         },
         {
-          "t": "Question n° 11226 — Dysfonctionnements persistants dans la collecte et le reversement de la taxe d'aménagement aux collectivités territoriales",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211226.html",
-          "d": "2026-12-17",
-          "r": "11226 de M. Christian Bruyen"
+          "t": "Question n° 11356 — Dispositif de détaxe de TVA et attractivité commerciale de la France",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211356.html",
+          "d": "2026-12-24",
+          "r": "11356 de M. Bertrand Dupont"
         },
         {
-          "t": "Question n° 11249 — Coût des niches fiscales",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211249.html",
-          "d": "2026-12-17",
-          "r": "11249 de M. Alexandre Basquin"
+          "t": "Question n° 11365 — Difficultés d'accès des avocats aux services fiscaux dans le cadre de la représentation de leurs clients",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211365.html",
+          "d": "2026-12-24",
+          "r": "11365 de Mme Marie-Claude Lermytte"
         },
         {
-          "t": "Question n° 11258 — Inégalités de calcul de l'assiette de la taxe d'enlèvement des ordures ménagères",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211258.html",
-          "d": "2026-12-17",
-          "r": "11258 de M. Jean-Michel Arnaud"
+          "t": "Question n° 11385 — Application de l'article 7 du projet de loi de financement de la sécurité sociale pour 2027",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211385.html",
+          "d": "2026-12-24",
+          "r": "11385 de Mme Nadège Havet"
         },
         {
-          "t": "Question n° 11266 — Impossibilité pour les Français établis hors de l'Union européenne d'accéder aux services en ligne de l'Urssaf",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211266.html",
-          "d": "2026-12-17",
-          "r": "11266 de Mme Évelyne Renaud-Garabedian"
+          "t": "Question n° 11399 — Contrôle de l'emploi des concours publics français versés à l'Agence universitaire de la Francophonie",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211399.html",
+          "d": "2026-12-24",
+          "r": "11399 de M. Xavier Iacovelli"
         },
         {
-          "t": "Question n° 11269 — Conditions de couverture en matière de prévoyance des agents territoriaux employés par plusieurs collectivités",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211269.html",
-          "d": "2026-12-17",
-          "r": "11269 de Mme Sylviane Noël"
+          "t": "Question n° 1450S — Difficultés opérationnelles liées à la mise en oeuvre de la facturation électronique et à la nécessité de prolonger la période de tolérance",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ26121450S.html",
+          "d": "2026-12-24",
+          "r": "1450S de Mme Anne-Catherine Loisier"
         },
         {
-          "t": "Question n° 11285 — Lutte contre le marché parallèle du tabac et avenir du réseau des buralistes",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211285.html",
-          "d": "2026-12-17",
-          "r": "11285 de M. François Bonneau"
+          "t": "Question n° 1454S — Recouvrement des créances publiques",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ26121454S.html",
+          "d": "2026-12-24",
+          "r": "1454S de M. Jean-Baptiste Blanc"
         },
         {
-          "t": "Question n° 11286 — Évolution de la doctrine fiscale relative à la TVA sur marge et conséquences pour les collectivités territoriales",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211286.html",
-          "d": "2026-12-17",
-          "r": "11286 de Mme Véronique Baude"
+          "t": "Question n° 11322 — Avenir de l'aide sur le gazole non routier agricole et manque de visibilité pour les exploitants",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211322.html",
+          "d": "2026-12-24",
+          "r": "11322 de M. Joshua Hochart"
         },
         {
-          "t": "Question n° 11293 — Chute forte et brutale de la dotation de compensation de la réforme de la taxe professionnelle",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211293.html",
-          "d": "2026-12-17",
-          "r": "11293 de Mme Marianne Margaté"
+          "t": "Question n° 11327 — Dysfonctionnements de la Société centrale canine et érosion des inscriptions au livre des origines français",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211327.html",
+          "d": "2026-12-24",
+          "r": "11327 de M. Serge Mérillou"
         },
         {
-          "t": "Question n° 1109G — Sort des collectivités territoriales dans le PLF 2027",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ26121109G.html",
-          "d": "2026-12-17",
-          "r": "1109G de M. Dany Wattebled"
+          "t": "Question n° 11336 — Conséquences pour les exploitations agricoles de la résiliation anticipée des contrats photovoltaïques S06-S10",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211336.html",
+          "d": "2026-12-24",
+          "r": "11336 de M. Samir Rhimini"
         },
         {
-          "t": "Question n° 11171 — Filière cidricole et difficultés climatiques et administratives",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211171.html",
-          "d": "2026-12-17",
-          "r": "11171 de M. Stéphane Piednoir"
+          "t": "Question n° 11404 — Avenir du statut d'AOC des filières « Bois de Chartreuse » et « Bois du Jura »",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211404.html",
+          "d": "2026-12-24",
+          "r": "11404 de M. Cédric Vial"
         },
         {
-          "t": "Réponse n° 07919 — Régime de taxe sur la valeur ajoutée applicable aux vols en montgolfière",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260307919.html",
-          "d": "2026-12-17",
-          "r": "07919 de Mme Jocelyne Antoine"
+          "t": "Réponse n° 10570 — Fiscalité applicable aux entreprises de débarras de logements",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261110570.html",
+          "d": "2026-12-24",
+          "r": "10570 de M. Jean-François Longeot"
         },
         {
-          "t": "Réponse n° 08606 — Conséquences induites par la fin du régime de la taxe sur la valeur ajoutée sur marge",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260408606.html",
-          "d": "2026-12-17",
-          "r": "08606 de Mme Sonia de La Provôté"
+          "t": "Réponse n° 11003 — Accompagnement des exploitations agricoles dans la mise en oeuvre de la facturation électronique",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211003.html",
+          "d": "2026-12-24",
+          "r": "11003 de M. Hugues Saury"
         },
         {
-          "t": "Réponse n° 09045 — Multiplication des fraudes aux déclarations de résidence principale et conséquences pour les finances locales des collectivités territoriales",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260609045.html",
-          "d": "2026-12-17",
-          "r": "09045 de Mme Alexandra Borchio Fontimp"
+          "t": "Réponse n° 11052 — Situation des infirmiers scolaires de l'enseignement agricole",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261211052.html",
+          "d": "2026-12-24",
+          "r": "11052 de M. Jérôme Darras"
         },
         {
-          "t": "Réponse n° 09050 — Remise en question du taux de TVA des exploitants de montgolfières",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260609050.html",
-          "d": "2026-12-17",
-          "r": "09050 de Mme Anne-Sophie Romagny"
+          "t": "Réponse n° 09980 — Hypothèse d'un conflit d'intérêt du maire dans l'exercice de ses délégations",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ260909980.html",
+          "d": "2026-12-24",
+          "r": "09980 de M. Jean-Marie Mizzon"
         },
         {
-          "t": "Réponse n° 09073 — Situation des entreprises françaises de vols commerciaux en montgolfière, confrontées à une remise en cause du taux réduit de TVA",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260609073.html",
-          "d": "2026-12-17",
-          "r": "09073 de M. Christian Bruyen"
+          "t": "Réponse n° 10111 — Formation des élus locaux",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ260910111.html",
+          "d": "2026-12-24",
+          "r": "10111 de M. Cédric Chevalier"
         },
         {
-          "t": "Réponse n° 09439 — Difficultés persistantes de recouvrement de la taxe d'aménagement pour les communes",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260709439.html",
-          "d": "2026-12-17",
-          "r": "09439 de Mme Elsa Schalck"
+          "t": "Réponse n° 10120 — Mise en oeuvre du label « employeur partenaire de la démocratie locale »",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ260910120.html",
+          "d": "2026-12-24",
+          "r": "10120 de Mme Florence Blatrix Contat"
         },
         {
-          "t": "Réponse n° 09475 — Publication des textes réglementaires permettant l'application du taux réduit de TVA aux pompes à chaleur air-air",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260709475.html",
-          "d": "2026-12-17",
-          "r": "09475 de M. Jérôme Darras"
+          "t": "Réponse n° 10440 — Bilan des suppressions de communes déléguées au cours du mandat municipal 2020-2026",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261010440.html",
+          "d": "2026-12-24",
+          "r": "10440 de M. David Margueritte"
         },
         {
-          "t": "Réponse n° 09498 — Conséquences de la recodification de la TVA sur le régime de la TVA sur la marge des marchands de biens",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260709498.html",
-          "d": "2026-12-17",
-          "r": "09498 de M. Olivier Paccaud"
+          "t": "Réponse n° 10512 — Assouplissement des quotas de promotion interne des secrétaires généraux de mairie de catégorie B vers la catégorie A dans les petites communes rurales",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261010512.html",
+          "d": "2026-12-24",
+          "r": "10512 de M. Sébastien Fagnen"
         },
         {
-          "t": "Réponse n° 09633 — Conséquences induites par la fin du régime de la taxe sur la valeur ajoutée sur marge",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260709633.html",
-          "d": "2026-12-17",
-          "r": "09633 de Mme Marion Canalès"
+          "t": "Réponse n° 10537 — Critères d'éligibilité et de répartition de la dotation destinée aux communes rurales dans le projet de loi de finances pour 2027",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261010537.html",
+          "d": "2026-12-24",
+          "r": "10537 de M. Samir Rhimini"
         },
         {
-          "t": "Réponse n° 09880 — Conséquences suite au vol massif de données ayant affecté la direction générale des finances publiques",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260809880.html",
-          "d": "2026-12-17",
-          "r": "09880 de M. Hugues Saury"
+          "t": "Réponse n° 10576 — Remboursement des frais de formation des gardes champêtres recrutés par une autre collectivité après leur titularisation",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261110576.html",
+          "d": "2026-12-24",
+          "r": "10576 de Mme Marie-Pierre Bessin-Guérin"
         },
         {
-          "t": "Réponse n° 09910 — Fiscalité du tabac et lutte contre le marché parallèle fragilisant le réseau des buralistes",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260909910.html",
-          "d": "2026-12-17",
-          "r": "09910 de M. Cédric Chevalier"
+          "t": "Réponse n° 10788 — Formation et accompagnement des maires nouvellement élus dès leur prise de fonction",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261110788.html",
+          "d": "2026-12-24",
+          "r": "10788 de M. Christopher Szczurek"
         },
         {
-          "t": "Réponse n° 10021 — Situation des buralistes et effets de la fiscalité applicable aux produits du tabac sur leur activité",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260910021.html",
-          "d": "2026-12-17",
-          "r": "10021 de Mme Pauline Martin"
+          "t": "Réponse n° 10799 — Attractivité de la fonction publique et revalorisation des grilles indiciaires",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261110799.html",
+          "d": "2026-12-24",
+          "r": "10799 de Mme Sabine Drexler"
         },
         {
-          "t": "Réponse n° 10022 — Développement du marché parallèle des produits du tabac et ses conséquences pour les buralistes",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260910022.html",
-          "d": "2026-12-17",
-          "r": "10022 de Mme Pauline Martin"
+          "t": "Réponse n° 07953 — Revalorisation de la prestation de compensation du handicap animalière : demande de clarification concernant la réponse à la question écrite question n° 06130, rappelée sous le numéro n° 07339",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ260307953.html",
+          "d": "2026-12-24",
+          "r": "07953 de M. Arnaud Bazin"
         },
         {
-          "t": "Réponse n° 10106 — Conditions d'exonération de taxe d'habitation sur les résidences secondaires pour les personnes hébergées en EHPAD",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ260910106.html",
-          "d": "2026-12-17",
-          "r": "10106 de M. David Margueritte"
+          "t": "Réponse n° 10758 — Couverture des zones rurales par la télévision numérique terrestre",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ261110758.html",
+          "d": "2026-12-24",
+          "r": "10758 de M. Hervé Maurey"
         },
         {
-          "t": "Réponse n° 10212 — Critères d'intervention du service des domaines au bénéfice des petites communes rurales",
-          "l": "https://www.senat.fr/questions/base/2026/qSEQ261010212.html",
-          "d": "2026-12-17",
-          "r": "10212 de M. Olivier Bitz"
+          "t": "Réponse n° 07353 — Toxicité de la gomme des pneumatiques",
+          "l": "https://www.senat.fr/questions/base/2026/qSEQ260107353.html",
+          "d": "2026-12-24",
+          "r": "07353 de M. Hervé Maurey"
         }
       ]
     },
@@ -1712,19 +1634,9 @@
       "nom_site": "BCE|Politique monétaire",
       "articles": [
         {
-          "t": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-          "l": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-          "d": "2026-12-21"
-        },
-        {
-          "t": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-          "l": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-          "d": "2026-12-21"
-        },
-        {
-          "t": "Philip R. Lane: The December 2026 monetary policy decision",
-          "l": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-          "d": "2026-12-21"
+          "t": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+          "l": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+          "d": "2026-12-24"
         }
       ]
     },
@@ -1732,16 +1644,28 @@
       "nom_site": "Ministère de l'Economie",
       "articles": [
         {
-          "t": "Impôts : mise en place d’une cellule de régularisation fiscale au 1er janvier 2027",
-          "l": "https://www.economie.gouv.fr/actualites/impots-mise-en-place-dune-cellule-de-regularisation-fiscale-au-1er-janvier-2027",
-          "d": "2026-12-21",
-          "r": "La cellule de régularisation fiscale s’adressera aux contribuables qui ne sont pas à jour de leurs obligations déclaratives. Elle leur permettra de mettre en conformité leur situation fiscale de façon encadrée. Ce dispositif entre en vigueur à partir du 1er janvier 2027 pour une année. Détails."
+          "t": "APL, ALS, ALF : quelles aides au logement pour quelle situation ?",
+          "l": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/beneficier-daides-et-de-reductions-dimpots/apl-als-alf-quelles-aides-au-logement-pour-quelle-situation",
+          "d": "2026-12-24",
+          "r": "Vous souhaitez obtenir une aide financière pour réduire le montant de votre loyer ou de votre redevance ? Trois aides au logement peuvent être attribuées sous certaines conditions : l’aide personnalisée au logement (APL), l’allocation de logement familiale (ALF) et l’allocation de logement sociale (ALS). Quelle aide pouvez-vous obtenir selon votre situation ? Quelles sont les conditions, le montant et les démarches à effectuer ? On fait le point."
         },
         {
-          "t": "Participation du public sur la demande de prolongation de la concession d’hydrocarbures de Coulommes-Vaucourtois (Seine-et-Marne), à la société SPPE SAS",
-          "l": "https://www.economie.gouv.fr/actualites/participation-du-public-sur-la-demande-de-prolongation-de-la-concession-dhydrocarbures-de-coulommes-vaucourtois-seine-et-marne-la-societe",
-          "d": "2026-12-21",
-          "r": "Une participation du public par voie électronique est ouverte du 15 juin au 15 juillet 2026 sur la demande de prolongation de la concession de mines d’hydrocarbures liquides ou gazeux, dite « Concession de Coulommes-Vaucourtois », au profit de la Société Pétrolière de Production et d’Exploitation SAS (SPPE)."
+          "t": "Ce qu’il faut savoir sur les titres-restaurant en tant que salarié",
+          "l": "https://www.economie.gouv.fr/particuliers/vie-en-entreprise/ce-quil-faut-savoir-sur-les-titres-restaurant-en-tant-que-salarie",
+          "d": "2026-12-24",
+          "r": "Le titre-restaurant permet à des millions de bénéficiaires en France de se restaurer chaque jour dans des milliers d’établissements affiliés. Qui peut en obtenir ? Quel est son montant ? Que permet-il d’acheter ? On fait le tour du sujet."
+        },
+        {
+          "t": "Achat d'un véhicule dans un autre pays de l'UE : comment obtenir un quitus fiscal ?",
+          "l": "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/achat-dun-vehicule-dans-un-autre-pays-de-lue-comment-obtenir-un-quitus-fiscal",
+          "d": "2026-12-24",
+          "r": "Vous avez acheté un véhicule neuf ou d’occasion dans un autre pays de l’Union européenne (UE) ? Pour obtenir votre carte grise, vous aurez besoin d’un quitus fiscal. De quoi s'agit-il ? Comment l'obtenir ? On vous répond."
+        },
+        {
+          "t": "Tout savoir sur le taux d’intérêt légal",
+          "l": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/emprunter-et-sassurer/tout-savoir-sur-le-taux-dinteret-legal",
+          "d": "2026-12-24",
+          "r": "Le taux d’intérêt légal sert de référence pour calculer les pénalités en cas de retard de paiement auprès d’un créancier. Dans quels domaines est-il utilisé ? Quel est le taux en vigueur ? Nos réponses."
         }
       ]
     },
@@ -1749,303 +1673,303 @@
       "nom_site": "Le Revenu",
       "articles": [
         {
-          "t": "Pensions alimentaires : les impayés pourront être récupérés sur cinq ans",
-          "l": "https://www.lerevenu.com/actualite-economique/france/pensions-alimentaires-les-impayes-pourront-etre-recuperes-sur-cinq-ans",
-          "d": "2026-12-23",
-          "r": "Les parents créanciers disposent désormais d’un délai de recouvrement plus long pour récupérer les pensions alimentaires non versées. Depuis le 11 décembre 2026, l’Aripa peut remonter jusqu’à cinq années d’impa…",
+          "t": "Cyberattaque : le ministère de l’Intérieur visé par deux piratages informatiques",
+          "l": "https://www.lerevenu.com/actualite-economique/france/cyberattaque-le-ministere-de-l-interieur-vise-par-deux-piratages-informatiques",
+          "d": "2026-12-24",
+          "r": "Le ministère de l’Intérieur français a été visé par deux cyberattaques distinctes, dont l’une aurait été menée pour servir les intérêts d’une puissance étrangère. Ces incidents soulèvent des inquiétudes concern…",
           "c": [
             "Économie",
             "France"
           ]
         },
         {
-          "t": "Soldes d’hiver 2027 : une semaine supplémentaire jusqu’au 9 février",
-          "l": "https://www.lerevenu.com/actualite-economique/france/soldes-d-hiver-2027-une-semaine-supplementaire-jusqu-au-9-fevrier",
-          "d": "2026-12-23",
-          "r": "Initialement prévues jusqu’au 2 février, les soldes d’hiver 2027 se prolongeront finalement jusqu’au 9 février inclus. Cette décision exceptionnelle vise à donner davantage de temps aux commerçants pour écouler…",
-          "c": [
-            "Économie",
-            "France"
-          ]
-        },
-        {
-          "t": "BCE : les appels à poursuivre le resserrement monétaire se multiplient",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/bce-les-appels-a-poursuivre-le-resserrement-monetaire-se-multiplient",
-          "d": "2026-12-23",
-          "r": "Après une nouvelle hausse des taux directeurs, plusieurs responsables de la Banque centrale européenne estiment que le combat contre l'inflation n'est pas terminé. Les perspectives de prix renforcent les argume…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Pétrole : les tarifs des superpétroliers restent sous tension",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/petrole-les-tarifs-des-superpetroliers-restent-sous-tension",
-          "d": "2026-12-23",
-          "r": "Après une envolée historique en 2026, les coûts de transport du pétrole par les plus grands navires-citernes devraient se maintenir à des niveaux élevés l'année prochaine. Les tensions au Moyen-Orient et les pe…",
+          "t": "DAZN négocierait une alliance avec Disney pour redresser ses finances",
+          "l": "https://www.lerevenu.com/actualite-economique/monde/dazn-negocierait-une-alliance-avec-disney-pour-redresser-ses-finances",
+          "d": "2026-12-24",
+          "r": "Confrontée à d’importantes pertes financières, la plateforme de streaming sportif DAZN négocierait une alliance stratégique avec Disney. Ce rapprochement pourrait lui permettre de consolider son modèle économiq…",
           "c": [
             "Économie",
             "Monde"
           ]
         },
         {
-          "t": "Pétrole : les cours reculent après les déclarations de Trump sur l'Iran",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/petrole-les-cours-reculent-apres-les-declarations-de-trump-sur-l-iran",
-          "d": "2026-12-23",
-          "r": "Les prix du pétrole ont nettement baissé mercredi, après que Donald Trump a écarté toute intervention militaire américaine immédiate contre l'Iran. L'apaisement des craintes géopolitiques et la hausse des stock…",
+          "t": "Les marchés européens fêtent Noël avec une sixième séance consécutive dans le vert",
+          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/les-marches-europeens-fetent-noel-avec-une-sixieme-seance-consecutive-dans-le-vert",
+          "d": "2026-12-24",
+          "r": "Les marchés européens terminent la veille de Noël sur une nouvelle progression, soutenus par l’apaisement des tensions commerciales entre Washington et Pékin et le recul des cours du pétrole. Le Stoxx 600 attei…",
           "c": [
-            "Économie",
-            "Monde"
+            "Réussir en Bourse",
+            "Points Marchés"
           ]
         },
         {
-          "t": "Automobile : Toyota ne prévoit pas d'entrer au capital de Nissan",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/automobile-toyota-ne-prevoit-pas-d-entrer-au-capital-de-nissan",
-          "d": "2026-12-23",
-          "r": "Le constructeur japonais dément envisager une prise de participation dans le capital de son concurrent, après des informations évoquant un possible rapprochement. Une coopération industrielle autour des motoris…",
+          "t": "Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes",
+          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/wall-street-tente-de-prolonger-son-rallye-de-noel-malgre-les-tensions-inflationnistes",
+          "d": "2026-12-24",
+          "r": "Les marchés américains abordent la dernière ligne droite de l’année sur une note positive. Le prolongement de la trêve commerciale entre les États-Unis et la Chine et le rebond des valeurs technologiques alimen…",
+          "c": [
+            "Réussir en Bourse",
+            "Points Marchés"
+          ]
+        },
+        {
+          "t": "OpenAI : la course à la rentabilité précipite l’échéance boursière",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/openai-la-course-a-la-rentabilite-precipite-l-echeance-boursiere",
+          "d": "2026-12-24",
+          "r": "Le créateur de ChatGPT prépare son introduction en Bourse pour 2027, alors que ses besoins de financement et les exigences de transparence financière s’intensifient. Entre investissements massifs, rentabilité e…",
           "c": [
             "Réussir en Bourse",
             "Actualité Société"
           ]
         },
         {
-          "t": "Épargne réglementée : le Livret A enregistre une décollecte record en 2026",
-          "l": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/epargne-reglementee-le-livret-a-enregistre-une-decollecte-record-en-2026",
-          "d": "2026-12-23",
-          "r": "Le Livret A enregistre une décollecte record depuis le début de l’année 2026. La diminution de sa rémunération et la concurrence d’autres produits d’épargne contribuent à expliquer ce désengagement. Cette évolu…",
+          "t": "Zone euro : la confiance des consommateurs progresse pour le deuxième mois consécutif",
+          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/zone-euro-la-confiance-des-consommateurs-progresse-pour-le-deuxieme-mois-consecutif",
+          "d": "2026-12-24",
+          "r": "Le moral des ménages s’est légèrement redressé en décembre, selon l’estimation préliminaire de la Commission européenne. Cette amélioration reste toutefois limitée, l’indicateur demeurant nettement inférieur à…",
+          "c": [
+            "Économie",
+            "Europe"
+          ]
+        },
+        {
+          "t": "Automobile : Tesla livre son premier Cybercab à un particulier",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/automobile-tesla-livre-son-premier-cybercab-a-un-particulier",
+          "d": "2026-12-24",
+          "r": "Le constructeur américain a remis son premier véhicule autonome à un client privé, quelques semaines après avoir ouvert les commandes à une sélection d’acheteurs. Cette première livraison marque une avancée com…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "Pétrole : légère stabilisation des cours à la veille de Noël",
+          "l": "https://www.lerevenu.com/actualite-economique/monde/petrole-legere-stabilisation-des-cours-a-la-veille-de-noel",
+          "d": "2026-12-24",
+          "r": "Les cours du brut se maintiennent au-dessus de 90 dollars le baril, après le recul des tensions diplomatiques entre Washington et Téhéran. Les attaques contre des pétroliers et les infrastructures énergétiques…",
+          "c": [
+            "Économie",
+            "Monde"
+          ]
+        },
+        {
+          "t": "Nexity engage son retrait du logement étudiant avec la vente de Studéa",
+          "l": "https://www.lerevenu.com/dossiers/immobilier/nexity-engage-son-retrait-du-logement-etudiant-avec-la-vente-de-studea",
+          "d": "2026-12-24",
+          "r": "Le promoteur immobilier est entré en négociations exclusives pour vendre l’intégralité de sa filiale spécialisée dans les résidences étudiantes. Cette opération, qui s’inscrit dans son plan de désendettement, p…",
+          "c": [
+            "Les dossiers",
+            "Immobilier"
+          ]
+        },
+        {
+          "t": "Michelin : de nouveaux débouchés sur le marché des infrastructures hydrauliques",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/michelin-de-nouveaux-debouches-sur-le-marche-des-infrastructures-hydrauliques",
+          "d": "2026-12-24",
+          "r": "Le fabricant français de pneumatiques a signé un accord pour racheter le spécialiste international de la réhabilitation des canalisations sans tranchée. Cette opération doit accélérer le développement de son ac…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "Maroc Telecom prend le contrôle de Dataprotect pour accélérer dans la cybersécurité",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/maroc-telecom-prend-le-controle-de-dataprotect-pour-accelerer-dans-la-cybersecurite",
+          "d": "2026-12-24",
+          "r": "L’opérateur marocain a conclu un accord en vue d’acquérir l’intégralité du spécialiste de la cybersécurité, avec une prise de participation initiale de 75 %. Cette opération doit renforcer ses activités dans le…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "EDF et Orano engagent plus de 10 milliards € pour sécuriser le nucléaire au-delà de 2040",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/edf-et-orano-engagent-plus-de-10-milliards-pour-securiser-le-nucleaire-au-dela-de-2040",
+          "d": "2026-12-24",
+          "r": "Les deux groupes français ont signé une série de contrats de long terme couvrant l’approvisionnement en uranium, son enrichissement et le traitement des combustibles usés. L’accord doit également préparer le re…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "États-Unis / Chine : la trêve commerciale prolongée de six mois",
+          "l": "https://www.lerevenu.com/actualite-economique/monde/etats-unis-chine-la-treve-commerciale-prolongee-de-six-mois",
+          "d": "2026-12-24",
+          "r": "Washington et Pékin ont convenu de maintenir leur accord commercial jusqu’au 10 juillet 2027, repoussant le risque d’une reprise immédiate des tensions tarifaires. Cette prolongation intervient toutefois dans u…",
+          "c": [
+            "Économie",
+            "Monde"
+          ]
+        },
+        {
+          "t": "EssilorLuxottica s’apprête à acquérir le Groupe Vision New Look en Amérique du Nord",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/essilorluxottica-s-apprete-a-acquerir-le-groupe-vision-new-look-en-amerique-du-nord",
+          "d": "2026-12-24",
+          "r": "Le géant franco-italien de l’optique a signé un accord en vue de racheter le distributeur canadien, qui exploite près de 500 magasins au Canada et aux États-Unis. Cette opération renforcerait sa présence dans l…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "OpenAI : Sam Altman hausse le ton sur les risques liés à l’intelligence artificielle",
+          "l": "https://www.lerevenu.com/actualite-economique/monde/openai-sam-altman-hausse-le-ton-sur-les-risques-lies-a-l-intelligence-artificielle",
+          "d": "2026-12-24",
+          "r": "Le patron d’OpenAI estime que les capacités de l’intelligence artificielle franchissent un seuil qui nécessite une intervention urgente des pouvoirs publics. Il propose la création d’une agence fédérale américa…",
+          "c": [
+            "Économie",
+            "Monde"
+          ]
+        },
+        {
+          "t": "Eiffage renforce son activité dans les infrastructures stratégiques en Europe",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/eiffage-renforce-son-activite-dans-les-infrastructures-strategiques-en-europe",
+          "d": "2026-12-24",
+          "r": "Le groupe français de BTP a remporté, au sein d’un consortium réunissant plusieurs entreprises européennes, un important marché auprès du ministère belge de la Défense. Le projet porte sur la construction de no…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "États-Unis : la pression judiciaire s'accentue sur Roblox",
+          "l": "https://www.lerevenu.com/actualite-economique/monde/etats-unis-la-pression-judiciaire-s-accentue-sur-roblox",
+          "d": "2026-12-24",
+          "r": "La plateforme américaine de jeux en ligne est dans le viseur du régulateur fédéral américain, qui l’accuse d’avoir trompé les parents sur l’efficacité de ses dispositifs de sécurité. Les autorités lui reprochen…",
+          "c": [
+            "Économie",
+            "Monde"
+          ]
+        },
+        {
+          "t": "Euronext Growth Paris accueille un nouvel acteur technologique international",
+          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/euronext-growth-paris-accueille-un-nouvel-acteur-technologique-international",
+          "d": "2026-12-24",
+          "r": "Le marché parisien accueille une nouvelle société étrangère déjà présente à Wall Street. Spécialisée dans les semi-conducteurs sécurisés et la cryptographie post-quantique, SEALSQ entend renforcer sa visibilité…",
+          "c": [
+            "Réussir en Bourse",
+            "Points Marchés"
+          ]
+        },
+        {
+          "t": "Bpifrance crée un laboratoire de recherche pour accélérer dans l’IA",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/bpifrance-cree-un-laboratoire-de-recherche-pour-accelerer-dans-l-ia",
+          "d": "2026-12-24",
+          "r": "La banque publique d’investissement française franchit une nouvelle étape dans sa stratégie autour de l’intelligence artificielle. Elle annonce la création d’un laboratoire de recherche destiné à transformer le…",
+          "c": [
+            "Réussir en Bourse",
+            "Actualité Société"
+          ]
+        },
+        {
+          "t": "Grande distribution : des produits Danone, Magnum et Kronenbourg menacés de disparaître des rayons",
+          "l": "https://www.lerevenu.com/actualite-economique/france/grande-distribution-des-produits-danone-magnum-et-kronenbourg-menaces-de-disparaitre-des-rayons",
+          "d": "2026-12-24",
+          "r": "Des produits de grandes marques, notamment Danone, Magnum, Mondelez et Kronenbourg, pourraient prochainement disparaître de certains rayons de supermarchés. Cette situation intervient dans un contexte de tensio…",
+          "c": [
+            "Économie",
+            "France"
+          ]
+        },
+        {
+          "t": "Livret A, PEL, assurance-vie : le calendrier des changements de janvier 2027",
+          "l": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-pel-assurance-vie-le-calendrier-des-changements-de-janvier-2027",
+          "d": "2026-12-24",
+          "r": "Le mois de janvier 2027 s’annonce déterminant pour les épargnants français. Entre la révision annoncée du taux du Livret A, la rémunération des nouveaux plans d’épargne logement et la publication des rendements…",
           "c": [
             "Diversifier vos placements",
             "Livrets et épargne logement"
           ]
         },
         {
-          "t": "Oracle : l'ambition d'un cloud presque sans employés",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/oracle-l-ambition-d-un-cloud-presque-sans-employes",
-          "d": "2026-12-23",
-          "r": "Alors que le groupe américain accélère ses investissements dans les infrastructures d’intelligence artificielle, une déclaration de son co-directeur général relance les inquiétudes sur l’avenir de l’emploi dans…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "TikTok : l’ultimatum de Berlin !",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/tiktok-l-ultimatum-de-berlin",
-          "d": "2026-12-23",
-          "r": "L’Allemagne accentue la pression sur le réseau social détenu par le chinois ByteDance. Berlin souhaite ouvrir des négociations pour confier le contrôle majoritaire de ses activités européennes à des investisseu…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Stellantis poursuit son rebond en Bourse malgré une dégradation",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/stellantis-poursuit-son-rebond-en-bourse-malgre-une-degradation",
-          "d": "2026-12-23",
-          "r": "Stellantis poursuit son rebond en Bourse malgré une dégradation qui vient rappeler les difficultés auxquelles le constructeur automobile reste confronté. Les investisseurs semblent privilégier les perspectives…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Wall Street sans élan après une série de publications économiques américaines",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/wall-street-sans-elan-apres-une-serie-de-publications-economiques-americaines",
-          "d": "2026-12-23",
-          "r": "Wall Street manque de dynamisme après la publication d’une série d’indicateurs économiques américains. Les investisseurs évaluent les perspectives de croissance, l’évolution de l’inflation et leurs conséquences…",
-          "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
-          ]
-        },
-        {
-          "t": "États-Unis : l’économie confirme sa bonne dynamique estivale",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/etats-unis-l-economie-confirme-sa-bonne-dynamique-estivale",
-          "d": "2026-12-23",
-          "r": "L’économie américaine a progressé à un rythme soutenu durant l’été 2026, selon la troisième estimation publiée mercredi. La vigueur de l’investissement et des dépenses des ménages a compensé certains signes de…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Portugal : une vague de cyberattaques inquiète les autorités",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/portugal-une-vague-de-cyberattaques-inquiete-les-autorites",
-          "d": "2026-12-23",
-          "r": "Face à la multiplication des attaques informatiques et à l'accélération des offensives facilitées par l'intelligence artificielle, Lisbonne renforce son dispositif de surveillance. Le gouvernement craint une ag…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Volkswagen : janvier sous tension sociale",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/volkswagen-janvier-sous-tension-sociale",
-          "d": "2026-12-23",
-          "r": "Le conflit social s’intensifie chez le constructeur automobile allemand. Le syndicat IG Metall a ouvert la voie à des grèves d’avertissement au début de 2027, faute d’avancées dans les négociations sur les sala…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Alstom décroche un contrat de 107 millions € au Brésil",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/alstom-decroche-un-contrat-de-107-millions-au-bresil",
-          "d": "2026-12-23",
-          "r": "Le constructeur ferroviaire français a signé un nouvel accord pour équiper le métro de Salvador, dans l’État de Bahia. Au-delà de cette commande, le contrat renforce son implantation industrielle sur un marché…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Crypto : Le Bitcoin reprend de la hauteur",
-          "l": "https://www.lerevenu.com/actualite-economique/monde/crypto-le-bitcoin-reprend-de-la-hauteur",
-          "d": "2026-12-23",
-          "r": "Après plusieurs séances difficiles, la première cryptomonnaie mondiale retrouve des couleurs. Des travaux publiés par la société d’intelligence artificielle Anthropic sur la sécurité des portefeuilles numérique…",
-          "c": [
-            "Économie",
-            "Monde"
-          ]
-        },
-        {
-          "t": "Vinci renforce son réseau autoroutier avec neuf concessions en Inde",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/vinci-renforce-son-reseau-autoroutier-avec-neuf-concessions-en-inde",
-          "d": "2026-12-23",
-          "r": "Le groupe français a finalisé le rachat de Safeway Concessions auprès de Macquarie Asset Management. Une opération de 1,5 milliard d’euros qui renforce son implantation sur le marché indien et lui apporte près…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Cyberattaques contre les banques : comment protéger votre argent",
-          "l": "https://www.lerevenu.com/vie-pratique/banque/cyberattaques-contre-les-banques-comment-proteger-votre-argent",
-          "d": "2026-12-23",
-          "r": "Un cyberbraquage de plus de 100 millions d’euros contre le Crédit Mutuel Arkéa, des Bourses sous surveillance, des données personnelles dans la nature : votre argent est-il encore en sécurité ? Oui, à condition…",
-          "c": [
-            "Vie pratique",
-            "Banque"
-          ]
-        },
-        {
-          "t": "SpaceX réussit une première historique avec Starship et ouvre la voie aux fusées réutilisables",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/spacex-reussit-une-premiere-historique-avec-starship-et-ouvre-la-voie-aux-fusees-reutilisables",
-          "d": "2026-12-23",
-          "r": "L'entreprise d'Elon Musk a franchi une étape majeure dans le développement de son programme spatial. Pour la première fois, les deux étages de sa mégafusée Starship ont été récupérés après une mission orbitale,…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
-          ]
-        },
-        {
-          "t": "Assurance-vie : pourquoi les rendements garantis s’envolent",
-          "l": "https://www.lerevenu.com/diversifier-placements/assurance-vie/assurance-vie-pourquoi-les-rendements-garantis-s-envolent",
-          "d": "2026-12-23",
-          "r": "L’assurance-vie retrouve son attractivité grâce à la remontée des rendements proposés sur les fonds en euros. Les assureurs multiplient les offres bonifiées pour attirer de nouveaux capitaux, dans un contexte d…",
+          "t": "Retraite complémentaire : attention aux arnaques usurpant l’identité de l’Agirc-Arrco",
+          "l": "https://www.lerevenu.com/diversifier-placements/epargne-retraite/retraite-complementaire-attention-aux-arnaques-usurpant-l-identite-de-l-agirc-arrco",
+          "d": "2026-12-24",
+          "r": "Les assurés et retraités de l’Agirc-Arrco sont invités à redoubler de vigilance face aux tentatives d’escroquerie usurpant l’identité du régime de retraite complémentaire. Les fraudeurs utilisent notamment des…",
           "c": [
             "Diversifier vos placements",
-            "Assurance vie"
+            "Épargne retraite"
           ]
         },
         {
-          "t": "Marchés européens : l’optimisme avant le verdict de la Fed",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/marches-europeens-l-optimisme-avant-le-verdict-de-la-fed",
-          "d": "2026-12-23",
-          "r": "Les marchés européens devraient poursuivre leur progression mercredi, dans un climat de fin d’année marqué par des échanges peu fournis. Les investisseurs attendent surtout la publication de l’indice des prix à…",
-          "c": [
-            "Réussir en Bourse",
-            "Points Marchés"
-          ]
-        },
-        {
-          "t": "Cryptomonnaies : attention à cette obligation fiscale qui peut coûter 1 500 euros",
-          "l": "https://www.lerevenu.com/actualite-economique/france/cryptomonnaies-attention-a-cette-obligation-fiscale-qui-peut-couter-1-500-euros",
-          "d": "2026-12-23",
-          "r": "Les détenteurs de cryptomonnaies doivent respecter plusieurs obligations déclaratives auprès de l’administration fiscale française. L’omission d’un compte d’actifs numériques ouvert à l’étranger peut notamment…",
+          "t": "Chèque énergie : trois dates essentielles à retenir pour 2026 et 2027",
+          "l": "https://www.lerevenu.com/actualite-economique/france/cheque-energie-trois-dates-essentielles-a-retenir-pour-2026-et-2027",
+          "d": "2026-12-24",
+          "r": "Les bénéficiaires du chèque énergie doivent retenir trois dates importantes : le 31 décembre 2026, le 4 janvier et le 14 janvier 2027. Ces échéances concernent les démarches administratives et le calendrier du…",
           "c": [
             "Économie",
             "France"
           ]
         },
         {
-          "t": "Impôts : qui pourra bénéficier de pénalités fiscales réduites dès janvier 2027 ?",
-          "l": "https://www.lerevenu.com/reduire-impots/impot-sur-le-revenu/impots-qui-pourra-beneficier-de-penalites-fiscales-reduites-des-janvier-2027",
-          "d": "2026-12-23",
-          "r": "À partir du 1er janvier 2027, certains contribuables pourraient bénéficier d’un allègement des pénalités fiscales. Cette évolution vise à faciliter la régularisation des erreurs déclaratives et à favoriser le r…",
+          "t": "Cyberattaques / Banques : Bruno Le Maire fait peur aux Français",
+          "l": "https://www.lerevenu.com/actualite-economique/france/cyberattaques-banques-bruno-le-maire-fait-peur-aux-francais",
+          "d": "2026-12-24",
+          "r": "L’ancien ministre de l’Économie estime que les cybercriminels pourraient bientôt s’attaquer directement aux comptes bancaires des particuliers. Il redoute des attaques facilitées par l’intelligence artificielle…",
+          "c": [
+            "Économie",
+            "France"
+          ]
+        },
+        {
+          "t": "Immobilier : PTZ élargi, taxe foncière, location… ce qui change en 2027 pour les propriétaires",
+          "l": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-ptz-elargi-taxe-fonciere-location-ce-qui-change-en-2027-pour-les-proprietaires",
+          "d": "2026-12-24",
+          "r": "L’année 2027 s’annonce riche en changements pour les propriétaires immobiliers et les futurs acquéreurs. Élargissement du prêt à taux zéro, évolution de la taxe foncière et nouvelles dispositions fiscales conce…",
+          "c": [
+            "Investir dans l'immobilier",
+            "Prix et tendances"
+          ]
+        },
+        {
+          "t": "SpaceX restreint l’utilisation de Starlink par les drones en Ukraine",
+          "l": "https://www.lerevenu.com/actualite-economique/monde/spacex-restreint-l-utilisation-de-starlink-par-les-drones-en-ukraine",
+          "d": "2026-12-24",
+          "r": "SpaceX affirme que les restrictions de vitesse affectant les drones en Ukraine sont liées à une utilisation non autorisée de son réseau satellitaire Starlink. Cette situation souligne la dépendance croissante d…",
+          "c": [
+            "Économie",
+            "Monde"
+          ]
+        },
+        {
+          "t": "Prélèvement fiscal : attention à ce débit bancaire prévu juste après Noël",
+          "l": "https://www.lerevenu.com/reduire-impots/impot-sur-le-revenu/prelevement-fiscal-attention-a-ce-debit-bancaire-prevu-juste-apres-noel",
+          "d": "2026-12-24",
+          "r": "Un prélèvement fiscal interviendra sur le compte bancaire de nombreux contribuables le 28 décembre 2026. Cette dernière échéance de l’année concerne notamment le solde de l’impôt sur le revenu et certaines taxe…",
           "c": [
             "Réduire vos impôts",
             "Impôt sur le revenu"
           ]
         },
         {
-          "t": "Thales : l’enquête pour corruption présumée classée sans suite par le PNF",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/thales-l-enquete-pour-corruption-presumee-classee-sans-suite-par-le-pnf",
-          "d": "2026-12-23",
-          "r": "Le groupe français de défense échappe à des poursuites dans une affaire portant sur un contrat d’armement conclu avec l’Indonésie en 2014. Le Parquet national financier estime que les investigations n’ont pas p…",
+          "t": "Imperial Brands soutient une offre de rachat de 38 milliards de dollars",
+          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/imperial-brands-soutient-une-offre-de-rachat-de-38-milliards-de-dollars",
+          "d": "2026-12-24",
+          "r": "Imperial Brands soutient le projet de rachat présenté conjointement par Altria et Japan Tobacco, pour un montant avoisinant 38 milliards de dollars. Cette opération pourrait profondément modifier le paysage mon…",
           "c": [
             "Réussir en Bourse",
             "Actualité Société"
           ]
         },
         {
-          "t": "Assurance : La Banque Postale lourdement sanctionnée par l’ACPR",
-          "l": "https://www.lerevenu.com/actualite-economique/france/assurance-la-banque-postale-lourdement-sanctionnee-par-l-acpr",
-          "d": "2026-12-23",
-          "r": "La Banque Postale fait l’objet d’une sanction de l’Autorité de contrôle prudentiel et de résolution (ACPR) concernant ses pratiques de distribution. Cette décision rappelle les obligations auxquelles sont soumi…",
-          "c": [
-            "Économie",
-            "France"
-          ]
-        },
-        {
-          "t": "Livret A et LEP : trois astuces pour connaître vos intérêts au 1er janvier 2027",
-          "l": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-et-lep-trois-astuces-pour-connaitre-vos-interets-au-1er-janvier-2027",
-          "d": "2026-12-23",
-          "r": "Les détenteurs d’un Livret A ou d’un Livret d’épargne populaire (LEP) s’apprêtent à recevoir leurs intérêts annuels. Plusieurs méthodes permettent d’anticiper le montant de cette rémunération avant le 1er janvi…",
-          "c": [
-            "Diversifier vos placements",
-            "Livrets et épargne logement"
-          ]
-        },
-        {
-          "t": "Bourse : l’Europe enchaîne une cinquième séance de hausse malgré les doutes sur l’IA",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/bourse-l-europe-enchaine-une-cinquieme-seance-de-hausse-malgre-les-doutes-sur-l-ia",
-          "d": "2026-12-23",
-          "r": "Les Bourses européennes enchaînent une cinquième séance consécutive de hausse malgré les inquiétudes concernant l’intelligence artificielle. Les interrogations sur la rentabilité des investissements technologiq…",
+          "t": "Bourses européennes : Paris et Londres ouvrent en hausse avant Noël",
+          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/bourses-europeennes-paris-et-londres-ouvrent-en-hausse-avant-noel",
+          "d": "2026-12-24",
+          "r": "Les Bourses de Paris et de Londres ouvrent en hausse ce jeudi 24 décembre 2026, à quelques heures des festivités de Noël. Les marchés européens profitent d’un regain d’optimisme, malgré les incertitudes économi…",
           "c": [
             "Réussir en Bourse",
             "Points Marchés"
           ]
         },
         {
-          "t": "Bourse : les marchés du Golfe reculent face aux incertitudes économiques",
-          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/bourse-les-marches-du-golfe-reculent-face-aux-incertitudes-economiques",
-          "d": "2026-12-23",
-          "r": "La plupart des Bourses du Golfe évoluent en baisse, dans un environnement économique et financier marqué par la prudence des investisseurs. Les perspectives de croissance mondiale, les fluctuations des cours du…",
+          "t": "Bourse : une hausse attendue en Europe pour la dernière séance avant Noël",
+          "l": "https://www.lerevenu.com/reussir-bourse/points-marches/bourse-une-hausse-attendue-en-europe-pour-la-derniere-seance-avant-noel",
+          "d": "2026-12-24",
+          "r": "Les Bourses européennes s’orientent vers une ouverture en hausse pour la dernière séance précédant Noël. Les investisseurs restent attentifs aux perspectives économiques mondiales, aux politiques monétaires et…",
           "c": [
             "Réussir en Bourse",
             "Points Marchés"
-          ]
-        },
-        {
-          "t": "Christine Lagarde obtient le feu vert de la BCE pour rejoindre le Forum économique mondial",
-          "l": "https://www.lerevenu.com/actualite-economique/actualite-europe/christine-lagarde-obtient-le-feu-vert-de-la-bce-pour-rejoindre-le-forum-economique-mondial",
-          "d": "2026-12-23",
-          "r": "La Banque centrale européenne donne son feu vert à Christine Lagarde pour prendre la présidence du Forum économique mondial après son départ prévu en février 2027. Elle pourra également participer à la prochain…",
-          "c": [
-            "Économie",
-            "Europe"
-          ]
-        },
-        {
-          "t": "Uber et Amazon obtiennent un répit réglementaire à New York",
-          "l": "https://www.lerevenu.com/reussir-bourse/actualite-societe/uber-et-amazon-obtiennent-un-repit-reglementaire-a-new-york",
-          "d": "2026-12-23",
-          "r": "Uber et Amazon obtiennent un répit réglementaire à New York, où les autorités cherchent à renforcer l’encadrement des plateformes numériques. Cette évolution représente un soulagement pour les deux géants améri…",
-          "c": [
-            "Réussir en Bourse",
-            "Actualité Société"
           ]
         }
       ]
@@ -2054,156 +1978,102 @@
       "nom_site": "L'Agefi",
       "articles": [
         {
-          "t": "Les courbes de taux devraient continuer à s’aplatir en 2027",
-          "l": "https://www.agefi.fr/news/economie-marches/les-courbes-de-taux-devraient-continuer-a-saplatir-en-2027",
-          "d": "2026-12-23",
-          "r": "Les marchés de taux ont encore connu une année de volatilité record en 2026, pour une piètre performance. Si les hausses de taux prévues sont confirmées, l’année à venir devrait être marquée par une poursuite de l’aplanissement de la courbe.",
+          "t": "Droits TV de la Ligue 1: le retour de beIN Sports et le défi de la renégociation avec CVC",
+          "l": "https://www.agefi.fr/private-equity/analyses/droits-tv-de-la-ligue-1-le-retour-de-bein-sports-et-le-defi-de-la-renegociation-avec-cvc",
+          "d": "2026-12-24",
+          "r": "L’attribution des droits télévisés de diffusion de la Ligue 1 à beIN Sports pour 1,5 milliard d’euros sur cinq ans ouvre une fenêtre de renégociation avec CVC Capital Partners. A l’heure où le fonds peut céder sa participation dans LFP Media, le football français aurait intérêt à revoir les conditions d’un accord qui confère à l’investisseur des droits financiers sans limitation de durée, estime dans une tribune Stéphane Villard, associé M&A, responsable du secteur technologie, média et télécommunications chez Deloitte France.",
+          "c": [
+            "Analyses"
+          ]
+        },
+        {
+          "t": "Les Etats-Unis et la Chine prolongent leur trêve commerciale de six mois",
+          "l": "https://www.agefi.fr/news/economie-marches/les-etats-unis-et-la-chine-prolongent-leur-treve-commerciale-de-six-mois",
+          "d": "2026-12-24",
+          "r": "Mercredi soir, les Etats-Unis et la Chine ont de nouveau prolongé de six mois, jusqu’au 10 juillet 2027, l’accord commercial conclu à Busan en octobre 2025 qui maintient un plafonnement des droits de douane réciproques.",
           "c": [
             "Economie & Marchés"
           ]
         },
         {
-          "t": "Le FMI presse la Pologne de muscler l'épargne retraite par capitalisation",
-          "l": "https://www.agefi.fr/investisseurs-institutionnels/actualites/le-fmi-presse-la-pologne-de-muscler-lepargne-retraite-par-capitalisation",
-          "d": "2026-12-23",
-          "r": "Le Fonds monétaire international appelle Varsovie à donner beaucoup plus de place à l'épargne retraite complémentaire, en s'appuyant sur la revue en cours de ses plans d'entreprise à adhésion automatique.",
+          "t": "Goldman Sachs acquiert des ETF thématiques de KraneShares",
+          "l": "https://www.agefi.fr/etf/goldman-sachs-acquiert-des-etf-thematiques-de-kraneshares",
+          "d": "2026-12-24",
+          "r": "Il s’agit de la troisième acquisition sur le segment des ETF pour Goldman Sachs en 2026.",
+          "c": [
+            "ETF"
+          ]
+        },
+        {
+          "t": "Après plusieurs tentatives de cession, TDF négocie la vente de son activité historique à Vauban",
+          "l": "https://www.agefi.fr/private-equity/actualites/apres-plusieurs-tentatives-de-cession-tdf-negocie-la-vente-de-son-activite-historique-a-vauban",
+          "d": "2026-12-24",
+          "r": "Le gestionnaire français d’infrastructures est entré en négociations exclusives pour reprendre notamment les activités de diffusion télévisuelle et radiophonique du groupe. Ses actionnaires, emmenés par le canadien Brookfield, cherchent depuis 2019 à céder tout ou partie de leurs participations.",
           "c": [
             "Actualités"
           ]
         },
         {
-          "t": "Les investisseurs redoutent le cygne noir cyber",
-          "l": "https://www.agefi.fr/news/economie-marches/les-investisseurs-redoutent-le-cygne-noir-cyber",
-          "d": "2026-12-23",
-          "r": "En quelques semaines, le risque cyber a pris plus d’importance que tous les autres risques du marché aux yeux des gérants. Même si un accident systémique est jugé extrême, il aurait des conséquences dont l'ampleur est difficile à évaluer.",
+          "t": "Selectirente conforte les moyens financiers de ses ambitions",
+          "l": "https://www.agefi.fr/cash-risk/actualites/selectirente-conforte-les-moyens-financiers-de-ses-ambitions",
+          "d": "2026-12-24",
+          "r": "La foncière a noué un crédit corporate de 120 millions d’euros auprès de la Société Générale, la BECM et Natixis.",
+          "c": [
+            "Actualités"
+          ]
+        },
+        {
+          "t": "L'intelligence artificielle s'invite dans les banques centrales",
+          "l": "https://www.agefi.fr/news/economie-marches/lintelligence-artificielle-sinvite-dans-les-banques-centrales",
+          "d": "2026-12-24",
+          "r": "Vice-doyen et professeur d'économie à l'IE University, Galo Nuño vient de concevoir Milton, un banquier central virtuel reposant sur l'intelligence artificielle.",
           "c": [
             "Economie & Marchés"
           ]
         },
         {
-          "t": "Le Japon prépare un budget en forte hausse pour 2027",
-          "l": "https://www.agefi.fr/news/economie-marches/le-japon-prepare-un-budget-en-forte-hausse-pour-2027",
-          "d": "2026-12-23",
-          "r": "Pour financer la relance économique, la Première ministre compte proposer un budget en hausse de 24%, tout en limitant les émissions de dette pour ne pas effrayer les marchés. Elle mise sur le bon niveau des recettes fiscales et sur le réemploi de fonds publics inutilisés.",
+          "t": "Cegid mène l'enquête après une cyberattaque",
+          "l": "https://www.agefi.fr/cash-risk/actualites/cegid-mene-lenquete-apres-une-cyberattaque",
+          "d": "2026-12-24",
+          "r": "L'attaque concerne deux de ses plateformes technologiques qui prennent en charge les services bancaires fournis par ses clients. Parmi eux, Qonto et Thémis Banque ont annoncé suspendre temporairement certains de leurs services.",
           "c": [
-            "Economie & Marchés"
+            "Actualités"
           ]
         },
         {
-          "t": "McKinsey veut freiner la facture IA de ses collaborateurs",
-          "l": "https://www.agefi.fr/news/entreprises/mckinsey-veut-freiner-sa-facture-ia",
-          "d": "2026-12-23",
-          "r": "Face à l’envolée des coûts liés à l'intelligence artificielle, le cabinet de conseil incite ses équipes à une utilisation plus raisonnée et efficace des outils.",
-          "c": [
-            "Entreprises"
-          ]
-        },
-        {
-          "t": "Altria et Japan Tobacco soumettent une dernière offre pour acquérir Imperial Brands",
-          "l": "https://www.agefi.fr/news/entreprises/altria-et-japan-tobacco-tentent-une-derniere-offre-pour-acquerir-imperial-brands",
-          "d": "2026-12-23",
-          "r": "Le consortium propose 40 livres par action Imperial Brands après avoir fortement réévalué l’offre.",
+          "t": "EssilorLuxottica va s'emparer du groupe canadien New Look Vision",
+          "l": "https://www.agefi.fr/news/entreprises/essilorluxottica-va-semparer-du-groupe-canadien-new-look-vision",
+          "d": "2026-12-24",
+          "r": "Le fabricant de verres et de lunettes a signé un accord pour acquérir New Look Vision, qui exploite près de 500 magasins en Amérique du Nord. Le montant de la transaction n'a pas été communiqué.",
           "c": [
             "Entreprises"
           ]
         },
         {
-          "t": "Bpifrance atteint sa cible de 250 millions d’euros pour son deuxième fonds à impact environnemental",
-          "l": "https://www.agefi.fr/investisseurs-institutionnels/appels-offres/bpifrance-atteint-sa-cible-de-250-millions-deuros-pour-son-deuxieme-fonds-a-impact-environnemental",
-          "d": "2026-12-23",
-          "r": "Les assureurs L’Auxiliaire et Covéa figurent parmi les nouveaux souscripteurs du véhicule de capital-investissement, dont la taille a quasiment doublé par rapport à la première génération. Cela lui aura pris toutefois près de six ans.",
+          "t": "Le FRR déverse 170 millions d'euros de sa hotte",
+          "l": "https://www.agefi.fr/investisseurs-institutionnels/appels-offres/le-frr-deverse-170-millions-deuros-de-sa-hotte",
+          "d": "2026-12-24",
+          "r": "Le Fonds de réserve pour les retraites (FRR) a annoncé quatre nouveaux investissements dans des fonds de non-coté, pour un montant total pouvant atteindre 170 millions d’euros.",
           "c": [
             "Appels d'offres"
           ]
         },
         {
-          "t": "Vanguard confie la direction de l’Asie-Pacifique à Renae Smith",
-          "l": "https://www.agefi.fr/asset-management/actualites/vanguard-confie-la-direction-de-lasie-pacifique-a-renae-smith",
-          "d": "2026-12-23",
-          "r": "La responsable de la clientèle des particuliers en Australie succède à Daniel Shrimski, qui rejoint le groupe de banque privée liechtensteinois LGT pour prendre la tête de ses activités de gestion de fortune dans le pays.",
+          "t": "La concurrence entre émetteurs obligataires sera plus rude encore en 2027",
+          "l": "https://www.agefi.fr/cash-risk/actualites/la-concurrence-entre-emetteurs-obligataires-sera-plus-rude-encore-en-2027",
+          "d": "2026-12-24",
+          "r": "Les volumes d’offre corporate, portés par les besoins de l’IA, pourraient atteindre des records des deux côtés de l’Atlantique, selon la recherche de Goldman Sachs.",
           "c": [
             "Actualités"
           ]
         },
         {
-          "t": "La Banque Postale est sanctionnée d’un blâme et de 6,5 millions d’euros d’amende",
-          "l": "https://www.agefi.fr/news/banque-assurance/la-banque-postale-est-sanctionnee-dun-blame-et-de-6-5-millions-deuros-damende",
-          "d": "2026-12-23",
-          "r": "La Commission des sanctions de l’Autorité de contrôle prudentiel et de résolution (ACPR) punit la banque pour de graves manquements constatés lors de la commercialisation de contrats d’assurance non vie et accessoires, principalement souscrits auprès de sa filiale CNP Assurances.",
-          "c": [
-            "Banque & Assurance"
-          ]
-        },
-        {
-          "t": "Le Livret A va finir l'année dans le rouge",
-          "l": "https://www.agefi.fr/patrimoine/epargne/le-livret-a-va-finir-lannee-dans-le-rouge",
-          "d": "2026-12-23",
-          "r": "La décollecte ralentit en novembre mais la tendance reste négative sur l'année 2026 avec plus de 10 milliards d'euros retirés. Elle pourrait s'inverser à partir du 1er février si le rendement redevient attractif.",
-          "c": [
-            "Epargne"
-          ]
-        },
-        {
-          "t": "Hermès tente de se remettre en selle pour 2027",
-          "l": "https://www.agefi.fr/news/entreprises/hermes-tente-de-se-remettre-en-selle-pour-2027",
-          "d": "2026-12-23",
-          "r": "En chute de 44% depuis janvier, l’action Hermès pâtit d’un marché dégradé, notamment en Chine. Les espoirs de reprise en 2027 restent limités, même si le luxe compte sur un renouveau créatif.",
-          "c": [
-            "Entreprises"
-          ]
-        },
-        {
-          "t": "Le marché pétrolier reste suspendu aux menaces américaines",
-          "l": "https://www.agefi.fr/news/economie-marches/le-marche-petrolier-reste-suspendu-aux-menaces-americaines",
-          "d": "2026-12-23",
-          "r": "Les cours du pétrole, ainsi que du gaz naturel en Europe, ont fluctué ces deux dernières séances dans la crainte d’une attaque à venir des Etats-Unis sur l’Iran. Ils ont nettement rebondi depuis leur point bas de mi-décembre.",
-          "c": [
-            "Economie & Marchés"
-          ]
-        },
-        {
-          "t": "Un ex-gérant d'Amundi prend les rênes de SMA Gestion",
-          "l": "https://www.agefi.fr/asset-management/actualites/un-ex-gerant-damundi-prend-les-renes-de-sma-gestion",
-          "d": "2026-12-23",
-          "r": "Le nouveau dirigeant de la filiale de gestion d'actifs du groupe SMABTP était auparavant gérant de portefeuille senior spécialisé sur les stratégies de crédit européennes chez Amundi.",
+          "t": "Fidelity International reconnaît avoir été victime d’une cyberattaque",
+          "l": "https://www.agefi.fr/asset-management/actualites/fidelity-international-reconnait-avoir-ete-victime-dune-cyberattaque",
+          "d": "2026-12-24",
+          "r": "Certaines informations personnelles de clients britanniques ont été dérobées.",
           "c": [
             "Actualités"
-          ]
-        },
-        {
-          "t": "Powerdot recharge ses batteries financières",
-          "l": "https://www.agefi.fr/cash-risk/actualites/powerdot-recharge-ses-batteries-financieres",
-          "d": "2026-12-23",
-          "r": "L’opérateur de bornes pour véhicules électriques lève jusqu’à plus de 450 millions d’euros auprès de 7 banques européennes.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "La France et le Royaume-Uni abandonnent les enquêtes pour corruption sur Thales",
-          "l": "https://www.agefi.fr/news/entreprises/la-france-et-le-royaume-uni-abandonnent-les-enquetes-pour-corruption-sur-thales",
-          "d": "2026-12-23",
-          "r": "Le Parquet national financier et le Serious Fraud Office britannique ont clos leur enquête conjointe visant Thales sur un contrat d'armement conclu avec l'Indonésie en 2014.",
-          "c": [
-            "Entreprises"
-          ]
-        },
-        {
-          "t": "Eurazeo anticipe une baisse de la valeur de son portefeuille au bilan",
-          "l": "https://www.agefi.fr/private-equity/actualites/eurazeo-anticipe-une-baisse-de-la-valeur-de-son-portefeuille-au-bilan-de-7-a-9-sur-lannee-2026",
-          "d": "2026-12-23",
-          "r": "Face à la hausse des taux et à la baisse des multiples dans certains segments du private equity, le gestionnaire ajuste la valeur de ses actifs tout en relevant à la marge ses prévisions de collecte 2026. Son action plonge en Bourse.",
-          "c": [
-            "Actualités"
-          ]
-        },
-        {
-          "t": "France ou Luxembourg : quelle place choisir en fonction de ses objectifs ?",
-          "l": "https://www.agefi.fr/asset-management/analyses/france-ou-luxembourg-quelle-place-choisir-en-fonction-de-ses-objectifs",
-          "d": "2026-12-23",
-          "r": "Deux avocats, Sylvain Clavé chez Dive à Paris et Virginie Leroy chez Leroy & Goldbach au Luxembourg, expliquent dans une tribune pour L'Agefi les avantages et inconvénients d'une installation de société de gestion à Paris ou à Luxembourg.",
-          "c": [
-            "Analyses"
           ]
         }
       ]
@@ -2271,180 +2141,183 @@
       "nom_site": "Courrier international",
       "articles": [
         {
-          "t": "Semaine du 24 au 30 décembre 2026",
-          "l": "https://www.courrierinternational.com/horoscope/semaine-du-24-au-30-decembre-2026_295386",
-          "d": "2026-12-23",
-          "r": "En cette fin d’année, libère-toi des conceptions poussiéreuses et des causes perdues"
-        },
-        {
-          "t": "Les cinq meilleurs jeux vidéo indépendants de l’année 2026",
-          "l": "https://www.courrierinternational.com/article/top-2026-les-cinq-meilleurs-jeux-video-independants-de-l-annee-2026_296454",
-          "d": "2026-12-23",
-          "r": "Cette année 2026 a été placée sous le signe des très grosses sorties vidéoludiques, “Grand Theft Auto VI” en tête. Mais comme toujours, la partie “indé” du secteur regorge de pépites créatives. “Courrier international” vous propose une sélection, de l’Inde à l’Espagne en passant par l’Australie… sans oublier une création tricolore.",
+          "t": "L’incroyable collection de lettres d’amour des archives de Coblence",
+          "l": "https://www.courrierinternational.com/long-format/reportage-l-incroyable-collection-de-lettres-d-amour-des-archives-de-coblence_245029_1",
+          "d": "2026-12-24",
+          "r": "Déclarations enflammées, billets érotiques et cœurs brisés… La chercheuse Eva Lia Wyss et son équipe ont récolté au fil des ans plus de 50 000 messages d’amants et d’amoureux. Leur travail met en lumière la complexité des relations humaines, raconte “Der Spiegel” dans un reportage empreint de poésie et de sentiments.",
           "c": [
-            "Top 2026"
+            "Reportage"
           ]
         },
         {
-          "t": "De Berlin à Amsterdam, des “séances de larmes” contre la masculinité toxique",
-          "l": "https://www.courrierinternational.com/article/societe-de-berlin-a-amsterdam-des-seances-de-larmes-contre-la-masculinite-toxique_244786_1",
-          "d": "2026-12-23",
-          "r": "Pour le quotidien allemand “Süddeutsche Zeitung”, le journaliste Jan Stremmel a assisté, à Berlin, à une réunion d’un genre particulier. Dans la capitale allemande, des “séances de larmes” hebdomadaires permettent en effet aux hommes d’exprimer librement leurs émotions, sans crainte des jugements.",
+          "t": "Les Pays-Bas plongés dans le brouillard, pour combien de temps encore ?",
+          "l": "https://www.courrierinternational.com/article/climat-les-pays-bas-plonges-dans-le-brouillard-pour-combien-de-temps-encore_294444",
+          "d": "2026-12-24",
+          "r": "Malgré un air plus propre qui a réduit de moitié les heures de brouillard depuis les années 1960, les Pays-Bas ont connu une année 2026 particulièrement grise. Le quotidien “De Volkskrant”, à Amsterdam, explique pourquoi le gris persiste cet hiver.",
           "c": [
-            "Société"
+            "Climat"
           ]
         },
         {
-          "t": "Les cinq meilleurs films avec Clint Eastwood (à revoir au coin du feu)",
-          "l": "https://www.courrierinternational.com/stories/cinema-les-cinq-meilleurs-films-avec-clint-eastwood-a-revoir-au-coin-du-feu_297703",
-          "d": "2026-12-23",
-          "r": "Si Clint Eastwood a été beaucoup de choses, il a surtout été prolifique. Or, parmi les 70 films (à peu près) dans lesquels il a tour à tour incarné l’antihéros vengeur, le revenant et l’entraîneur de boxe, et la quarantaine de longs-métrages qu’il a produits ou réalisés, la presse étrangère a tranché. Et dresse un top cinq des films à voir ou à revoir.",
+          "t": "Les Afro-Palestiniens, une communauté centenaire de la vieille ville de Jérusalem",
+          "l": "https://www.courrierinternational.com/article/reportage-les-afro-palestiniens-une-communaute-centenaire-de-la-vieille-ville-de-jerusalem_290916",
+          "d": "2026-12-24",
+          "r": "Dans la Ville sainte, une petite communauté de Palestiniens d’origine africaine est installée depuis le début du XXe siècle autour de la mosquée Al-Aqsa. Pour la plupart descendants de pèlerins musulmans venus du continent noir, ils font aujourd’hui partie du tissu local mais subissent encore des discriminations, raconte Nesrine Malik, chroniqueuse d’origine soudanaise, au quotidien britannique “The Guardian”.",
           "c": [
-            "Cinéma"
+            "Reportage"
           ]
         },
         {
-          "t": "La Corée du sud poursuit sa décentralisation à marche forcée",
-          "l": "https://www.courrierinternational.com/article/politique-la-coree-du-sud-poursuit-sa-decentralisation-a-marche-forcee_297708",
-          "d": "2026-12-23",
-          "r": "Ce mercredi 23 décembre, l’État sud-coréen a confirmé le transfert d’environ la moitié de ses institutions publiques de la région de Séoul, dont 8 % dans la ville de Sejong. Concernée, la Banque centrale s’oppose à cette relocalisation qui menacerait, entre autres, son indépendance.",
+          "t": "En Corée du Sud, une fronde étudiante pour sauver l’indépendance de la justice",
+          "l": "https://www.courrierinternational.com/article/manifestations-en-coree-du-sud-une-fronde-etudiante-pour-sauver-l-independance-de-la-justice_297861",
+          "d": "2026-12-24",
+          "r": "Des milliers d’étudiants sud-coréens ont défilé mercredi 23 décembre, à Séoul, pour protester contre la destitution du président de la Cour suprême votée par l’Assemblée nationale. Ils dénoncent une tentative de prise de contrôle du pouvoir judiciaire par la majorité démocrate qui porte atteinte à l’équilibre constitutionnel.",
+          "c": [
+            "Manifestations"
+          ]
+        },
+        {
+          "t": "Les cryptoactifs du clan Trump, la vache à lait qui risque de s’épuiser",
+          "l": "https://www.courrierinternational.com/article/etats-unis-les-cryptoactifs-du-clan-trump-la-vache-a-lait-qui-risque-de-s-epuiser_297769",
+          "d": "2026-12-24",
+          "r": "Une nouvelle enquête montre comment la société de cryptoactifs fondée par Donald Trump a permis des transferts financiers suspects au profit du président et de ses fils. Aujourd’hui, ces cryptoactifs familiaux s’effondrent, tandis qu’un gros investisseur émirati se désengage, craignant un retour de bâton.",
+          "c": [
+            "États-Unis"
+          ]
+        },
+        {
+          "t": "Au Pakistan, un attentat suicide visant des funérailles fait au moins 27 morts",
+          "l": "https://www.courrierinternational.com/article/terrorisme-au-pakistan-un-attentat-suicide-visant-des-funerailles-fait-au-moins-27-morts_297796",
+          "d": "2026-12-24",
+          "r": "Un cortège funéraire a été pris pour cible, jeudi 24 décembre, dans un village non loin de la frontière avec l’Afghanistan. La veille, l’armée pakistanaise avait bombardé sur le sol afghan ce qu’elle présente comme étant des camps terroristes abritant des talibans. Depuis des mois, les tensions entre les deux pays ne retombent pas.",
+          "c": [
+            "Terrorisme"
+          ]
+        },
+        {
+          "t": "Russie : le cauchemar de Doudinka, “sans chauffage, sans électricité et sans eau”",
+          "l": "https://www.courrierinternational.com/article/siberie-russie-le-cauchemar-de-doudinka-sans-chauffage-sans-electricite-et-sans-eau_297766",
+          "d": "2026-12-24",
+          "r": "Dans le Grand Nord russe, une tempête a provoqué une panne de courant à Doudinka, au bord du Ienisseï. Un incident qui a privé de tout plus de 19 000 personnes, à une période de l’année où les températures sont extrêmes. Le 24 décembre, au troisième jour, la situation sur place, rapportée par la presse russe, est encore très critique. Une enquête a été ouverte.",
+          "c": [
+            "Sibérie"
+          ]
+        },
+        {
+          "t": "Dans l’est de la Libye, Saddam Haftar va succéder à son père, Khalifa",
+          "l": "https://www.courrierinternational.com/article/politique-dans-l-est-de-la-libye-saddam-haftar-va-succeder-a-son-pere-khalifa_297828",
+          "d": "2026-12-24",
+          "r": "Ce qui était une rumeur pour certains et un secret de polichinelle pour d’autres est désormais officiel : Saddam Haftar succédera bien à son père, le maréchal Khalifa Haftar, à la tête du commandement général de l’Armée nationale libyenne. Le processus de nomination reste opaque, mais le nouvel homme fort de l’Est libyen pourrait prêter serment lundi 28 décembre devant la Chambre des représentants.",
           "c": [
             "Politique"
           ]
         },
         {
-          "t": "À Rio de Janeiro, les contrôles à l’entrée des plages font polémique",
-          "l": "https://www.courrierinternational.com/article/bresil-a-rio-de-janeiro-les-controles-a-l-entree-des-plages-font-polemique_297709",
-          "d": "2026-12-23",
-          "r": "Avec l’arrivée de l’été, quelque 2 000 agents municipaux sont mobilisés chaque week-end sur le front de mer de Rio de Janeiro, où ils filtrent l’accès aux plages et procèdent à des fouilles. Si les autorités présentent l’opération comme un moyen de prévenir les vols, ses détracteurs craignent des contrôles discriminatoires visant les habitants des quartiers populaires.",
+          "t": "Chine : à Shanghai, une réforme des VTC fait enrager les habitants",
+          "l": "https://www.courrierinternational.com/article/transports-chine-a-shanghai-une-reforme-des-vtc-fait-enrager-les-habitants_297795",
+          "d": "2026-12-24",
+          "r": "Depuis la mise en application, le 20 décembre, d’une réglementation visant à uniformiser le marché des VTC et des taxis à Shanghai, les habitants se plaignent de temps d’attente à rallonge. La réforme a également rayé des listes officielles des milliers de conducteurs, qui se retrouvent désormais sans moyen de subsistance.",
           "c": [
-            "Brésil"
+            "Transports"
           ]
         },
         {
-          "t": "La Russie renforce sa présence à Mochtchny, île stratégique du golfe de Finlande",
-          "l": "https://www.courrierinternational.com/article/geopolitique-la-russie-renforce-sa-presence-a-mochtchny-ile-strategique-du-golfe-de-finlande_297698",
-          "d": "2026-12-23",
-          "r": "Dans un contexte de tension aiguë entre Moscou et les pays membres de l’Otan, la Russie est en train de remilitariser une île du golfe de Finlande, informent les médias régionaux. Elle y déploie d’“importances infrastructures”.",
+          "t": "Le Japon célèbre Noël à sa manière, entre romantisme et poulet frit",
+          "l": "https://www.courrierinternational.com/article/societe-le-japon-celebre-noel-a-sa-maniere-entre-romantisme-et-poulet-frit_297773",
+          "d": "2026-12-24",
+          "r": "Comment le Japon, pays non chrétien, fête-t-il Noël ? Faute de s’appuyer sur une réelle tradition, le pays s’est inventé une manière particulière de le célébrer. Tour d’horizon des habitudes dans l’archipel, du poulet du KFC à la révolte des célibataires.",
           "c": [
-            "Géopolitique"
+            "Société"
           ]
         },
         {
-          "t": "Les dates de l’élection présidentielle 2027 avancées d’une semaine",
-          "l": "https://www.courrierinternational.com/article/vu-de-l-etranger-les-dates-de-l-election-presidentielle-2027-avancees-d-une-semaine_297710",
-          "d": "2026-12-23",
-          "r": "L’Élysée a annoncé mercredi 23 décembre que le premier tour de la présidentielle aura lieu le 11 avril 2027, et le second, le 25. En cause, des réserves autour des défilés du 1er mai, qui devaient initialement avoir lieu la veille du second tour.",
-          "c": [
-            "Vu de l’étranger"
-          ]
-        },
-        {
-          "t": "Au Yémen, la ville de Taëz assiégée par les houthistes continue de résister",
-          "l": "https://www.courrierinternational.com/article/analyse-au-yemen-la-ville-de-taez-assiegee-par-les-houthistes-continue-de-resister_296445",
-          "d": "2026-12-23",
-          "r": "Si les houthistes ont réussi à isoler cette ville stratégique et continuent de l’étouffer, ils n’ont pas encore percé ses défenses, écrit ce spécialiste du Yémen dans la revue “Al-Majalla”. Mais la résilience a des limites, prévient-il. Le siège et ses effets dévastateurs sur la population risquent de mener à une capitulation, à moins d’un sursaut militaire qui le briserait.",
-          "c": [
-            "Analyse"
-          ]
-        },
-        {
-          "t": "Au Sahel, l’UE tente de “reprendre pied”, sans la France",
-          "l": "https://www.courrierinternational.com/article/geopolitique-au-sahel-l-ue-tente-de-reprendre-pied-sans-la-france_297705",
-          "d": "2026-12-23",
-          "r": "Partenariats sécuritaires et de défense avec la Mauritanie et le Tchad, appels à renforcer les actions dans l’AES… L’Union européenne avance ses pions au Sahel. Toujours à couteaux tirés avec les pays du Sahel central, la France active de son côté son partenariat bilatéral avec le Tchad.",
-          "c": [
-            "Géopolitique"
-          ]
-        },
-        {
-          "t": "À Jérusalem, des étudiants israéliens se rasent le crâne en soutien à un camarade palestinien",
-          "l": "https://www.courrierinternational.com/video/video-a-jerusalem-des-etudiants-israeliens-se-rasent-le-crane-en-soutien-a-un-camarade-palestinien_297704",
-          "d": "2026-12-23",
-          "r": "En novembre dernier, l’étudiant palestinien Mahdi Tunsi était arrêté et incarcéré sans inculpation. Ses camarades de l’Université hébraïque de Jérusalem se sont rasé la tête en signe de soutien, lundi 21 décembre. Ils exigent sa libération.",
+          "t": "Des archéologues exhument une mosaïque exceptionnelle en Grèce",
+          "l": "https://www.courrierinternational.com/video/video-des-archeologues-exhument-une-mosaique-exceptionnelle-en-grece_297774",
+          "d": "2026-12-24",
+          "r": "Dans une ancienne cité macédonienne, des archéologues grecs ont découvert “la plus grande et l’une des plus belles” mosaïques de la période classique, réalisée au IVᵉ siècle avant J.-C.",
           "c": [
             "Vidéo"
           ]
         },
         {
-          "t": "En Chine, une année record pour la livraison de colis : “Un nouveau cap a été franchi”",
-          "l": "https://www.courrierinternational.com/article/le-chiffre-du-jour-en-chine-une-annee-record-pour-la-livraison-de-colis-un-nouveau-cap-a-ete-franchi_297706",
-          "d": "2026-12-23",
-          "r": "Mercredi 23 décembre, les médias chinois se réjouissent du nombre record de colis acheminés en 2026 en livraison express. L’occasion de vanter l’efficacité du service et sa rapidité, et de comparer ces chiffres avec ceux d’autres puissances économiques.",
+          "t": "À Sydney, la fin des tapageurs “Noëls des backpackers” ?",
+          "l": "https://www.courrierinternational.com/article/australie-a-sydney-la-fin-des-tapageurs-noels-des-backpackers_297768",
+          "d": "2026-12-24",
+          "r": "Les municipalités situées à l’est de Sydney ont décidé de sévir contre les grands rassemblements de Noël improvisés par des milliers d’étrangers sur les plages les plus fréquentées de la ville.",
           "c": [
-            "Le chiffre du jour"
+            "Australie"
           ]
         },
         {
-          "t": "Arabie saoudite : mais où est passé Mohammed ben Salmane ?",
-          "l": "https://www.courrierinternational.com/article/politique-arabie-saoudite-mais-ou-est-passe-mohammed-ben-salmane_297699",
-          "d": "2026-12-23",
-          "r": "Le prince héritier saoudien n’a guère été vu en public depuis octobre, note la presse internationale. Il a annulé sa participation au récent G20 et aurait pris des mesures de protection renforcées pour assurer sa sécurité. De quoi alimenter des interrogations sur ce qui se déroule derrière les épais murs du palais royal.",
+          "t": "Sur Yandex Maps, le Google Maps russe, des forêts ajoutées pour camoufler des sites militaires",
+          "l": "https://www.courrierinternational.com/article/cartes-sur-yandex-maps-le-google-maps-russe-des-forets-ajoutees-pour-camoufler-des-sites-militaires_297770",
+          "d": "2026-12-24",
+          "r": "Sur le service de cartographie Yandex Maps, équivalent russe de Google Maps, utilisé par environ 90 millions de personnes, plus de 230 installations militaires ont été recouvertes par de fausses images satellite, dévoile “The New York Times”. La découverte de ce camouflage numérique a permis aux journalistes d’identifier des sites jusqu’ici inconnus.",
+          "c": [
+            "Cartes"
+          ]
+        },
+        {
+          "t": "Marie et Joseph réussiraient-ils à atteindre Bethléem aujourd’hui ?",
+          "l": "https://www.courrierinternational.com/article/cisjordanie-marie-et-joseph-reussiraient-ils-a-atteindre-bethleem-aujourd-hui_297772",
+          "d": "2026-12-24",
+          "r": "Le média panarabe “Al-Jazeera”, favorable à la cause palestinienne, a publié jeudi 24 décembre une carte montrant les obstacles à la circulation auxquels seraient confrontés Marie et Joseph s’ils empruntaient aujourd’hui le chemin de Bethléem depuis Nazareth, majoritairement à travers la Cisjordanie occupée.",
+          "c": [
+            "Cisjordanie"
+          ]
+        },
+        {
+          "t": "Le sort des chiens errants, rare cause d’unité nationale en Géorgie",
+          "l": "https://www.courrierinternational.com/article/animaux-le-sort-des-chiens-errants-rare-cause-d-unite-nationale-en-georgie_297765",
+          "d": "2026-12-24",
+          "r": "Une réforme facilitant l’euthanasie des animaux errants suscite une vague d’indignation en Géorgie. Dans ce pays secoué depuis deux ans par des manifestations antigouvernementales, la cause animale rassemble cette fois opposants et partisans du pouvoir.",
+          "c": [
+            "Animaux"
+          ]
+        },
+        {
+          "t": "Liban : après avoir paralysé Beyrouth, le Hezbollah annonce une trêve de Noël",
+          "l": "https://www.courrierinternational.com/article/politique-liban-apres-avoir-paralyse-beyrouth-le-hezbollah-annonce-une-treve-de-noel_297771",
+          "d": "2026-12-24",
+          "r": "Depuis le début du mois, la milice chiite pro-iranienne mobilise ses partisans afin de dénoncer le programme de désarmement qui la vise. Après avoir paralysé la capitale mercredi 23 décembre, en bloquant notamment les axes menant à l’aéroport, elle a annoncé une trêve de deux jours.",
           "c": [
             "Politique"
           ]
         },
         {
-          "t": "En politique comme au cinéma, Clint Eastwood ne suivait que sa propre ligne",
-          "l": "https://www.courrierinternational.com/article/disparition-en-politique-comme-au-cinema-clint-eastwood-ne-suivait-que-sa-propre-ligne_297696",
-          "d": "2026-12-23",
-          "r": "Acteur et réalisateur, Clint Eastwood s’est aussi intéressé à la politique. Il fut maire, soutien des républicains, proche des démocrates… Un curieux mélange que la presse américaine tente d’analyser, au lendemain de son décès.",
+          "t": "SpaceX reconnaît avoir ralenti les terminaux Starlink de l’armée ukrainienne",
+          "l": "https://www.courrierinternational.com/article/guerre-spacex-reconnait-avoir-ralenti-les-terminaux-starlink-de-l-armee-ukrainienne_297763",
+          "d": "2026-12-24",
+          "r": "Pour la première fois, SpaceX a reconnu être à l’origine du ralentissement de certains des terminaux que possède l’armée ukrainienne. L’entreprise d’Elon Musk estime que le service Starshield qu’elle fournit à Kiev ne s’applique pas à l’utilisation militaire de drones.",
           "c": [
-            "Disparition"
+            "Guerre"
           ]
         },
         {
-          "t": "J’ai rencontré Clint Eastwood, il avait la sagesse d’une vie bien remplie",
-          "l": "https://www.courrierinternational.com/article/hommage-j-ai-rencontre-clint-eastwood-il-avait-la-sagesse-d-une-vie-bien-remplie_297598",
-          "d": "2026-12-23",
-          "r": "L’acteur et réalisateur américain Clint Eastwood est mort le 22 décembre 2026 à l’âge de 96 ans. Ce journaliste du “Los Angeles Times”, qui l’a plusieurs fois interrogé, raconte les méthodes, le caractère et quelques anecdotes qui ont construit cette légende du cinéma.",
+          "t": "La cyberattaque contre la CCIJP expose certains journalistes à un grave danger",
+          "l": "https://www.courrierinternational.com/article/vu-de-l-etranger-la-cyberattaque-contre-la-ccijp-expose-certains-journalistes-a-un-grave-danger_297764",
+          "d": "2026-12-24",
+          "r": "Les données personnelles de dizaines de milliers d’actuels et anciens professionnels de l’information ont été volées et diffusées, à la suite d’une cyberattaque visant la Commission de la carte d’identité des journalistes professionnels (CCIJP). Un jeune homme de 19 ans a été arrêté dans cette affaire qui fait réagir la presse internationale.",
           "c": [
-            "Hommage"
+            "Vu de l’étranger"
           ]
         },
         {
-          "t": "La Russie envisage d’élever le tarif d’accès à l’Internet étranger",
-          "l": "https://www.courrierinternational.com/article/societe-la-russie-envisage-d-elever-le-tarif-d-acces-a-l-internet-etranger_297284",
-          "d": "2026-12-23",
-          "r": "Les autorités russes prévoient d’établir des restrictions à l’accès aux ressources en ligne internationales, une démarche justifiée par une augmentation globale du trafic. La presse russe s’interroge sur les modalités d’application d’une telle mesure qui s’inscrit dans la continuité des lois adoptées ces dernières années par le pouvoir pour assurer sa mainmise sur Internet.",
+          "t": "Catherine Pollard devient la première femme secrétaire générale de l’ONU (par intérim)",
+          "l": "https://www.courrierinternational.com/une/une-du-jour-catherine-pollard-devient-la-premiere-femme-secretaire-generale-de-l-onu-par-interim_297762",
+          "d": "2026-12-24",
+          "r": "Ayant échoué à désigner un successeur à António Guterres, le Conseil de sécurité des Nations unies vient de nommer une secrétaire générale par intérim. La Guyanienne Catherine Pollard devient ainsi la première femme à occuper cette fonction depuis la création de l’ONU. “Guyana Times” la met à l’honneur sur sa une ce jeudi 24 décembre.",
           "c": [
-            "Société"
+            "Une du jour"
           ]
         },
         {
-          "t": "Sheikh Hasina, menacée de pendaison au Bangladesh, va-t-elle vraiment oser rentrer ?",
-          "l": "https://www.courrierinternational.com/article/politique-sheikh-hasina-menacee-de-pendaison-au-bangladesh-va-t-elle-vraiment-oser-rentrer_297597",
-          "d": "2026-12-23",
-          "r": "En 2024, un soulèvement étudiant avait chassé du pouvoir l’ancienne Première ministre, qui s’était exilée en Inde. Condamnée à mort par la suite, elle fait miroiter depuis plusieurs semaines son possible retour au Bangladesh. Des annonces qui ont déclenché des violences dans le pays et aggravent les tensions avec New Delhi.",
+          "t": "À Kiev, les coupures d’électricité génèrent aussi des conflits de voisinage",
+          "l": "https://www.courrierinternational.com/article/energie-a-kiev-les-coupures-d-electricite-generent-aussi-des-conflits-de-voisinage_295415",
+          "d": "2026-12-24",
+          "r": "Les Ukrainiens vivent un autre hiver difficile, la Russie visant les centres de production et de distribution d’électricité. Le quotidien polonais “Gazeta Wyborcza” raconte comment la débrouille des habitants, équipés en batteries de secours, en onduleurs et autres systèmes d’alimentation autonomes, génère des tensions dans le système et entre voisins.",
           "c": [
-            "Politique"
-          ]
-        },
-        {
-          "t": "En Chine, un livre de Marx retrouvé dans les ruines du séisme du Gansu suscite la polémique",
-          "l": "https://www.courrierinternational.com/article/societe-en-chine-un-livre-de-marx-retrouve-dans-les-ruines-du-seisme-du-gansu-suscite-la-polemique_297697",
-          "d": "2026-12-23",
-          "r": "Après un tremblement de terre survenu dans la province du Gansu, un média officiel chinois a diffusé une vidéo montrant des secouristes découvrant un ouvrage de Marx et Engels dans les ruines. Une séquence vivement critiquée par les internautes chinois, alors que les victimes du séisme se retrouvent livrées à elles-mêmes.",
-          "c": [
-            "Société"
-          ]
-        },
-        {
-          "t": "En Serbie, les étudiants désignent Dejan Soskic comme nouveau Premier ministre",
-          "l": "https://www.courrierinternational.com/article/politique-en-serbie-les-etudiants-designent-dejan-soskic-comme-nouveau-premier-ministre_297663",
-          "d": "2026-12-23",
-          "r": "Après un long processus riche en rebondissements, la Liste étudiante a désigné, dans la nuit du mercredi 23 décembre, Dejan Soskic comme candidat au poste de Premier ministre. Après consultation avec le président et sauf retournement de situation majeur, l’ancien gouverneur de la Banque ​centrale devrait devenir le nouveau chef du gouvernement.",
-          "c": [
-            "Politique"
-          ]
-        },
-        {
-          "t": "Petit guide de survie aux fêtes de fin d’année à l’usage des introvertis",
-          "l": "https://www.courrierinternational.com/article/psychologie-petit-guide-de-survie-aux-fetes-de-fin-d-annee-a-l-usage-des-introvertis_297273",
-          "d": "2026-12-23",
-          "r": "Vous avez accepté les invitations de fin d’année un peu à contrecœur ? Pas de panique, “The Reader’s Digest” a concocté un guide de conseils pratiques pour se frayer un chemin à travers l’embouteillage des mondanités de la fin d’année. De quoi survivre voire, sait-on jamais, passer un bon moment.",
-          "c": [
-            "Psychologie"
+            "Reportage"
           ]
         }
       ]
@@ -2453,127 +2326,91 @@
       "nom_site": "Challenges",
       "articles": [
         {
-          "t": "+ 143 % en quatre ans pour le prix du gaz : jusqu’où ira la flambée de l’énergie qui étrangle le budget des Français ?",
-          "l": "https://www.challenges.fr/entreprise/energie/143-en-quatre-ans-pour-le-prix-du-gaz-jusquou-ira-la-flambee-de-lenergie-qui-etrangle-le-budget-des-francais_647783",
-          "d": "2026-12-23",
-          "r": "Les prix de l’énergie connaissent une inflation beaucoup plus importante que les autres postes de dépenses des ménages français, creusant au passage les inégalités.",
-          "c": [
-            "Energie"
-          ]
-        },
-        {
-          "t": "« Je préfère finir en rampant qu’abandonner » : comment Yannick Bolloré, PDG de Havas, évacue la pression grâce à la course à pied",
-          "l": "https://www.challenges.fr/entreprise/je-prefere-finir-en-rampant-quabandonner-comment-yannick-bollore-pdg-de-havas-evacue-la-pression-grace-a-la-course-a-pied_647695",
-          "d": "2026-12-23",
-          "r": "Notre série « Les exutoires des patrons » explore les passions qui permettent aux dirigeants de décrocher. Pour Yannick Bolloré, président-directeur général de Havas et marathonien, la course à pied est devenue indispensable à son équilibre.",
-          "c": [
-            "Entreprise"
-          ]
-        },
-        {
-          "t": "« Ajouter une semaine ne changera pas grand-chose » : pourquoi la prolongation des soldes est loin de séduire les commerçants",
-          "l": "https://www.challenges.fr/entreprise/commerce-et-distribution/ajouter-une-semaine-ne-changera-pas-grand-chose-pourquoi-la-prolongation-des-soldes-est-loin-de-seduire-les-commercants_647778",
-          "d": "2026-12-23",
-          "r": "Annoncée lundi par Sébastien Lecornu, la prolongation de la période des soldes d’hiver ne fait pas l’unanimité au sein des magasins. Si elle doit venir en aide à ceux qui avaient traversé un automne compliqué, notamment à cause des manifestations d’octobre et de novembre, nombreux sont ceux qui craignent un effet négligeable, voire contre-productif.",
-          "c": [
-            "Commerce et Distribution"
-          ]
-        },
-        {
-          "t": "« C’est une menace réelle et cela devrait nous inquiéter davantage » : comment des puces Nvidia se sont retrouvées dans des drones iraniens",
-          "l": "https://www.challenges.fr/entreprise/tech-numerique/cest-une-menace-reelle-et-cela-devrait-nous-inquieter-davantage-comment-des-puces-nvidia-se-sont-retrouvees-dans-des-drones-iraniens_647777",
-          "d": "2026-12-23",
-          "r": "Des puces Nvidia ont été trouvées cette année dans des drones iraniens utilisés pour attaquer les forces américaines au Moyen-Orient, alors que les inquiétudes concernant la contrebande de puces s’intensifient.",
+          "t": "En cas de problème, Elon Musk appelle directement Jensen Huang : dans les coulisses de la relation tumultueuse entre les patrons de SpaceX et Nvidia",
+          "l": "https://www.challenges.fr/entreprise/tech-numerique/en-cas-de-probleme-elon-musk-appelle-directement-jensen-huang-dans-les-coulisses-de-la-relation-tumultueuse-entre-les-patrons-de-spacex-et-nvidia_647785",
+          "d": "2026-12-24",
+          "r": "Les deux titans de la technologie ont noué une amitié mutuellement bénéfique, mais des tensions ont fait surface en privé. Plongée dans les coulisses de la relation publique entre Elon Musk et Jensen Huang qui remonte à 2012.",
           "c": [
             "Tech - Numérique"
           ]
         },
         {
-          "t": "C’est une « déflagration », la France a perdu son étape de Coupe du monde de fleuret : pourquoi le CIO ne doit plus faire le jeu de Vladimir Poutine",
-          "l": "https://www.challenges.fr/entreprise/sports/cest-une-deflagration-la-france-a-perdu-son-etape-de-coupe-du-monde-de-fleuret-pourquoi-le-cio-ne-doit-plus-faire-le-jeu-de-vladimir-poutine_647775",
-          "d": "2026-12-23",
-          "r": "La France s’est vue privée, mardi, de son étape de Coupe du monde de fleuret par la Fédération internationale d’escrime (FIE) car elle refuse d’accueillir les athlètes russes et biélorusses sous leurs couleurs nationales. La grande réhabilitation sportive du pays agresseur de l’Ukraine est en marche, avec la complicité du CIO et de sa présidente, la Zimbabwéenne Kirsty Coventry, ex-nageuse favorite du sinistre président Robert Mugabe. Ou quand la prétendue « neutralité sportive » arrange surtout les dictateurs.",
-          "c": [
-            "Sports"
-          ]
-        },
-        {
-          "t": "\"En restant en bio, nous aurions dû fermer l’exploitation deux ans après\" : cet agriculteur raconte son passage du bio au conventionnel",
-          "l": "https://www.challenges.fr/economie/en-restant-en-bio-nous-aurions-du-fermer-lexploitation-deux-ans-apres-cet-agriculteur-raconte-son-passage-du-bio-au-conventionnel_647781",
-          "d": "2026-12-23",
-          "r": "En 2024, après plusieurs années sous le label « Agriculture biologique », Hugo et ses parents décident de déconvertir leur exploitation pour revenir à un système dit conventionnel. Pour comprendre ce choix, Challenges s’est rendu près de Morannes, dans le Maine-et-Loire, et a rencontré l’agriculteur.",
-          "c": [
-            "Économie"
-          ]
-        },
-        {
-          "t": "« Dans tous ces domaines, le sous-financement est énorme » : en Russie, l’effort de guerre pèse de plus en plus lourd sur la population",
-          "l": "https://www.challenges.fr/monde/dans-tous-ces-domaines-le-sous-financement-est-enorme-en-russie-leffort-de-guerre-pese-de-plus-en-plus-lourd-sur-la-population_647684",
-          "d": "2026-12-23",
-          "r": "Impôts en hausse, baisse des aides publiques, pénuries diverses… La population civile est toujours plus affectée par la guerre avec l’Ukraine et tente de s’adapter.",
-          "c": [
-            "Monde"
-          ]
-        },
-        {
-          "t": "À Val d'Isère, un Relais & Châteaux à taille humaine et un champion olympique en piste",
-          "l": "https://www.challenges.fr/luxe/a-val-disere-un-relais-chateaux-a-taille-humaine-et-un-champion-olympique-en-piste_647771",
-          "d": "2026-12-23",
-          "r": "Ouverture de saison, ciel bleu sur Bellevarde et skis aux pieds dès la sortie de l’hôtel. Aux Barmes de l’Ours, seul Relais & Châteaux de la station, la montagne se vit sans cérémonie, avec un champion olympique et des skis signés Wenna en prime.",
-          "c": [
-            "Luxe"
-          ]
-        },
-        {
-          "t": "« Grâce à Poutine, la ville est revenue dans la lumière » : comment ce port stratégique propulse la Pologne en puissance maritime",
-          "l": "https://www.challenges.fr/monde/grace-a-poutine-la-ville-est-revenue-dans-la-lumiere-comment-ce-port-strategique-propulse-la-pologne-en-puissance-maritime_647774",
-          "d": "2026-12-23",
-          "r": "En Pologne, le miracle économique sous les radars 3/3 - Pour la première fois, la Pologne était invitée au G20. Une reconnaissance de la croissance continue que connaît le pays. À l’image de ses villes qui figurent parmi les plus dynamiques en Europe. Pour le troisième épisode, destination Szczecin. Située à 68 kilomètres de la Baltique, la ville met le cap sur l’économie maritime, en lien avec son histoire et les intérêts économiques et énergétiques des autorités et entreprises.",
-          "c": [
-            "Monde"
-          ]
-        },
-        {
-          "t": "Medtech, biotech, santé : le prochain grand rendez-vous des investisseurs",
-          "l": "https://www.challenges.fr/partenaires/portraits-dentreprises/medtech-biotech-sante-le-prochain-grand-rendez-vous-des-investisseurs_647759",
-          "d": "2026-12-23",
-          "r": "Prévention, innovation, objets connectés : la santé change d'échelle. Investisseur privé installé à Genève, Alexis Kuperfis y voit l'un des secteurs d'avenir pour les patrimoines qui pensent à long terme.",
-          "c": [
-            "Portraits d’Entreprises"
-          ]
-        },
-        {
-          "t": "Des taux d’intérêt à 16 % mais des prix plus bas : était-il vraiment plus simple de devenir propriétaire à l’époque de nos parents ?",
-          "l": "https://www.challenges.fr/immobilier/des-taux-dinteret-a-16-mais-des-prix-plus-bas-etait-il-vraiment-plus-simple-de-devenir-proprietaire-a-lepoque-de-nos-parents_647769",
-          "d": "2026-12-23",
-          "r": "Si les taux d’emprunt atteignaient des sommets dans les années 1980, les prix immobiliers étaient alors bien moins élevés au regard des revenus des Français. Quarante ans plus tard, l’allongement des durées de crédit et le recul de l’âge du premier achat témoignent des difficultés croissantes à accéder à la propriété.",
-          "c": [
-            "Immobilier"
-          ]
-        },
-        {
-          "t": "De la chaussure masculine aux collections femme, Finsbury célèbre 40 ans d’histoire et prépare son avenir à l’international",
-          "l": "https://www.challenges.fr/luxe/de-la-chaussure-masculine-aux-collections-femme-finsbury-celebre-40-ans-dhistoire-et-prepare-son-avenir-a-linternational_647772",
-          "d": "2026-12-23",
-          "r": "Quatre décennies après ses premiers souliers, Finsbury entend bien poursuivre sa route. Entre travail de la patine, collections homme et femme et collaboration annoncée avec Richard Orlinski, la maison prépare un nouveau chapitre.",
-          "c": [
-            "Luxe"
-          ]
-        },
-        {
-          "t": "« Inutile de réinventer la roue pour faire plaisir aux gens » : des bouillons Chartier aux restaurants Les Routiers, les restaurateurs renouent avec les recettes de grands-mères",
-          "l": "https://www.challenges.fr/entreprise/inutile-de-reinventer-la-roue-pour-faire-plaisir-aux-gens-des-bouillons-chartier-aux-restaurants-les-routiers-les-restaurateurs-renouent-avec-les-recettes-de-grands-meres_647373",
-          "d": "2026-12-23",
-          "r": "Pour séduire une clientèle attirée par les spécialités françaises, une ambiance authentique et des prix raisonnables, les restaurateurs jouent la carte du souvenir réconfortant en misant sur les bouillons et Les Routiers.",
+          "t": "« Chaque seconde passe différemment » : le Japon, refuge loin de l’effervescence de la tech pour Jean-Charles Samuelian, cofondateur d’Alan",
+          "l": "https://www.challenges.fr/entreprise/chaque-seconde-passe-differemment-le-japon-refuge-loin-de-leffervescence-de-la-tech-pour-jean-charles-samuelian-cofondateur-dalan_647696",
+          "d": "2026-12-24",
+          "r": "Notre série « Les exutoires des patrons » explore les passions qui permettent aux dirigeants de décrocher. Fasciné depuis l’enfance par la culture japonaise, Jean-Charles Samuelian, cofondateur d’Alan, trouve au pays du Soleil-Levant de quoi ralentir et nourrir sa créativité.",
           "c": [
             "Entreprise"
           ]
         },
         {
-          "t": "Chômage partiel, action en chute de 70 %, économies à tous les étages : pourquoi rien ne va plus chez Stellantis",
-          "l": "https://www.challenges.fr/entreprise/chomage-partiel-action-en-chute-de-70-economies-a-tous-les-etages-pourquoi-rien-ne-va-plus-chez-stellantis_647768",
-          "d": "2026-12-23",
-          "r": "Deux mois après avoir affiché ses ambitions de reconquête au Mondial de l’automobile, Stellantis multiplie les mauvaises nouvelles. Le propriétaire de Peugeot, Citroën, Fiat et Jeep doit réduire sa production, préserver sa trésorerie et accélérer le renouvellement de ses gammes. Une équation particulièrement difficile à résoudre pour son patron, Antonio Filosa.",
+          "t": "Il était connu comme le réalisateur « le plus efficace » de Hollywood : comment Clint Eastwood a révolutionné le business du cinéma américain",
+          "l": "https://www.challenges.fr/entreprise/culture/il-etait-connu-comme-le-realisateur-le-plus-efficace-de-hollywood-comment-clint-eastwood-a-revolutionne-le-business-du-cinema-americain_647788",
+          "d": "2026-12-24",
+          "r": "Vous le connaissez pour son regard froid, ombragé par son sombrero. Mais Clint Eastwood, décédé mardi 22 décembre, est également une figure du cinéma pour ce qu’il a apporté hors champ. Le réalisateur et fondateur de Malpaso Productions a imprimé sa marque de fabrique où efficacité et économie riment avec succès commercial.",
+          "c": [
+            "Culture"
+          ]
+        },
+        {
+          "t": "« Noël c’est un peu comme la rentrée scolaire, on a envie de montrer qu’on est comme les autres » : la forte mobilisation des associations lors des fêtes",
+          "l": "https://www.challenges.fr/economie/noel-cest-un-peu-comme-la-rentree-scolaire-on-a-envie-de-montrer-quon-est-comme-les-autres-la-forte-mobilisation-des-associations-lors-des-fetes_647786",
+          "d": "2026-12-24",
+          "r": "15 % des parents s’aident des associations pour les cadeaux de Noël selon le baromètre de Dons Solidaires. Pour l’occasion, l’association a récolté 1,3 million de cadeaux dont une centaine a été distribuée lors d’un loto organisé par Solidarité Roquette ce samedi 19 décembre.",
+          "c": [
+            "Économie"
+          ]
+        },
+        {
+          "t": "Des séries pour baby-boomers nostalgiques pour moins de 3 dollars par mois : ces nouvelles plateformes de streaming qui font de l’ombre à Netflix",
+          "l": "https://www.challenges.fr/entreprise/tech-numerique/des-series-pour-baby-boomers-nostalgiques-pour-moins-de-3-dollars-par-mois-ces-nouvelles-plateformes-de-streaming-qui-font-de-lombre-a-netflix_647784",
+          "d": "2026-12-24",
+          "r": "Dans un secteur dominé par les plateformes de streaming des grands studios hollywoodiens, de nouveaux acteurs émergents font le pari gagnant de proposer un contenu de niche, bien loin des productions grand public de leurs concurrents.",
+          "c": [
+            "Tech - Numérique"
+          ]
+        },
+        {
+          "t": "« SpaceX ne sera jamais un rival » : pourquoi les opérateurs télécoms doutent des ambitions d’Elon Musk dans la téléphonie mobile",
+          "l": "https://www.challenges.fr/entreprise/telecoms/spacex-ne-sera-jamais-un-rival-pourquoi-les-operateurs-telecoms-doutent-des-ambitions-delon-musk-dans-la-telephonie-mobile_647670",
+          "d": "2026-12-24",
+          "r": "Avec son réseau hybride de satellites et d’antennes, Musk veut révolutionner la téléphonie. Mais les obstacles financiers et techniques freinent ses ambitions.",
+          "c": [
+            "Télécoms"
+          ]
+        },
+        {
+          "t": "« Si on libère toute sa capacité, le démarrage s’apparente à un coup de poing » : les secrets techniques de la McMurtry Spéirling capable de rouler à l’envers",
+          "l": "https://www.challenges.fr/automobile/si-on-libere-toute-sa-capacite-le-demarrage-sapparente-a-un-coup-de-poing-les-secrets-techniques-de-la-mcmurtry-speirling-capable-de-rouler-a-lenvers_647757",
+          "d": "2026-12-24",
+          "r": "Expliquez à un enfant de trois ans le principe de l’aspirateur de la McMurtry Spéirling, et il vous dira que « c’est une petite voiture qui va vite et qui nettoie » (expérience vécue). Et c’est effectivement le cas ! « Pour des raisons de sécurité, nous ne pouvons pas rejeter autre chose que de la poussière fine par les sorties d’air. Alors, nous avons des systèmes de retenue des impuretés aspirées sur le sol. Vous seriez surpris de la quantité de choses que l’on récupère en vidant ces réservoirs ! », révèle Thomas Yates.",
+          "c": [
+            "Automobile"
+          ]
+        },
+        {
+          "t": "« Les clients achetaient les tablettes par 10 ou 15 par peur que la marque s’arrête à nouveau » : les coulisses du come-back du chocolat Merveilles du monde",
+          "l": "https://www.challenges.fr/entreprise/les-clients-achetaient-les-tablettes-par-10-ou-15-par-peur-que-la-marque-sarrete-a-nouveau-les-coulisses-du-come-back-du-chocolat-merveilles-du-monde_647723",
+          "d": "2026-12-24",
+          "r": "SÉRIE NOSTALGIE. Disparue des rayons au début des années 2000, Merveilles du monde a retrouvé une place de choix dans les supermarchés. Derrière ce retour triomphal, deux entrepreneurs qui ont transformé la nostalgie en véritable succès commercial.",
+          "c": [
+            "Entreprise"
+          ]
+        },
+        {
+          "t": "Assurance-vie, PEL, livrets bancaires… Alors que la flat tax a grimpé à 31,4 % en 2026, voici comment certains épargnants peuvent réduire la note fiscale",
+          "l": "https://www.challenges.fr/argent-et-placements/assurance-vie-pel-livrets-bancaires-alors-que-la-flat-tax-a-grimpe-a-314-en-2026-voici-comment-certains-epargnants-peuvent-reduire-la-note-fiscale_647672",
+          "d": "2026-12-24",
+          "r": "PLACEMENTS SANS RISQUE (2/10) – De nombreux revenus financiers sont soumis à une flat tax de 31,4 % ou de 30 %. Certains épargnants peuvent toutefois bénéficier d’une fiscalité plus avantageuse.",
+          "c": [
+            "Argent et Placements"
+          ]
+        },
+        {
+          "t": "Après Cdiscount et Fnac Darty, qui sera la prochaine cible ? Pourquoi les cyberattaques se multiplient et deviennent le cauchemar des entreprises",
+          "l": "https://www.challenges.fr/entreprise/apres-cdiscount-et-fnac-darty-qui-sera-la-prochaine-cible-pourquoi-les-cyberattaques-se-multiplient-et-deviennent-le-cauchemar-des-entreprises_647782",
+          "d": "2026-12-24",
+          "r": "À quelques jours de Noël, les annonces de piratages informatiques se succèdent. Malgré des investissements croissants dans la cybersécurité, les entreprises peinent à faire face à des attaques toujours plus sophistiquées, notamment avec l’essor de l’intelligence artificielle.",
           "c": [
             "Entreprise"
           ]
@@ -2584,154 +2421,55 @@
       "nom_site": "La Tribune",
       "articles": [
         {
-          "t": "En Ukraine, l’espoir d’un cessez-le-feu avec la Russie pour les fêtes s’amoindrit",
-          "l": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/25609926297902/en-ukraine-l-espoir-d-un-cessez-le-feu-avec-la-russie-pour-les-fetes-s-amoindrit",
-          "d": "2026-12-23",
-          "r": "Russes et Ukrainiens sont convenus de faire taire les armes à plusieurs reprises en cette fin d’année. L’occasion d’installer un cessez-le-feu plus durable ?",
-          "c": [
-            "La Tribune Dimanche Premium"
-          ]
-        },
-        {
-          "t": "EVA Air approuve l’achat de 16 Boeing 787-9 Dreamliner pour près de 7 milliards de dollars",
-          "l": "https://air-cosmos.latribune.fr/article/aviation-civile/compagnies-aeriennes/45948372962289/eva-air-approuve-l-achat-de-16-boeing-787-9-dreamliner-pour-pres-de-7-milliards-de-dollars",
-          "d": "2026-12-23",
-          "r": "La compagnie taïwanaise EVA Air poursuit le renouvellement de sa flotte long-courrier avec l’acquisition de 16 Dreamliner supplémentaires. Le montant de la transaction pourrait atteindre 6,76 milliards de dollars. EVA Air exploite déjà 23 exemplaires du gros-porteur américain.",
-          "c": [
-            "Air & Cosmos Premium"
-          ]
-        },
-        {
-          "t": "Présidentielle : les dates de l'élection avancées d'une semaine, aux 11 et 25 avril 2027",
-          "l": "https://www.latribune.fr/article/la-tribune-dimanche/politique/3463030069139/presidentielle-les-dates-de-lelection-avancees-dune-semaine-aux-11-et-25-avril-2027",
-          "d": "2026-12-23",
-          "r": "En avançant d'une semaine les dates de la présidentielle 2027 aux 11 et 25 avril, l'Élysée anticipe les tensions sociales liées au 1er-Mai, cherchant à préserver la sérénité du scrutin.",
-          "c": [
-            "La Tribune Dimanche"
-          ]
-        },
-        {
-          "t": "OPINION. « Joyeux Noël, Beyrouth » (Michel Santi)",
-          "l": "https://www.latribune.fr/article/idees/73219993343281/opinion-joyeux-noel-beyrouth-michel-santi",
-          "d": "2026-12-23",
-          "r": "Le Liban s'enfonce dans une nouvelle crise alors que le Hezbollah, se présentant comme la \"Résistance\", défie ouvertement l'autorité de l'État. L'interception d'explosifs et les violences qui ont suivi mettent en lumière la complexité d'un pays où une milice armée siège au gouvernement.",
-          "c": [
-            "Idées & Débats"
-          ]
-        },
-        {
-          "t": "Hera : la visite prochaine d'un astéroïde inconnu",
-          "l": "https://air-cosmos.latribune.fr/article/espace/33169169940557/hera-la-visite-prochaine-dun-asteroide-inconnu",
-          "d": "2026-12-23",
-          "r": "Après avoir survolé les astéroïdes Didymos et Dimorphos afin de documenter les conséquences de l’impact de la sonde américaine DART sur ce dernier, la sonde Hera de l’Agence spatiale européenne va partir étudier un autre astéroïde, inconnu.",
-          "c": [
-            "Air & Cosmos Premium"
-          ]
-        },
-        {
-          "t": "Panne d’un système de refroidissement de l’ISS : la Nasa programme d’urgence des sorties en scaphandre pour Noël",
-          "l": "https://air-cosmos.latribune.fr/article/espace/32843073262826/panne-d-un-systeme-de-refroidissement-de-l-iss-la-nasa-programme-d-urgence-des-sorties-en-scaphandre-pour-noel",
-          "d": "2026-12-23",
-          "r": "C’est un sérieux problème technique qui affecte la station spatiale internationale. L’ISS vient de perdre la redondance de son système de régulation thermique. La Nasa a donc décidé de programmer deux à trois sorties extravéhiculaires pour en assurer la réparation.",
-          "c": [
-            "Air & Cosmos"
-          ]
-        },
-        {
-          "t": "La Libye à la recherche de partenaires français",
-          "l": "https://www.latribune.fr/article/economie/4535198104353714/la-libye-a-la-recherche-de-partenaires-francais",
-          "d": "2026-12-23",
-          "r": "Désireux de développer des secteurs tels que l’industrie et le BTP, le pays riche en ressources naturelles – dont le pétrole – recherche l’appui des entreprises tricolores. Une façon aussi de leur offrir une ouverture sur le marché libyen.",
-          "c": [
-            "Économie Premium"
-          ]
-        },
-        {
-          "t": "En 2027, la France va encore vivre à découvert en empruntant 340 milliards d'euros",
-          "l": "https://www.latribune.fr/article/economie/finances-publiques/12490603840996/en-2027-la-france-va-encore-vivre-a-decouvert-en-empruntant-340-milliards-deuros",
-          "d": "2026-12-23",
-          "r": "Malgré un effort budgétaire de 58 milliards prévu l’an prochain, la France va devoir emprunter encore plus pour boucler ses fins de mois.",
-          "c": [
-            "Économie Premium"
-          ]
-        },
-        {
-          "t": "Ariane 6 n’aura volé que cinq fois cette année",
-          "l": "https://air-cosmos.latribune.fr/article/espace/51840759148161/ariane-6-n-aura-vole-que-cinq-fois-cette-annee",
-          "d": "2026-12-23",
-          "r": "Après trois tentatives de suite, Arianespace a décidé de reporter le prochain vol Ariane 6. Le lanceur lourd européen n’aura finalement volé que 5 fois en 2026, un retard sur l’objectif de 7 à 8 vols défini en janvier.",
-          "c": [
-            "Air & Cosmos Premium"
-          ]
-        },
-        {
-          "t": "Face à OpenAI et Anthropic, Mistral crée une nouvelle équipe pour peser dans les sciences fondamentales",
-          "l": "https://www.latribune.fr/article/tech/61576194121083/face-a-openai-et-anthropic-mistral-cree-une-nouvelle-equipe-pour-peser-dans-les-sciences-fondamentales",
-          "d": "2026-12-23",
-          "r": "Ces derniers mois, les modèles d’IA d'OpenAI et Anthropic ont fait des percées spectaculaires en mathématiques. Mistral entend s'imposer lui aussi dans la recherche de pointe avec une nouvelle équipe, « Miscal Discovery », qui se consacrera aux mathématiques, mais aussi à la science des matériaux, la physique quantique et à terme à la biologie et la médecine.",
+          "t": "Lunettes connectées : l’interdiction infligée par la justice néerlandaise assombrit l’horizon européen des montures de Meta",
+          "l": "https://www.latribune.fr/article/tech/2010910634743/lunettes-connectees-l-interdiction-infligee-par-la-justice-neerlandaise-assombrit-l-horizon-europeen-des-montures-de-meta",
+          "d": "2026-12-24",
+          "r": "Saisi par des associations, le tribunal d’Amsterdam a ordonné ce jeudi l’arrêt immédiat des ventes des lunettes connectées de Meta aux Pays-Bas. Le groupe américain fera appel, mais la décision pourrait inspirer des juges bien au-delà des frontières néerlandaises.",
           "c": [
             "Tech & IA Premium"
           ]
         },
         {
-          "t": "La France va subventionner l’achat d’électricité pour 900 sites industriels",
-          "l": "https://www.latribune.fr/article/entreprises-finance/industrie/43961227567278/la-france-va-subventionner-l-achat-d-electricite-pour-900-sites-industriels",
-          "d": "2026-12-23",
-          "r": "Au titre de la compensation indirecte du coût du carbone, l'État va subventionner pour plusieurs dizaines d’euros par mégawattheure le prix de l’électricité d'installations industrielles dites énergo-intensives. Cette aide, qui va coûter un milliard d'euros au total, a obtenu l’aval de Bruxelles.",
-          "c": [
-            "Energie et Industrie Premium"
-          ]
-        },
-        {
-          "t": "OPINION. « Viols sur mineurs : l’imprescriptibilité rendra-t-elle vraiment justice aux victimes ? », par Anne Desriaux et Baptiste Bellet, avocats au barreau de Paris",
-          "l": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/4471349030037314/opinion-viols-sur-mineurs-l-imprescriptibilite-rendra-t-elle-vraiment-justice-aux-victimes-par-anne-desriaux-et-baptiste-bellet-avocats-au-barreau-de-paris",
-          "d": "2026-12-23",
-          "r": "Le Parlement vient d’adopter définitivement l’imprescriptibilité des crimes sexuels commis sur des mineurs. Même si cette réforme poursuit un objectif légitime, elle risque de produire des procès impossibles à juger et des acquittements douloureux, au détriment des victimes elles-mêmes.",
+          "t": "OPINION. « Incinérateur de Vitry-sur-Seine : l’égalité métropolitaine à l’épreuve du feu », par Marine Calmet, Thomas Le Roux, Myriam Goujjane et Isabelle Lorand",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/40813063585235/opinion-incinerateur-de-vitry-sur-seine-l-egalite-metropolitaine-a-l-epreuve-du-feu-par-marine-calmet-thomas-le-roux-myriam-goujjane-et-isabelle-lorand",
+          "d": "2026-12-24",
+          "r": "Le projet d’incinérateur de Vitry-sur-Seine (Val-de-Marne), rejeté lors d’un vote par les habitants à 98,7 %, doit être immédiatement abandonné par la mairie de Paris, exhorte un collectif d’acteurs locaux.",
           "c": [
             "La Tribune Dimanche"
           ]
         },
         {
-          "t": "Starship : SpaceX franchit une étape historique vers la réutilisation intégrale de son lanceur",
-          "l": "https://air-cosmos.latribune.fr/article/espace/lanceurs/4410352911949514/starship-spacex-franchit-une-etape-historique-vers-la-reutilisation-integrale-de-son-lanceur",
-          "d": "2026-12-23",
-          "r": "À l’occasion du 16ᵉ vol d’essai de Starship, SpaceX a réussi à récupérer le propulseur Super Heavy puis, après 22 h 30 de vol, le vaisseau Starship. Une première qui rapproche l’entreprise d’Elon Musk de son objectif de disposer d’un lanceur entièrement réutilisable.",
+          "t": "Nanolab Academy : ils apprennent le spatial en construisant des satellites",
+          "l": "https://air-cosmos.latribune.fr/article/espace/2179114987574/nanolab-academy-ils-apprennent-le-spatial-en-construisant-des-satellites",
+          "d": "2026-12-24",
+          "r": "Au Centre spatial de Toulouse, des dizaines de promotions d'élèves ingénieurs se relaient depuis 2012 pour concevoir, fabriquer et piloter sur orbite de véritables satellites.",
           "c": [
             "Air & Cosmos Premium"
           ]
         },
         {
-          "t": "Clint Eastwood, acteur et réalisateur légendaire, est mort à 96 ans",
-          "l": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/4377559779819214/clint-eastwood-acteur-et-realisateur-legendaire-est-mort-a-96-ans",
-          "d": "2026-12-23",
-          "r": "Mort le 22 décembre 2026 à l'âge de 96 ans, Clint Eastwood laisse derrière lui une œuvre prolifique et inclassable, traversée par plus de sept décennies de cinéma, du western spaghetti aux mélodrames les plus bouleversants.",
+          "t": "« Les bonnes manières », « Mon amour », « Joyeux Noël, Chien pourri »… Notre sélection de livres qui ramènent en enfance",
+          "l": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/livres/53565025301146/les-bonnes-manieres-mon-amour-joyeux-noel-chien-pourri-notre-selection-de-livres-qui-ramenent-en-enfance",
+          "d": "2026-12-24",
+          "r": "Si on ne profite pas de Noël pour s’autoriser des échappées régressives, quand le fera-t-on ? Nous vous avons concocté une sélection tout en émotion. Les écrivains Lilia Hassaine (Goncourt des lycéens 2026) et Nicolas Mathieu (Goncourt 2018) ont eux aussi joué le jeu.",
           "c": [
             "La Tribune Dimanche"
           ]
         },
         {
-          "t": "Fréquences satellitaires : sans règles internationales, Starlink pourrait « émettre un peu plus fort et écraser tout le monde » (Eric Fournier, UIT)",
-          "l": "https://www.latribune.fr/article/tech/telecoms/67278245340269/frequences-satellitaires-sans-regles-internationales-starlink-pourrait-emettre-un-peu-plus-fort-et-ecraser-tout-le-monde-eric-fournier-uit",
-          "d": "2026-12-23",
-          "r": "Alors que les grandes puissances se livrent une bataille pour la maîtrise des communications spatiales, les règles internationales de partage des fréquences sont mises à l'épreuve. Élu en novembre à la tête du Bureau des radiocommunications de l'Union internationale des télécommunications (UIT), Éric Fournier défend, dans un entretien accordé à La Tribune, la nécessité de moderniser ce cadre.",
-          "c": [
-            "Tech & IA Premium"
-          ]
-        },
-        {
-          "t": "OPINION. « Une vision pour le système énergétique européen: des factures moins élevées, des crises moins nombreuses, de meilleures connexions »",
-          "l": "https://www.latribune.fr/article/idees/15707282727822/opinion-une-vision-pour-le-systeme-energetique-europeen-des-factures-moins-elevees-des-crises-moins-nombreuses-de-meilleures-connexions",
-          "d": "2026-12-23",
-          "r": "L’ambition de l’Europe ne doit pas se limiter à prévenir la prochaine crise énergétique. Nous devons devenir une puissance énergétique indépendante.",
+          "t": "OPINION. « La santé est une affaire d'État : que la présidentielle la traite comme telle ! »",
+          "l": "https://www.latribune.fr/article/idees/4571392938162714/opinion-la-sante-est-une-affaire-detat-que-la-presidentielle-la-traite-comme-telle",
+          "d": "2026-12-24",
+          "r": "Première préoccupation des Français, la santé reste absente de la campagne. Stéphane Junique, président du Groupe VYV et ancien infirmier, appelle les candidats à adopter ce « sujet orphelin » et à lui rendre son rang : celui d'un devoir régalien.",
           "c": [
             "Idées & Débats"
           ]
         },
         {
-          "t": "OPINION. « Pékin orchestre, l'Europe improvise : comment les industriels européens peuvent reprendre la main sur leurs filières stratégiques »",
-          "l": "https://www.latribune.fr/article/idees/3773589154017114/opinion-pekin-orchestre-leurope-improvise-comment-les-industriels-europeens-peuvent-reprendre-la-main-sur-leurs-filieres-strategiques",
-          "d": "2026-12-23",
-          "r": "S’il est bien un sujet sur lequel tous les candidats à la présidentielle déclarés sont d’accord, c’est la réindustrialisation de la France, faisant ainsi mentir la théorie de « l’entreprise sans usine » de Serge Tchuruk.",
+          "t": "OPINION. « La fuite des capitaux français : quand l'épargne devient vote de défiance »",
+          "l": "https://www.latribune.fr/article/idees/62837060627273/opinion-la-fuite-des-capitaux-francais-quand-lepargne-devient-vote-de-defiance",
+          "d": "2026-12-24",
+          "r": "Face à une \"stagnation séculaire\" et une incertitude politique grandissante à l'approche de l'élection présidentielle de 2027, les ménages et entreprises français réagissent. La fuite des capitaux s'accélère, traduisant une défiance économique profonde qui dépasse les simples considérations de diversification.",
           "c": [
             "Idées & Débats"
           ]
@@ -2742,39 +2480,12 @@
       "nom_site": "Vie Publique|Actualités",
       "articles": [
         {
-          "t": "Calendrier électoral : les dates de l'élection présidentielle 2027 sont avancées",
-          "l": "https://www.vie-publique.fr/en-bref/303896-election-presidentielle-2027-les-dates-sont-avancees?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-          "d": "2026-12-23",
-          "r": "Dans un communiqué du 23 décembre 2026, la Présidence de la République a annoncé la modification des dates de l'élection présidentielle 2027.",
+          "t": "ONU : nomination de Catherine Pollard comme Secrétaire générale par intérim",
+          "l": "https://www.vie-publique.fr/en-bref/305866-onu-nomination-de-la-secretaire-generale-par-interim?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
+          "d": "2026-12-24",
+          "r": "En l'absence d'accord sur le successeur d'Antonio Guterres au poste de Secrétaire général de l'Organisation des Nations Unies (ONU), l'Assemblée générale de l'ONU a nommé, sur recommandation du Conseil de sécurité, Catherine Pollard comme Sécrétaire générale par intérim. Elle occupera ce poste du 1er janvier au 28 février 2027.",
           "c": [
-            "Élection présidentielle"
-          ]
-        },
-        {
-          "t": "Élection présidentielle : les règles pour les parrainages des candidats",
-          "l": "https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-          "d": "2026-12-23",
-          "r": "Le dispositif de parrainage (les \"500 signatures\") existe depuis l'élection du président de la République au suffrage universel direct. L'étape des parrainages détermine la capacité d’un candidat à se présenter à l'élection présidentielle. Pour la présidentielle 2027, la période de recueil des parrainages s'achève le vendredi 5 mars 2027.",
-          "c": [
-            "Élection présidentielle"
-          ]
-        },
-        {
-          "t": "Pesticides : quelle mise en oeuvre de l'obligation d'information des riverains ?",
-          "l": "https://www.vie-publique.fr/en-bref/305850-pesticides-comment-ameliorer-linformation-des-populations?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-          "d": "2026-12-23",
-          "r": "Le CGAAER dresse le bilan des dispositifs d'information des personnes présentes à proximité des parcelles faisant l’objet d’un épandage de pesticides. Il recommande de mieux concilier la protection des riverains et la viabilité des exploitations agricoles.",
-          "c": [
-            "Technique agricole, Santé publique"
-          ]
-        },
-        {
-          "t": "Version définitive du budget 2027 : l'avis du Haut Conseil des finances publiques",
-          "l": "https://www.vie-publique.fr/en-bref/305855-plf-et-plfss-avis-du-hcfp-du-17-decembre-2026?egn-publisher=dila_vp&egn-name=informer_rss_actualites",
-          "d": "2026-12-23",
-          "r": "Dans son avis du 17 décembre 2026, le Haut Conseil des finances publiques juge plus réaliste le scénario macroéconomique révisé pour 2027, avec une croissance abaissée à 0,5% du PIB et une inflation relevée à 2,4%. Le déficit public, ramené à 5% du PIB dans la version définitive du budget, demeure entouré d'incertitudes.",
-          "c": [
-            "Budget de l'État, Dette publique"
+            "ONU"
           ]
         }
       ]
@@ -2784,13 +2495,13 @@
       "articles": [
         {
           "t": "Comment limiter les risques d’intoxication alimentaire ?",
-          "l": "https://www.santepubliquefrance.fr/les-actualites/comment-limiter-les-risques-dintoxication-alimentaire",
+          "l": "https://www.santepubliquefrance.fr/index.php/les-actualites/comment-limiter-les-risques-dintoxication-alimentaire",
           "d": "2026-12-17",
           "r": "A l’approche des fêtes de fin d’année, les repas sont un moment de convivialité, mais aussi une période à risque pour les intoxications alimentaires. Santé publique France rappelle 5 gestes simples pour des fêtes sans risque."
         },
         {
           "t": "La prévention à l’épreuve d’un monde en mutation. Le dossier de La Santé en action n°475 d’octobre-décembre 2026.",
-          "l": "https://www.santepubliquefrance.fr/les-actualites/la-prevention-a-lepreuve-dun-monde-en-mutation-le-dossier-de-la-sante-en-action-numero-475-doctobre",
+          "l": "https://www.santepubliquefrance.fr/index.php/les-actualites/la-prevention-a-lepreuve-dun-monde-en-mutation-le-dossier-de-la-sante-en-action-numero-475-doctobre",
           "d": "2026-12-17",
           "r": "A l’occasion des 10 ans de l’agence, Santé publique France publie, dans une nouvelle édition de sa revue La Santé en action, un dossier sur les évolutions de la prévention et de la promotion de la santé sur la dernière décennie."
         }
@@ -2800,104 +2511,19 @@
       "nom_site": "INSEE|Actualités nationales",
       "articles": [
         {
-          "t": "Commerce – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368167",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Industrie – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368174",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Dépenses des administrations publiques ventilées par fonction en 2025",
-          "l": "https://www.insee.fr/fr/statistiques/8988847",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Transports – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368190",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Protection sociale – retraites – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368084",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Logement – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368128",
-          "d": "2026-12-22"
-        },
-        {
           "t": "Agriculture – tableau de bord de l’économie française",
           "l": "https://www.insee.fr/fr/statistiques/5368165",
-          "d": "2026-12-22"
+          "d": "2026-12-24"
         },
         {
-          "t": "Construction – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368176",
-          "d": "2026-12-22"
+          "t": "Education – formation – compétences – tableau de bord de l’économie française",
+          "l": "https://www.insee.fr/fr/statistiques/5368126",
+          "d": "2026-12-24"
         },
         {
-          "t": "Services – tableau de bord de l’économie française",
-          "l": "https://www.insee.fr/fr/statistiques/5368183",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Maisons et appartements dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2491626",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée de l'industrie manufacturière dans l’Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2045089",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée brute de l'industrie dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2132005",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Part de la valeur ajoutée dans le produit intérieur brut de l'agriculture, de la sylviculture et de la pêche dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2399682",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée brute par activité de services dans l’Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/8728835",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Dépenses de pensions dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2417714",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée brute de la construction dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2045085",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée de l'industrie agroalimentaire dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2045087",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée de l'industrie automobile dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2045091",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Valeur ajoutée de l'énergie dans l'Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/2045095",
-          "d": "2026-12-22"
-        },
-        {
-          "t": "Dépenses de protection sociale dans l’Union européenne",
-          "l": "https://www.insee.fr/fr/statistiques/5347777",
-          "d": "2026-12-22"
+          "t": "Production et valeur ajoutée de l’agriculture",
+          "l": "https://www.insee.fr/fr/statistiques/2389169",
+          "d": "2026-12-24"
         }
       ]
     },
@@ -2928,33 +2554,12 @@
       "nom_site": "Conseil de l'UE",
       "articles": [
         {
-          "t": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays en ce qui concerne des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie",
-          "l": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
-          "d": "2026-12-23",
-          "r": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2774 du Conseil du 14 décembre 2026 modifiant la décision (PESC) 2024/2643 concernant des mesures restrictives eu égard aux activités déstabilisatrices menées par la Russie.",
+          "t": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+          "l": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+          "d": "2026-12-24",
+          "r": "Statement by the President of the European Council, the President of the European Commission, the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland and the Prime Minister of the United Kingdom.",
           "c": [
-            "Sanctions",
             "Guerre menée par la Russie contre l'Ukraine"
-          ]
-        },
-        {
-          "t": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays concernant des mesures restrictives contre les cyberattaques qui menacent l'Union ou ses États membres",
-          "l": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-          "d": "2026-12-23",
-          "r": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2747 du Conseil du 14 décembre 2026 modifiant la décision (PESC) 2019/797 concernant des mesures restrictives contre les cyberattaques qui menacent l'Union ou ses États membres.",
-          "c": [
-            "Sanctions",
-            "Cybersécurité"
-          ]
-        },
-        {
-          "t": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays en ce qui concerne des mesures restrictives en raison de la situation en République démocratique du Congo",
-          "l": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-          "d": "2026-12-23",
-          "r": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2729 du Conseil du 10 décembre 2026 mettant en œuvre la décision 2010/788/PESC concernant des mesures restrictives en raison de la situation en République démocratique du Congo.",
-          "c": [
-            "Sanctions",
-            "Afrique subsaharienne"
           ]
         }
       ]
@@ -3000,21 +2605,21 @@
       "nom_site": "Actu-Environnement",
       "articles": [
         {
-          "t": "Les pistes du CGAAER pour améliorer les chartes de \"bon voisinage\"",
-          "l": "https://www.actu-environnement.com/ae/news/cgaaer-chartes-pesticides-bon-voisinage-48965.php4#xtor=RSS-6",
-          "d": "2026-12-23",
-          "r": "Les chartes départementales d'engagement doivent être révisées d'urgence pour mieux prévenir les riverains des épandages, estime le CGAAER. Les pistes proposées ne sont pas assez ambitieuses pour Générations futures, qui demande un encadrement par...",
+          "t": "Les contrats de territoires remplaceront les contrats pour la réussite de la transition écologique",
+          "l": "https://www.actu-environnement.com/ae/news/contrats-territoires-remplacement-crte-transition-ecologique-48967.php4#xtor=RSS-6",
+          "d": "2026-12-24",
+          "r": "Dans une circulaire publiée le 11 décembre 2026, le Premier ministre Sébastien Lecornu lance le chantier des contrats de territoires qui prendront le relais des contrats pour la réussite de la transition écologique (CRTE). Les préfets sont d'ores ...",
           "c": [
-            "Eau et milieux"
+            "Politiques publiques"
           ]
         },
         {
-          "t": "Entent convertit la chaleur fatale basse température en électricité grâce à un cycle breveté",
-          "l": "https://www.actu-environnement.com/ae/news/entent-valorise-la-chaleur-fatale-basse-temperature-en-electricite-48963.php4#xtor=RSS-6",
-          "d": "2026-12-23",
-          "r": "Avec son Pulse, la jeune pousse d'Aix-en-Provence (Bouches-du-Rhône) transforme en électricité la chaleur fatale industrielle entre 60 et 150 °C. Car il y a toujours des excédents à utiliser, une fois épuisées les voies habituelles de valorisation.",
+          "t": "Le projet d'arrêté « délimiter et classer » introduit les eaux territoriales",
+          "l": "https://www.actu-environnement.com/ae/news/ce-projet-arrete-delimiter-classer-introduit-eaux-territoriales-consultation-48966.php4#xtor=RSS-6",
+          "d": "2026-12-24",
+          "r": "Après une révision en 2022, de nouvelles évolutions vont être apportées à l'arrêté relatif aux méthodes et aux critères à mettre en oeuvre pour délimiter et classer les masses d'eau (arrêté dit « délimiter et classer »). Le projet de texte introdu...",
           "c": [
-            "Décarbonation"
+            "Eau et milieux"
           ]
         }
       ]
@@ -3023,28 +2628,22 @@
       "nom_site": "LeMagIT",
       "articles": [
         {
-          "t": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
-          "l": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
-          "d": "2026-12-23",
-          "r": "Une mémoire longue durée pour les modèles d'IA, qui survit aux redémarrages des serveurs et même aux déménagements d’une conversation d’une machine à l’autre. Corbenic AI, une startup basée à Oostkamp, en Belgique, mais immatriculée dans le Delaware, aux USA, met au point Galahad, un logiciel qui sauvegarde sur SSD le travail de lecture que fait un LLM sur les documents qu’on lui fournit. Ce système recharge ensuite ce contenu sans le recalculer. « Chaque fois que vous posez une question à une IA, elle doit relire toute sa fenêtre de contexte, toutes les données que vous avez fournies et refaire le même travail d’encodage sous la forme de tokens. C’est-à-dire que vous consommez à chaque fois"
+          "t": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+          "l": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+          "d": "2026-12-24",
+          "r": "Analytique, Lakehouse, entraînement, inférence, etc. Au-dessus de sa plateforme de stockage, VAST Data multiplie les options. Et voilà maintenant qu’arrive DataEnclave. Cette solution est présentée comme un moyen de protéger à la fois les données entreprises et les modèles propriétaires des fournisseurs de LLM au sein de leurs environnements respectifs. « Les neocloud et les fournisseurs de LLM tentent de convaincre les grandes entreprises. Or, pour tirer l’essentiel de la valeur de l’IA, il faut pouvoir l’infuser dans les processus “cœur métier” », déclare Bertrand Ounanian, responsable ingénierie systèmes chez Vast Data. « Ceux-là sont intrinsèquement liés aux joyaux de la couronne, les do"
         },
         {
-          "t": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
-          "l": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
-          "d": "2026-12-23",
-          "r": "Tout a commencé le 17 décembre, lorsqu'une activité suspecte a été détectée dans l'environnement cloud WAZ d'Ivanti, avant d'être identifiée dans d'autres environnements. L'éditeur a confirmé dans une mise à jour de statut du 23 décembre que les services restaient suspendus dans le cadre de ses efforts pour contenir l'incident. Il n'a pas fourni de calendrier pour la restauration de l'accès. Selon l'avis de sécurité d'Ivanti, les attaquants ont utilisé des outils automatisés basés sur l'IA, y compris ARTEX , pour exploiter des fonctionnalités de produit légitimes. L'éditeur dit ne pas penser que les attaques impliquaient une vulnérabilité inédite, bien que le vecteur d'attaque initial reste "
+          "t": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+          "l": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+          "d": "2026-12-24",
+          "r": "Une certification non pas pour mesurer la sobriété énergétique d'une IA, mais pour ce qu'elle apporte à la société. L'agence Lucie, spécialisée dans la labellisation de la responsabilité sociétale des entreprises (RSE), prépare une certification « IA soutenable ». Celle-ci, qui complète les labels « Numérique responsable », décerné depuis 2020, et « Lucie 26000 » (ISO 26000, soit le RSE), sera au catalogue dès janvier 2027. « Quand l'IA a pris de l'importance, nous avons réalisé que son impact pouvait être plus fort que le reste de l'activité d'une organisation. On parle beaucoup de ce que l'IA sait faire , beaucoup moins de ce qu'elle coûte à la société et de ce à quoi elle sert. Nous vouli"
         },
         {
-          "t": "Comment Back Market analyse l’empreinte environnementale de l’IA",
-          "l": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
-          "d": "2026-12-23",
-          "r": "Estimer l’empreinte environnementale des modèles d’IA générative est un exercice difficile , même pour les fournisseurs de cloud et de LLM. Il faut prendre en compte les différents équipements, la nature de l’énergie utilisée dans une région, le refroidissement, la fabrication des puces CPU et GPU, l’empreinte du réseau électrique, etc. Sur une chaîne d’approvisionnement complète, cela implique au bas mot des dizaines de parties prenantes. Tous n’ont pas le même niveau d’obligation. Les entreprises en bout de chaîne qui veulent se faire une idée de cette empreinte – et au passage, respecter les conditions de la CSRD, même allégées – doivent s’appuyer sur des estimations plus ou moins précise"
-        },
-        {
-          "t": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
-          "l": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
-          "d": "2026-12-23",
-          "r": "L’hyperscaler américain AWS et le cloud souverain OUTSCALE , filiale de Dassault Systèmes, ont annoncé le 14 décembre un partenariat qui consiste à rendre accessibles, depuis la marketplace du premier, des services du second. L’idée est de faire du multi-cloud, par exemple en confiant le « tout venant » à AWS et les workloads sensibles ou réglementés à OUTSCALE, tout en n’ayant qu’une seule facture et un seul guichet. Pour Marc Schuler, associé du cabinet Taylor Wessing , spécialisé en droit du numérique, l’opération n’est pas anodine pour autant. Entretien. Le fait de passer par AWS pour l’achat et la facturation d’un service SecNumCloud d’OUTSCALE pose-t-il un problème au regard du droit a"
+          "t": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+          "l": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+          "d": "2026-12-24",
+          "r": "Au premier semestre de 2026, le scénario d’une « SaaSpocalypse » inquiétait les éditeurs français. Dans le monde, ce scénario a secoué la valorisation d’éditeurs comme SAP ou Workday . Il anticipait que les agents IA rendraient superflue une bonne partie des logiciels professionnels en abonnement. Six mois plus tard, la menace semble reculer. Mais elle change de visage. C’est l’un des principaux enseignements de l’Observatoire semestriel de Numeum, mené avec Xerfi auprès de 304 entreprises du numérique et de 137 DSI. La part de celles qui estiment qu’au moins 10 % de leurs ARR seront exposés à une renégociation des prix en 2027 tombe de 24,3 % à 16,4 %. Le risque de non-renouvellement des co"
         }
       ]
     },
