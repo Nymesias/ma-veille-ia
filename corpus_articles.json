@@ -2,6 +2,537 @@
   {
     "categorie": "news",
     "source": "Pour la Science",
+    "titre": "Que contient vraiment l’« arôme vanille » ?",
+    "lien": "https://www.pourlascience.fr/sr/science-gastronomie/que-contient-vraiment-l-arome-vanille-29913.php",
+    "date": "2026-12-26",
+    "resume": "Derrière la mention « arôme vanille » se cache une réalité chimique bien éloignée de la richesse aromatique des véritables gousses. De la composition moléculaire aux procédés de fabrication industrielle, découvrez pourquoi la vanilline ne suffit pas à reproduire le goût de la vanille.",
+    "categories": [
+      "Science & gastronomie"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier : Villeneuve-Tolosane affiche des prix inférieurs de 23,2 % à la moyenne départementale",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-villeneuve-tolosane-affiche-des-prix-inferieurs-de-23-2-a-la-moyenne-departementale",
+    "date": "2026-12-26",
+    "resume": "Le marché immobilier de Villeneuve-Tolosane se distingue par des prix inférieurs à la moyenne de la Haute-Garonne. Les logements y sont 23,2 % moins chers qu’à l’échelle départementale, offrant des possibilités…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier aux États-Unis : le marché chute sous la pression des taux de crédit élevés",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-aux-etats-unis-le-marche-chute-sous-la-pression-des-taux-de-credit-eleves",
+    "date": "2026-12-26",
+    "resume": "Le marché immobilier américain traverse une période difficile, pénalisé par le coût élevé des crédits hypothécaires. La diminution du pouvoir d’achat des ménages freine les acquisitions et fragilise l’activité…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "Le Revenu",
+    "titre": "Immobilier à Frouzins : comptez 144 950 euros pour un appartement T2 en décembre 2026",
+    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-a-frouzins-comptez-144-950-euros-pour-un-appartement-t2-en-decembre-2026",
+    "date": "2026-12-26",
+    "resume": "Le marché immobilier de Frouzins, en Haute-Garonne, présente des opportunités pour les acquéreurs souhaitant s’installer à proximité de Toulouse. En décembre 2026, le prix d’un appartement de deux pièces s’étab…",
+    "categories": [
+      "Investir dans l'immobilier",
+      "Prix et tendances"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« Je suis comme n’importe quel gamin de 20 ans » : Paul Seixas, l’espoir du cyclisme français, déjà parmi les sportifs les plus marquants de l’année",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/79863639879072/je-suis-comme-n-importe-quel-gamin-de-20-ans-paul-seixas-l-espoir-du-cyclisme-francais-deja-parmi-les-sportifs-les-plus-marquants-de-l-annee",
+    "date": "2026-12-26",
+    "resume": "ENTRETIEN — Quatrième du Tour de France et vainqueur d’un Monument, le Lyonnais a fait une entrée fracassante dans la cour des grands et provoqué un enthousiasme considérable chez les Français, qu’ils soient amateurs de cyclisme ou non.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "BAROMÈTRE EXCLUSIF. Léon Marchand seul au monde chez les sportifs les plus marquants de 2026, les femmes toujours dans l’ombre",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/45926209017076/barometre-exclusif-leon-marchand-seul-au-monde-chez-les-sportifs-les-plus-marquants-de-2026-les-femmes-toujours-dans-l-ombre",
+    "date": "2026-12-26",
+    "resume": "Les biathloniennes Lou Jeanmonnot et Julia Simon, qui ont porté haut les couleurs de la France aux JO et brillé en Coupe du monde, n’attirent pas les faveurs du public. Au contraire de Léon Marchand qui truste la première place des personnalités sportives les plus marquantes de l’année.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« Les systèmes ne sont pas dimensionnés pour faire face à une telle vague d’attaques » : Un Noël historique sous le feu des cyberattaques dopées à l’IA",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/societe/5166113415079/vu-que-c-est-une-ia-debridee-elle-va-tester-tous-les-types-d-attaque-pour-arriver-a-ses-fins-un-noel-historique-sous-le-feu-des-cyberattaques",
+    "date": "2026-12-26",
+    "resume": "Face à une vague d’intrusions inédites dopées à l’intelligence artificielle, plusieurs institutions et entreprises ont préféré se déconnecter pendant les fêtes. Le secteur bancaire est en première ligne.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "BAROMÈTRE 2026. Hugo Clément et Jean-Marc Jancovici plébiscités, la crise climatique au cœur des préoccupations des Français",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/78742393511101/barometre-2026-hugo-clement-et-jean-marc-jancovici-plebiscites-la-crise-climatique-au-coeur-des-preoccupations-des-francais",
+    "date": "2026-12-26",
+    "resume": "Hugo Clément et Jean-Marc Jancovici, figures de l’écologie, occupent les premières places de notre classement. Signe d’une recherche d’expertise face aux catastrophes météorologiques.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "BAROMÈTRE EXCLUSIF. Léon Marchand, Céline Dion, Christine Lagarde… Qui sont les personnalités qui ont marqué l'année 2026 ?",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/22459177617849/barometre-exclusif-leon-marchand-celine-dion-christine-lagarde-qui-sont-les-personnalites-qui-ont-marque-lannee-2026",
+    "date": "2026-12-26",
+    "resume": "Selon le palmarès exclusif de La Tribune Dimanche établi avec Ipsos BVA, le nageur, la chanteuse et l’ex-présidente de la BCE dominent chacun leur catégorie, révélant au passage un net clivage générationnel.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
+    "date": "2026-12-26",
+    "resume": "Plus de 100 personnalités issues de divers horizons affichent leur soutien en faveur de la candidature de Dominique de Villepin à l’élection présidentielle.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« L'État d’Israël se dirige vers une guerre civile sanglante » : La stratégie du chaos de Netanyahou",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/70089699743695/letat-d-israel-se-dirige-vers-une-guerre-civile-sanglante-la-strategie-du-chaos-de-netanyahou",
+    "date": "2026-12-26",
+    "resume": "Des heurts ont éclaté à Tel-Aviv samedi 26 décembre, au soir, après un nouvel appel à manifester de l’ex-Premier ministre. Son objectif ? Faire tomber le nouveau gouvernement de Gadi Eisenkot.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Finlande : la Russie soupçonnée d’une nouvelle violation de l’espace aérien",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/dans-le-monde/198958102225514/finlande-la-russie-soupconnee-d-une-nouvelle-violation-de-l-espace-aerien",
+    "date": "2026-12-26",
+    "resume": "Après le survol de son territoire par un missile russe, la Finlande dénonce une nouvelle violation de son espace aérien, par un avion probablement russe lui aussi. Au même moment, la trêve de Noël à peine expirée, Moscou a repris ses frappes meurtrières sur l’Ukraine.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "« L’Italie m’offrait un monde plus expressif » : Louis Garrel à l’heure italienne dans le nouveau film de Nanni Moretti",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/81829545681742/l-italie-m-offrait-un-monde-plus-expressif-louis-garrel-a-l-heure-italienne-dans-le-nouveau-film-de-nanni-moretti",
+    "date": "2026-12-26",
+    "resume": "ENTRETIEN — Il rêvait de tourner avec Nanni Moretti, c’est chose faite. Dans « Les Cœurs affamés », l’acteur se glisse avec gourmandise dans la peau d’un amoureux transi. L’occasion de parler cinéma italien, jeu d’acteur et goût du dépaysement.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Roxane Piana dans « Le Meilleur Pâtissier », « Le Conte de deux cités »... Notre sélection écrans de la semaine",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/cinema-ecrans/1018220123235614/roxane-piana-dans-le-meilleur-patissier-le-conte-de-deux-cites-notre-selection-ecrans-de-la-semaine",
+    "date": "2026-12-26",
+    "resume": "Une youtubeuse devenue jury d'une célèbre émission culinaire de M6 et François Civil en aristocrate... Découvrez notre sélection écrans de la semaine du 28 décembre 2026.",
+    "categories": [
+      "La Tribune Dimanche"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "BAROMÈTRE EXCLUSIF. Céline Dion caracole en tête des artistes les plus marquants de l'année 2026",
+    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/culture-lifestyle/86491045776793/barometre-exclusif-celine-dion-caracole-en-tete-des-artistes-les-plus-marquants-de-lannee-2026",
+    "date": "2026-12-26",
+    "resume": "Si 2026 a été l’année de la chanteuse francophone, l’euphorie pourrait se poursuivre en 2027.",
+    "categories": [
+      "La Tribune Dimanche Premium"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Alerte sécurité sur l'Alpine A390 : Renault ordonne l'arrêt immédiat de plus de 1 100 véhicules en France",
+    "lien": "https://www.latribune.fr/article/entreprises-finance/industrie/11049595713138/alerte-securite-sur-lalpine-a390-renault-ordonne-larret-immediat-de-plus-de-1-100-vehicules-en-france",
+    "date": "2026-12-26",
+    "resume": "Le constructeur automobile est contraint de demander l'immobilisation de son modèle premium électrique. Sa filiale Alpine reconnaît ne pas pouvoir « exclure totalement un risque d'incendie » et indique chercher encore l'origine exacte du défaut.",
+    "categories": [
+      "Energie et Industrie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Les États-Unis mettent la pression sur Cuba, un navire de guerre repéré au large de l'île",
+    "lien": "https://www.latribune.fr/article/economie/international/17335852205672/les-etats-unis-mettent-la-pression-sur-cuba-un-navire-de-guerre-americain-repere-au-large-de-lile",
+    "date": "2026-12-26",
+    "resume": "Soumise à un blocus pétrolier quasi total imposé par les États-Unis depuis janvier, la population cubaine vit un Noël marqué par des pénuries d'électricité, de carburant, de médicaments et de nourriture.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Revendre ses cadeaux de Noël : une nécessité pour retrouver du pouvoir d'achat",
+    "lien": "https://www.latribune.fr/article/economie/agroconso/1594993236598414/revendre-ses-cadeaux-de-noel-une-necessite-pour-retrouver-du-pouvoir-dachat",
+    "date": "2026-12-26",
+    "resume": "Plus d'un tiers des sondés disent vouloir utiliser l'argent de la revente de cadeaux pour payer leurs factures après Noël. Une part en nette progression d'une année sur l'autre, selon Kantar.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "La Tribune",
+    "titre": "Après l'euphorie de 2026, les banques d'affaires redoutent les effets de la présidentielle",
+    "lien": "https://www.latribune.fr/article/banques-finance/11470788538226/apres-leuphorie-de-2026-les-banques-daffaires-redoutent-les-effets-de-la-presidentielle",
+    "date": "2026-12-26",
+    "resume": "En 2026, les fusions-acquisitions en France ont frôlé leurs records historiques en valeur grâce au retour des méga-opérations ainsi qu'aux cessions d'activités, malgré un recul du nombre de transactions. Cette dynamique reste toutefois suspendue au renchérissement du crédit amorcé au second semestre et à l'attentisme politique à l'approche de l'élection présidentielle.",
+    "categories": [
+      "Finance"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Info ou opinion ? Comment faire le tri dans les débats",
+    "lien": "https://www.courrierinternational.com/stories/courrier-ados-info-ou-opinion-comment-faire-le-tri-dans-les-debats_292439",
+    "date": "2026-12-26",
+    "resume": "Dans les médias et sur les réseaux sociaux, les débats occupent une place croissante. Mais ils véhiculent souvent plus d’opinions que d’informations. Quelques bons réflexes à adopter pour faire la part des choses.",
+    "categories": [
+      "Courrier Ados"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Trente-cinq ans après la fin de l’URSS, les querelles d’héritage ont franchi un cap",
+    "lien": "https://www.courrierinternational.com/article/vu-de-russie-trente-cinq-ans-apres-la-fin-de-l-urss-les-querelles-d-heritage-ont-franchi-un-cap_295430",
+    "date": "2026-12-26",
+    "resume": "Après l’échec du putsch de Moscou en août 1991, l’Union soviétique connaît un effritement accéléré, les républiques la constituant obtenant l’une après l’autre leur indépendance. Le 26 décembre, l’URSS est dissoute. Le géopoliticien Fiodor Loukianov constate l’accumulation des antagonismes hérités de la transition post-soviétique, dont il juge l’Otan comme la principale responsable, dans les colonnes de “Profil”, magazine russe proche du pouvoir.",
+    "categories": [
+      "Vu de Russie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "La Deutsche Bahn ferait bien de s’inspirer des chemins de fer français",
+    "lien": "https://www.courrierinternational.com/article/vu-d-allemagne-la-deutsche-bahn-ferait-bien-de-s-inspirer-des-chemins-de-fer-francais_292112",
+    "date": "2026-12-26",
+    "resume": "Plus rapide, plus confortable et surtout plus ponctuel : le transport ferroviaire français a des leçons à donner à son voisin allemand, estime la “Süddeutsche Zeitung”. Le journal de référence de Munich déplore l’état du réseau outre-Rhin et son manque de fiabilité.",
+    "categories": [
+      "Vu d’Allemagne"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Au Tchad, une attaque de Boko Haram fait 56 morts dans les rangs de l’armée",
+    "lien": "https://www.courrierinternational.com/article/terrorisme-au-tchad-une-attaque-de-boko-haram-fait-56-morts-dans-les-rangs-de-l-armee_298059",
+    "date": "2026-12-26",
+    "resume": "L’armée tchadienne a communiqué un très lourd bilan après un assaut mené par le groupe djihadiste dans la province du Lac, jeudi 24 décembre. Boko Haram a multiplié ses offensives dans cette zone frontalière du Niger, du Nigeria et du Cameroun ces derniers mois.",
+    "categories": [
+      "Terrorisme"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "S’expatrier : partir préparé ou revenir déçu",
+    "lien": "https://www.courrierinternational.com/article/temoignages-s-expatrier-partir-prepare-ou-revenir-decu_288395",
+    "date": "2026-12-26",
+    "resume": "L’une a quitté l’Allemagne pour le Canada, l’autre l’Utah pour la Thaïlande. Dans l’hebdomadaire allemand “Stern” et sur le site américain “Business Insider”, deux expatriés racontent leur départ. La première s’y est préparée pendant des années, le second a improvisé.",
+    "categories": [
+      "Témoignages"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "De retour sur les écrans, “Harry Potter” ne fait pas l’unanimité",
+    "lien": "https://www.courrierinternational.com/article/television-de-retour-sur-les-ecrans-harry-potter-ne-fait-pas-l-unanimite_298026",
+    "date": "2026-12-26",
+    "resume": "“Série la plus magique qui soit” ou “opération effrontément mercantile” ? La chaîne américaine HBO a dévoilé vendredi les deux premiers épisodes de la série télévisée “Harry Potter”, et à la lecture des premières critiques, la nouvelle adaptation des aventures du jeune sorcier ne semble pas faire l’unanimité.",
+    "categories": [
+      "Télévision"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "“Harry Potter”, sur HBO : le dilemme moral des fans de la franchise",
+    "lien": "https://www.courrierinternational.com/article/serie-harry-potter-sur-hbo-le-dilemme-moral-des-fans-de-la-franchise_296917",
+    "date": "2026-12-26",
+    "resume": "La nouvelle série “Harry Potter” a débarqué sur HBO ce 25 décembre. De nombreux fans se demandent si la regarder est éthique, alors que l’autrice J.K. Rowling, qui participe à la production, est ouvertement transphobe. La presse anglophone tente de répondre à ce dilemme moral.",
+    "categories": [
+      "Série"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Le sommeil est-il meilleur quand il est partagé ?",
+    "lien": "https://www.courrierinternational.com/article/science-le-sommeil-est-il-meilleur-quand-il-est-partage_295650",
+    "date": "2026-12-26",
+    "resume": "Si l’on a tendance à associer sommeil et intimité, certains chercheurs battent en brèche ce modèle pour s’intéresser à ce qui se produit dans le cerveau de personnes dormant à proximité, explique le magazine “New Scientist”. De nouvelles techniques d’observation permettent ainsi d’attribuer des vertus insoupçonnées au sommeil à plusieurs.",
+    "categories": [
+      "Science"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Les conseils de la science pour optimiser les bienfaits des vacances",
+    "lien": "https://www.courrierinternational.com/article/psychologie-les-conseils-de-la-science-pour-optimiser-les-bienfaits-des-vacances_256051_2",
+    "date": "2026-12-26",
+    "resume": "Frustré de voir se dissiper l’état de bien-être dû à ses congés quelques jours seulement après le retour au bureau, ce journaliste de “New Scientist” a décidé de mettre en pratique les conseils de la science pour se sentir durablement reposé et optimiste.",
+    "categories": [
+      "Psychologie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Ukraine, Chypre du Nord, Pérou et États-Unis : les informations de la nuit",
+    "lien": "https://www.courrierinternational.com/article/pendant-que-vous-dormiez-ukraine-chypre-du-nord-perou-et-etats-unis-les-informations-de-la-nuit_297994",
+    "date": "2026-12-26",
+    "resume": "Les principales actualités de ces dernières heures vues par la presse internationale.",
+    "categories": [
+      "Pendant que vous dormiez"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Ces médias qui nous poussent à sortir de notre bulle",
+    "lien": "https://www.courrierinternational.com/article/lien-social-ces-medias-qui-nous-poussent-a-sortir-de-notre-bulle_292440",
+    "date": "2026-12-26",
+    "resume": "En ces temps d’extrême polarisation, plusieurs médias étrangers ont créé des rendez-vous ou rubriques pour faciliter le dialogue entre des personnes qui ne sont pas d’accord entre elles. Une idée à reprendre ?",
+    "categories": [
+      "Lien social"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "La revanche du pandoro, resté trop longtemps à l’ombre du panettone",
+    "lien": "https://www.courrierinternational.com/article/le-courrier-des-recettes-la-revanche-du-pandoro-reste-trop-longtemps-a-l-ombre-du-panettone_295431",
+    "date": "2026-12-26",
+    "resume": "Cantonné au rang de “cousin simplifié” du panettone en Italie, le pandoro profite d’un regain d’intérêt de la part des pâtissiers italiens, qui louent désormais sa complexité gustative et technique. De quoi faire concurrence à son rival garni de fruits confits sur les tables de fin d’année ?",
+    "categories": [
+      "Le Courrier des recettes"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "La ponctualité est l’un de mes pires défauts",
+    "lien": "https://www.courrierinternational.com/article/la-pilule-philosophique-la-ponctualite-est-l-un-de-mes-pires-defauts_269646_1",
+    "date": "2026-12-26",
+    "resume": "Coincé dans la salle d’attente du dentiste, l’auteur Juan Tallón décrypte, pour “El Periódico de Catalunya”, la colère noire que lui inspirent les retardataires. Chaque semaine, “Courrier international” vous propose un billet qui soulève des interrogations sur notre condition moderne en s’appuyant sur des œuvres littéraires, scientifiques et, bien sûr, philosophiques.",
+    "categories": [
+      "La Pilule philosophique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Un engin volant abattu le 23 décembre en Finlande était “très probablement” un missile russe",
+    "lien": "https://www.courrierinternational.com/article/geopolitique-un-engin-volant-abattu-le-23-decembre-en-finlande-etait-tres-probablement-un-missile-russe_297993",
+    "date": "2026-12-26",
+    "resume": "Le président finlandais Alexander Stubb a annoncé vendredi que l’engin volant abattu dans le ciel du pays le 23 décembre était “très probablement” un missile russe chargé d’explosifs. Helsinki, qui écarte pour l’heure un acte hostile délibéré, soupçonne Moscou d’avoir une nouvelle fois violé son espace aérien le jour de Noël.",
+    "categories": [
+      "Géopolitique"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "En Ouganda, les dérives des hôpitaux privés soutenus par l’Europe",
+    "lien": "https://www.courrierinternational.com/article/enquete-en-ouganda-les-derives-des-hopitaux-prives-soutenus-par-l-europe_293360",
+    "date": "2026-12-26",
+    "resume": "Abreuvées de millions de dollars, des cliniques prétendument de pointe promettent d’améliorer l’accès aux soins en Afrique. Mais, derrière la vitrine de l’aide au développement international, la réalité est tout autre. “The Continent” a enquêté sur les familles ougandaises ruinées par des factures astronomiques et sur les soignants épuisés par des méthodes de gestion comptable.",
+    "categories": [
+      "Enquête"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Au Paraguay, vers l’évacuation totale de la ville d’Alberdi, cernée par les inondations",
+    "lien": "https://www.courrierinternational.com/article/el-nino-au-paraguay-vers-l-evacuation-totale-de-la-ville-d-alberdi-cernee-par-les-inondations_298125",
+    "date": "2026-12-26",
+    "resume": "Le Paraguay fait partie des pays d’Amérique du Sud frappés de plein fouet par le phénomène El Niño ces derniers mois, et a subi des intempéries meurtrières. Ce samedi 26 décembre, les autorités ont ordonné l’évacuation d’Alberdi, ville d’environ 7 000 habitants située dans le sud-ouest du pays, face à l’Argentine, pour éviter qu’ils ne se retrouvent pris au piège.",
+    "categories": [
+      "El Niño"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Les États-Unis veulent-ils voler le brie français et le parmesan italien ?",
+    "lien": "https://www.courrierinternational.com/article/commerce-les-etats-unis-veulent-ils-voler-le-brie-francais-et-le-parmesan-italien_298092",
+    "date": "2026-12-26",
+    "resume": "Le président Donald Trump a promulgué, la veille de Noël, le “Farm Bill”, une nouvelle loi agricole qui défend l’utilisation par les producteurs américains de dizaines de dénominations de produits alimentaires, notamment de fromages, bénéficiant d’appellations d’origine protégée européennes. De quoi inquiéter les producteurs du Vieux Continent.",
+    "categories": [
+      "Commerce"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Avez-vous bien suivi l’actualité sur “Courrier international” en 2026 ?",
+    "lien": "https://www.courrierinternational.com/article/carto-quiz-avez-vous-bien-suivi-l-actualite-sur-courrier-international-en-2026_296170",
+    "date": "2026-12-26",
+    "resume": "Dans quel pays les riches entrepreneurs de la tech iront-ils se réfugier en prévision de l’apocalypse ? Où les immigrés cubains s’installent-ils de plus en plus ? Où a eu lieu la plus haute biennale d’art contemporain du monde ? Répondez à ces 16 questions pour tester vos connaissances sur les grands et petits événements de l’année. Cette carte, concoctée en partenariat avec la revue “L’Éléphant”, est à retrouver dans notre nouveau hors-série, “Les Plus Beaux Récits de 2026”.",
+    "categories": [
+      "Carto quiz"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Courrier international",
+    "titre": "Ma quête du graal en Islande : à la recherche du “seul et unique skyr”",
+    "lien": "https://www.courrierinternational.com/article/alimentation-ma-quete-du-graal-en-islande-a-la-recherche-du-seul-et-unique-skyr_295421",
+    "date": "2026-12-26",
+    "resume": "Associé à l’Islande, dont il est originaire, le skyr de nos supermarchés n’a pas grand-chose à voir avec la préparation élaborée traditionnellement sur l’île nordique depuis des siècles, raconte “Slate”. Le produit est certes plus savoureux et facile à déguster, souligne le magazine américain, mais l’image d’authenticité qui lui est accolée ressemble surtout à un joli coup marketing.",
+    "categories": [
+      "Alimentation"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Hôtels élégants, restaurants gastronomiques, boutiques de luxe… Comment Berlin est devenue chic",
+    "lien": "https://www.challenges.fr/lifestyle/hotels-elegants-restaurants-gastronomiques-boutiques-de-luxe-comment-berlin-est-devenue-chic_647796",
+    "date": "2026-12-26",
+    "resume": "Longtemps fière de son image bohème, la capitale allemande s’est transformée en une métropole haut de gamme. Où d’anciens ateliers et entrepôts reconvertis accueillent désormais marques premium, hôtels de prestige et adresses exclusives.",
+    "categories": [
+      "Lifestyle"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« C’était un rêve de mon père » : au musée des Arts forains, 30 ans d’enchantements à (re)découvrir pour petits et grands",
+    "lien": "https://www.challenges.fr/lifestyle/cetait-un-reve-de-mon-pere-au-musee-des-arts-forains-30-ans-denchantements-a-re-decouvrir-pour-petits-et-grands_647794",
+    "date": "2026-12-26",
+    "resume": "À Paris, pour leurs 30 ans, les Pavillons de Bercy - musée des Arts forains, nés de l’imagination de Jean-Paul Favand, ont vu grand. Un patrimoine unique à découvrir dans le cadre du Festival du Merveilleux jusqu’au 3 janvier.",
+    "categories": [
+      "Lifestyle"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Des prix inférieurs de 90 % à 95 % : en Chine, le boom des diamants de synthèse secoue l’industrie mondiale des pierres naturelles",
+    "lien": "https://www.challenges.fr/entreprise/des-prix-inferieurs-de-90-a-95-en-chine-le-boom-des-diamants-de-synthese-secoue-lindustrie-mondiale-des-pierres-naturelles_647793",
+    "date": "2026-12-26",
+    "resume": "La Chine bouleverse l’industrie mondiale du diamant sur tous les fronts, en produisant d’immenses quantités de pierres synthétiques bon marché, tandis que les acheteurs chinois se détournent des diamants naturels, étranglant les producteurs et sapant un marché du luxe fondé sur la rareté.",
+    "categories": [
+      "Entreprise"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "« Le théâtre est une rencontre avec l’essentiel de ce que je suis » : la passion intacte de Sophie Lacoste-Dournel, PDG de Fusalp",
+    "lien": "https://www.challenges.fr/entreprise/commerce-et-distribution/le-theatre-est-une-rencontre-avec-lessentiel-de-ce-que-je-suis-la-passion-intacte-de-sophie-lacoste-dournel-pdg-de-fusalp_647707",
+    "date": "2026-12-26",
+    "resume": "Notre série « Les exutoires des patrons » explore les passions qui permettent aux dirigeants de décrocher. Comédienne avant de devenir entrepreneuse, Sophie Lacoste-Dournel, PDG de Fusalp, trouve toujours dans le théâtre une précieuse bouffée d’oxygène.",
+    "categories": [
+      "Commerce et Distribution"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Un monde sans travail « où il ne se passe jamais rien » : si l’IA supprime tous les emplois, que feront les gens de leurs journées ?",
+    "lien": "https://www.challenges.fr/economie/un-monde-sans-travail-ou-il-ne-se-passe-jamais-rien-si-lia-supprime-tous-les-emplois-que-feront-les-gens-de-leurs-journees_647795",
+    "date": "2026-12-26",
+    "resume": "La question de l’allocation du temps libre humain en cas d’abolition du travail existe depuis longtemps. Mais aujourd’hui, la menace sur l’emploi que fait peser l’IA pousse à s’interroger sur ce à quoi ressemblerait un monde sans travail. The Economist s’est penché sur le cas de millions de personnes qui travaillent déjà alors qu’elles n’y sont pas obligées.",
+    "categories": [
+      "Économie"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Cette coréenne séduit ou rebute au premier regard : que vaut vraiment la Hyundai Ioniq 3, cette petite électrique à l’autonomie record ?",
+    "lien": "https://www.challenges.fr/automobile/essais/cette-coreenne-seduit-ou-rebute-au-premier-regard-que-vaut-vraiment-la-hyundai-ioniq-3-cette-petite-electrique-a-lautonomie-record_647737",
+    "date": "2026-12-26",
+    "resume": "ESSAI – Avec son look spectaculaire et son autonomie au top, la Hyundai Ioniq 3 bouscule la catégorie des petites électriques, emmenée par la Volkswagen ID. Polo. Le constructeur coréen n’a pas perdu la main dans la conception de ses modèles à batterie.",
+    "categories": [
+      "Essais"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Private equity : le non-coté veut conquérir les épargnants, mais sa démocratisation ne se fera pas à n’importe quelles conditions",
+    "lien": "https://www.challenges.fr/argent-et-placements/private-equity-le-non-cote-veut-conquerir-les-epargnants-mais-sa-democratisation-ne-se-fera-pas-a-nimporte-quelles-conditions_647378",
+    "date": "2026-12-26",
+    "resume": "L’ouverture du non-coté aux particuliers entre dans une phase décisive, avec un bon terrain réglementaire. Mais pour leur faire adopter sur la durée ces actifs, les conseillers en gestion doivent se montrer pédagogues.",
+    "categories": [
+      "Argent et Placements"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Challenges",
+    "titre": "Épargne : jusqu’à 5,5 % d’intérêts bruts, ces super livrets et comptes à terme qui font mieux que le livret A et offrent des plafonds bien plus élevés",
+    "lien": "https://www.challenges.fr/argent-et-placements/epargne-jusqua-55-dinterets-bruts-ces-super-livrets-et-comptes-a-terme-qui-font-mieux-que-le-livret-a-et-offrent-des-plafonds-bien-plus-eleves_647705",
+    "date": "2026-12-26",
+    "resume": "PLACEMENTS SANS RISQUE (3/10) - Certains super livrets et comptes à terme offrent des rendements nets supérieurs à celui du livret A, avec des plafonds bien plus élevés. Tour d’horizon des meilleures offres.",
+    "categories": [
+      "Argent et Placements"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "Kara Kennedy, (JPMorgan) : «Les stablecoins ne sont pas optimaux pour un usage institutionnel de gros»",
+    "lien": "https://www.agefi.fr/news/tech-finance/kara-kennedy-jpmorgan-les-stablecoins-ne-sont-pas-optimaux-pour-un-usage-institutionnel-de-gros",
+    "date": "2026-12-26",
+    "resume": "À la tête de Kinexys (l'unité blockchain de JPMorgan) depuis avril 2026, Kara Kennedy livre à L'Agefi sa vision de la finance on-chain , des stablecoins et des dépôts tokenisés.",
+    "categories": [
+      "Tech & Finance"
+    ]
+  },
+  {
+    "categorie": "finance",
+    "source": "L'Agefi",
+    "titre": "La récession atteint la plupart des pays du Moyen-Orient",
+    "lien": "https://www.agefi.fr/news/economie-marches/la-recession-atteint-la-plupart-des-pays-du-moyen-orient",
+    "date": "2026-12-26",
+    "resume": "La crise d'Ormuz a frappé de plein fouet les économies de la région, conduisant la plupart à la récession. Mais les pays ont su faire preuve de résilience et trouver des moyens de reprendre leurs exportations. De quoi préparer le rebond en 2027.",
+    "categories": [
+      "Economie & Marchés"
+    ]
+  },
+  {
+    "categorie": "news",
+    "source": "Pour la Science",
     "titre": "Les vaisseaux sanguins du cerveau ne font pas que l’alimenter : ils influent sur le câblage des neurones",
     "lien": "https://www.pourlascience.fr/sd/neurosciences/les-vaisseaux-sanguins-du-cerveau-ne-font-pas-que-l-alimenter-ils-influent-sur-le-cablage-des-neurones-29837.php",
     "date": "2026-12-25",
@@ -18126,451 +18657,6 @@
     "resume": "Chaque fin de semaine, une image qui a fait l’actualité ou retenu notre attention. Le 7 décembre, la Nasa a dévoilé plusieurs images impressionnantes prises par son nouveau télescope qui, après trois mois de voyage, s’est placé sur son orbite opérationnelle.",
     "categories": [
       "Air & Cosmos Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Pour la Science",
-    "titre": "Nuages",
-    "lien": "https://www.pourlascience.fr/sr/livres/nuages-29882.php",
-    "date": "2026-12-12",
-    "resume": "Edward Graham",
-    "categories": [
-      "Les livres du mois"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Wall Street : les banques s'effondrent, alors que le système fait tout pour éviter",
-    "lien": "https://www.lerevenu.com/reussir-bourse/points-marches/wall-street-les-banques-s-effondrent-alors-que-le-systeme-fait-tout-pour-eviter",
-    "date": "2026-12-12",
-    "resume": "Les banques américaines viennent de remporter une victoire réglementaire historique. Washington réduit leurs exigences de fonds propres, tandis que la Réserve fédérale relève ses taux d'intérêt. Deux décisions…",
-    "categories": [
-      "Réussir en Bourse",
-      "Points Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Bourse de Paris : la BCE et les indicateurs économiques au cœur de la semaine",
-    "lien": "https://www.lerevenu.com/reussir-bourse/points-marches/bourse-de-paris-la-bce-et-les-indicateurs-economiques-au-c-ur-de-la-semaine",
-    "date": "2026-12-12",
-    "resume": "Décision de la BCE, indices PMI en Europe et statistiques américaines : plusieurs rendez-vous pourraient orienter le CAC 40 cette semaine, à l'approche de la fin de l'année.",
-    "categories": [
-      "Réussir en Bourse",
-      "Points Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "CAC 40 : la revanche du rouge à lèvres sur le sac à main",
-    "lien": "https://www.lerevenu.com/reussir-bourse/cac-40-la-revanche-du-rouge-a-levres-sur-le-sac-a-main",
-    "date": "2026-12-12",
-    "resume": "Le luxe français traverse une année noire en Bourse. La semaine du 7 au 11 décembre n'a fait qu'accentuer la chute de LVMH, Hermès et Kering, tandis que L'Oréal résiste à la correction des marchés. Les analyste…",
-    "categories": [
-      "Réussir en Bourse"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Bourse : quand la Fed les détruit toutes, Paris résiste",
-    "lien": "https://www.lerevenu.com/reussir-bourse/bourse-quand-la-fed-les-detruit-toutes-paris-resiste",
-    "date": "2026-12-12",
-    "resume": "La Réserve fédérale américaine a fait vaciller les marchés mondiaux en relevant ses taux et en préparant les investisseurs à de nouvelles hausses en 2027. Wall Street accuse de lourdes pertes, les petites capit…",
-    "categories": [
-      "Réussir en Bourse"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Immobilier à Saint-André-de-Cubzac : que vaut le marché en décembre 2026 ?",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-a-saint-andre-de-cubzac-que-vaut-le-marche-en-decembre-2026",
-    "date": "2026-12-12",
-    "resume": "Située au nord de Bordeaux, Saint-André-de-Cubzac bénéficie d’un positionnement attractif pour les ménages recherchant un logement en Gironde. Son marché immobilier offre une alternative aux prix élevés de la m…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Immobilier à Gardanne : quels prix et quelles perspectives en décembre 2026 ?",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-a-gardanne-quels-prix-et-quelles-perspectives-en-decembre-2026",
-    "date": "2026-12-12",
-    "resume": "Située entre Aix-en-Provence et Marseille, Gardanne bénéficie d’un emplacement stratégique au cœur des Bouches-du-Rhône. Son marché immobilier constitue une alternative pour les ménages confrontés aux prix élev…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "Le Revenu",
-    "titre": "Immobilier à Billère : quels prix et quelles perspectives pour les acheteurs ?",
-    "lien": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-a-billere-quels-prix-et-quelles-perspectives-pour-les-acheteurs",
-    "date": "2026-12-12",
-    "resume": "Le marché immobilier de Billère, dans les Pyrénées-Atlantiques, bénéficie de sa proximité immédiate avec Pau. Cette commune offre une alternative aux acquéreurs souhaitant concilier accessibilité financière et…",
-    "categories": [
-      "Investir dans l'immobilier",
-      "Prix et tendances"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "À l'Olympique Lyonnais, Bruno Genesio, prophète loin de chez lui",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/sports/51982322397923/a-lolympique-lyonnais-bruno-genesio-prophete-loin-de-chez-lui",
-    "date": "2026-12-12",
-    "resume": "L’entraîneur lyonnais de l’OM, en visite dimanche 13 décembre au Groupama Stadium, laisse une bonne image partout où il passe. Dans sa ville, il a été mal-aimé.",
-    "categories": [
-      "La Tribune Dimanche Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "SONDAGE. David Lisnard en position d'être qualifié au second tour face à Marine Le Pen",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/61239072637367/sondage-david-lisnard-en-position-detre-qualifie-au-second-tour-face-a-marine-le-pen",
-    "date": "2026-12-12",
-    "resume": "Selon l’étude Elabe pour « La Tribune Dimanche » et BFMTV, le maire de Cannes pourrait disputer à Jean-Luc Mélenchon une qualification au second tour face à Marine Le Pen.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "« Lorsqu’il y aura des choses à dire, je les dirai » : Tondelier, vers un mariage de raison avec Mélenchon",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/44226789406356/lorsqu-il-y-aura-des-choses-a-dire-je-les-dirai-tondelier-le-mariage-de-raison-avec-melenchon",
-    "date": "2026-12-12",
-    "resume": "Malgré les doutes, et sauf grosse surprise, les militants Verts devraient voter en faveur d’une alliance derrière Jean-Luc Mélenchon.",
-    "categories": [
-      "La Tribune Dimanche Premium"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "La Tribune",
-    "titre": "Gérard Filoche, ancienne figure du Parti socialiste, est mort à l'âge de 80 ans",
-    "lien": "https://www.latribune.fr/article/la-tribune-dimanche/politique/17591292602989/gerard-filoche-ancienne-figure-du-parti-socialiste-est-mort-a-lage-de-80-ans",
-    "date": "2026-12-12",
-    "resume": "La figure de l'aile gauche du PS est décédée ce samedi 12 décembre d'un « arrêt cardiaque », a annoncé sa famille dans un communiqué.",
-    "categories": [
-      "La Tribune Dimanche"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Prêts à tout pour rencontrer leur “audio twin” Spotify",
-    "lien": "https://www.courrierinternational.com/stories/musique-prets-a-tout-pour-rencontrer-leur-audio-twin-spotify_294460",
-    "date": "2026-12-12",
-    "resume": "Chaque année, des centaines de millions d’utilisateurs de Spotify reçoivent un portrait fondé sur leurs habitudes d’écoute des douze derniers mois. Entre autres choses : leurs artistes préférés et leurs genres de prédilection. Cette année, la plateforme a ajouté une petite nouveauté : elle vous a dégoté un “jumeau musical”, mais ne donne que son signe astro, son âge et son pays de résidence. Beaucoup se sont mis en quête de leur alter audio.",
-    "categories": [
-      "Musique"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "En Chine, le succès d’un spectacle prisé des femmes à l’origine d’un nouvel essor du divertissement",
-    "lien": "https://www.courrierinternational.com/article/societe-en-chine-le-succes-d-un-spectacle-prise-des-femmes-a-l-origine-d-un-nouvel-essor-du-divertissement_294909",
-    "date": "2026-12-12",
-    "resume": "Dans un secteur du spectacle en pleine mutation en Chine, une troupe de danse entièrement masculine a réussi à séduire un public majoritairement féminin. Les médias chinois évoquent une “économie du charme masculin”, s’adressant au “regard féminin”. Mais sous le feu des critiques des médias officiels, ce phénomène peut-il durer ?",
-    "categories": [
-      "Société"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Décrocher de l’actualité pour préserver sa santé mentale : est-ce grave ?",
-    "lien": "https://www.courrierinternational.com/article/reflexion-decrocher-de-l-actualite-pour-preserver-sa-sante-mentale-est-ce-grave_290646",
-    "date": "2026-12-12",
-    "resume": "En 2026, 72 % des personnes interrogées par l’Institut Reuters reconnaissaient qu’il leur arrivait d’éviter volontairement de s’informer, au nom de leur santé mentale. Quelles sont les conséquences d’une telle déconnexion ? se demande la journaliste Lilly Schröder, sur le site du titre de gauche allemand “Die Tageszeitung”.",
-    "categories": [
-      "Réflexion"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Le gouvernement belge de Bart De Wever tombe, faute d’accord sur le budget",
-    "lien": "https://www.courrierinternational.com/article/politique-le-gouvernement-belge-de-bart-de-wever-tombe-faute-d-accord-sur-le-budget_295056",
-    "date": "2026-12-12",
-    "resume": "Le Premier ministre belge s’est rendu chez le roi ce 12 décembre pour présenter sa démission. Au bout de trois mois de tractations, il conclut à un échec : son gouvernement de coalition n’est pas parvenu à s’accorder sur un budget.",
-    "categories": [
-      "Politique"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Raye, “faiseuse du tube de l’année”, en route vers les Grammys",
-    "lien": "https://www.courrierinternational.com/article/musique-raye-faiseuse-du-tube-de-l-annee-en-route-vers-les-grammys_294123",
-    "date": "2026-12-12",
-    "resume": "Avec le tube planétaire “Where Is My Husband!”, la Britannique Raye clôt une année 2026 extrêmement faste. La presse internationale salue la performance mais se questionne : cela suffira-t-il pour repartir avec un Grammy ?",
-    "categories": [
-      "Musique"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Aux États-Unis, des écrivains cèdent aux sirènes du mannequinat",
-    "lien": "https://www.courrierinternational.com/article/litterature-aux-etats-unis-des-ecrivains-cedent-aux-sirenes-du-mannequinat_288426",
-    "date": "2026-12-12",
-    "resume": "Historiquement pas vraiment “fashion”, les auteurs américains (et surtout les autrices) sont de plus en plus dragués par le monde de la mode et de la publicité. Est-ce vraiment gagnant-gagnant ? “The New York Times” a demandé aux concernés.",
-    "categories": [
-      "Littérature"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Explosions en Serbie : le bilan monte à 11 morts et plus de 1 600 blessés",
-    "lien": "https://www.courrierinternational.com/article/catastrophe-en-serbie-des-deflagrations-dans-une-usine-d-explosifs-font-plus-de-700-blesses_294990",
-    "date": "2026-12-12",
-    "resume": "Onze personnes sont mortes et plus de 1 600 ont été blessées samedi 12 décembre après une série de déflagrations d’une usine d’explosifs située la ville de Barič, au sud-ouest de la capitale Belgrade. Les détonations ont été si puissantes qu’elles ont provoqué une activité sismique d’une magnitude de 2,8.",
-    "categories": [
-      "Catastrophe"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Au Soudan, des archéologues exhument une église “plus grande que la Maison-Blanche”",
-    "lien": "https://www.courrierinternational.com/article/archeologie-au-soudan-des-archeologues-exhument-une-eglise-plus-grande-que-la-maison-blanche_295023",
-    "date": "2026-12-12",
-    "resume": "Une équipe d’archéologues soudano-polonaise a mis un jour des pans d’une immense église, cœur de capitale de l’ancien royaume nubien de Makurie. Une découverte qui rappelle la richesse de l’héritage chrétien du Soudan, aujourd’hui déchiré par une sanglante guerre civile.",
-    "categories": [
-      "Christianisme"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Courrier international",
-    "titre": "Les femmes sont lasses d’être les “psys non rémunérées” de leurs compagnons",
-    "lien": "https://www.courrierinternational.com/article/amour-les-femmes-sont-lasses-d-etre-les-psys-non-remunerees-de-leurs-compagnons_293351",
-    "date": "2026-12-12",
-    "resume": "De plus en plus de femmes ayant fait l’expérience du couple hétérosexuel se questionnent sur la charge émotionnelle que leur partenaire fait peser sur elles. À savoir, être celle qui maintient la relation en bonne santé et trouve des solutions lors des conflits. Dans la presse étrangère, plusieurs d’entre elles se demandent si le jeu en vaut vraiment la chandelle.",
-    "categories": [
-      "Amour"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Introspection et leadership pour dirigeants | EICH Conseil",
-    "lien": "https://www.challenges.fr/partenaires/introspection-et-leadership-pour-dirigeants-eich-conseil_647317",
-    "date": "2026-12-12",
-    "resume": "À travers la grille d'analyse des schémas de personnalité et le levier corporel du Breathwork, Jean-François Eich accompagne cadres et dirigeants vers une meilleure régulation de leurs mécanismes de défense.",
-    "categories": [
-      "Partenaires"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Une solution viable pour éviter un shutdown » : le Congrès américain adopte un budget et évite la paralysie avant Noël",
-    "lien": "https://www.challenges.fr/monde/une-solution-viable-pour-eviter-un-shutdown-le-congres-americain-adopte-un-budget-et-evite-la-paralysie-budgetaire-avant-noel_647557",
-    "date": "2026-12-12",
-    "resume": "Les États-Unis ont évité de justesse vendredi 11 décembre une paralysie de l’État fédéral avant Noël grâce à l’adoption au Sénat d’un texte budgétaire, à quelques heures seulement de l’échéance de minuit.",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Il y a une véritable volonté d’avancer » : de Renault à CMA CGM, pourquoi les entreprises françaises avancent à tâtons dans la Syrie de l’après-Assad",
-    "lien": "https://www.challenges.fr/monde/il-y-a-une-veritable-volonte-davancer-de-renault-a-cma-cgm-pourquoi-les-entreprises-francaises-avancent-a-tatons-dans-la-syrie-de-lapres-assad_647464",
-    "date": "2026-12-12",
-    "resume": "Deux ans après la chute du régime Assad, les projets de coopération se multiplient entre Damas et Paris. Mais les contraintes financières et l’opacité des autorités ralentissent les ambitions.",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "En Belgique, « l’échec des négociations budgétaires » entraîne la chute du gouvernement et la démission du nationaliste Bart De Wever",
-    "lien": "https://www.challenges.fr/monde/en-belgique-lechec-des-negociations-budgetaires-entraine-la-chute-du-gouvernement-et-la-demission-du-nationaliste-bart-de-wever_647559",
-    "date": "2026-12-12",
-    "resume": "La Belgique se retrouve avec un gouvernement démissionnaire. Le Premier ministre Bart De Wever a jeté l’éponge samedi 12 décembre après plusieurs mois de négociations budgétaires infructueuses au sein de sa coalition. Sa démission a été acceptée par le roi.",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« C’est un cercle vicieux » : la Russie répond au dépérissement de son économie « sous le poids de l’effort de guerre » par une répression accrue",
-    "lien": "https://www.challenges.fr/monde/cest-un-cercle-vicieux-la-russie-repond-au-deperissement-de-son-economie-sous-le-poids-de-leffort-de-guerre-par-une-repression-accrue_647558",
-    "date": "2026-12-12",
-    "resume": "Alors que la machine de guerre asphyxie l’économie civile et fragilise le quotidien des Russes, le Kremlin répond au malaise grandissant de la population par une vague de répression inédite. Entre pénuries, inflation et peur généralisée, la société s’enferme dans un redoutable engrenage autoritaire. De quoi affirmer que « les signes d’une crise en devenir sont évidents ».",
-    "categories": [
-      "Monde"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« J’avais besoin de toucher à tout » : comment les écoles de commerce se convertissent au sur-mesure pour séduire les étudiants",
-    "lien": "https://www.challenges.fr/grandes-ecoles/javais-besoin-de-toucher-a-tout-comment-les-ecoles-de-commerce-se-convertissent-au-sur-mesure-pour-seduire-les-etudiants_647469",
-    "date": "2026-12-12",
-    "resume": "Classement 2027 des écoles de commerce. Pour séduire des candidats toujours plus exigeants et remplir leurs bancs, nombre d’établissements multiplient les cursus sur mesure. Sans lâcher le tronc commun qu’imposent les standards français et internationaux.",
-    "categories": [
-      "Grandes Ecoles"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Pourquoi finalement il n’y aura pas de grève des pilotes Air France à Noël",
-    "lien": "https://www.challenges.fr/entreprise/pourquoi-finalement-il-ny-aura-pas-de-greve-des-pilotes-air-france-a-noel_647561",
-    "date": "2026-12-12",
-    "resume": "Les vacances de Noël échappent à la menace d’une grève chez Air France. Après l’adoption d’un amendement budgétaire préservant la fiscalité des indemnités de fin de carrière, les syndicats de pilotes ont annoncé la levée de leur préavis de grève.",
-    "categories": [
-      "Entreprise"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "« Je n’ai jamais levé un euro » : à 23 ans, cet étudiant des Mines Alès a trouvé un moyen inattendu de financer sa future start-up",
-    "lien": "https://www.challenges.fr/entreprise/je-nai-jamais-leve-un-euro-a-23-ans-cet-etudiant-des-mines-ales-a-trouve-un-moyen-inattendu-de-financer-sa-future-start-up_647538",
-    "date": "2026-12-12",
-    "resume": "À 23 ans, Simon Bediou, étudiant à IMT Mines Alès, a déjà remporté neuf prix avec son projet d’entreprise. Ces concours lui ont rapporté jusqu’à 7 000 euros. Il vise maintenant une commercialisation dès la sortie de l’école, en septembre 2027.",
-    "categories": [
-      "Entreprise"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Face à Nike, Hoka et Asics, cet entrepreneur français veut se faire une place sur le marché très convoité des chaussures de running avec Næts",
-    "lien": "https://www.challenges.fr/entreprise/commerce-et-distribution/face-a-nike-hoka-et-asics-cet-entrepreneur-francais-veut-se-faire-une-place-sur-le-marche-tres-convoite-des-chaussures-de-running-avec-naets_647441",
-    "date": "2026-12-12",
-    "resume": "Né le 31 juillet 1970, Jean-Brice Garella, qui a dirigé pendant 35 ans un groupe textile, lance Næts, sa marque de chaussures de running. Entrepreneur, il est aussi trésorier de la Fondation Vasarely, écrivain et membre de l’Académie des sciences, lettres et arts de Marseille.",
-    "categories": [
-      "Commerce et Distribution"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Ce que l’on sait des cyberattaques sur trois ministères",
-    "lien": "https://www.challenges.fr/economie/ce-que-lon-sait-de-la-nouvelle-cyberattaque-a-bercy-a-la-direction-generale-du-tresor_647560",
-    "date": "2026-12-12",
-    "resume": "Santé, Travail, Économie : trois ministères ont été visés ces derniers jours par des cyberattaques. Si les services essentiels restent opérationnels et qu'aucun vol de données n'est confirmé à ce stade, ces incidents ravivent les inquiétudes sur la sécurité informatique de l'État.",
-    "categories": [
-      "Économie"
-    ]
-  },
-  {
-    "categorie": "news",
-    "source": "Challenges",
-    "titre": "Autonomie généreuse mais batterie qui peine à la charge : le DS Numéro 7, une exception française",
-    "lien": "https://www.challenges.fr/automobile/essais/autonomie-genereuse-mais-batterie-qui-peine-a-la-charge-le-ds-numero-7-une-exception-francaise_647487",
-    "date": "2026-12-12",
-    "resume": "ESSAI - Le DS Numéro 7 a pour lourde tâche de succéder au best-seller de la marque premium de Stellantis. En version électrique, ce SUV combine originalité et agrément de conduite avec bien plus de cohérence que le DS Numéro 8. Mais la batterie française ACC peine encore lors des ravitaillements.",
-    "categories": [
-      "Essais"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "Tesla joue gros en Europe sur sa technologie de conduite assistée",
-    "lien": "https://www.agefi.fr/news/entreprises/tesla-joue-gros-en-europe-sur-sa-technologie-de-conduite-assistee",
-    "date": "2026-12-12",
-    "resume": "Les 27 pays de l’UE devront approuver le 15 décembre à une majorité qualifiée le déploiement du logiciel conçu par le constructeur américain.",
-    "categories": [
-      "Entreprises"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "L’AMF veut sanctionner des manquements d’initiés lors du rachat d’Akka par Adecco",
-    "lien": "https://www.agefi.fr/news/entreprises/lamf-veut-sanctionner-des-manquements-dinities-lors-du-rachat-dakka-par-adecco",
-    "date": "2026-12-12",
-    "resume": "Le Collège réclame un total de près de 2,5 millions d’euros d’amende à l’encontre d’une personne morale et de dix personnes physiques. Le rapporteur de la Commission des sanctions propose de mettre hors de cause deux personnes.",
-    "categories": [
-      "Entreprises"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "Les recettes fiscales sont au plus haut niveau dans les pays de l’OCDE",
-    "lien": "https://www.agefi.fr/news/economie-marches/les-recettes-fiscales-sont-au-plus-haut-niveau-dans-les-pays-de-locde",
-    "date": "2026-12-12",
-    "resume": "Les rentrées fiscales atteignent en moyenne 34,2% du PIB de l’OCDE en 2025. La partie provenant des cotisations de sécurité sociale et de l’impôt sur le revenu a augmenté dans une majorité de pays, tandis que celle issue de l’impôt sur les bénéfices des sociétés a baissé dans 21 pays.",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "«Le yen est moins vulnérable que par le passé face au resserrement monétaire américain»",
-    "lien": "https://www.agefi.fr/news/economie-marches/le-yen-est-moins-vulnerable-que-par-le-passe-face-au-resserrement-monetaire-americain",
-    "date": "2026-12-12",
-    "resume": "Nicolas Forest, directeur des investissements de Candriam.",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "« La dynamique mondiale de croissance des bénéfices est puissante »",
-    "lien": "https://www.agefi.fr/news/economie-marches/la-dynamique-mondiale-de-croissance-des-benefices-est-puissante",
-    "date": "2026-12-12",
-    "resume": "Guillaume Ozon, responsable actions US chez Richelieu Invest.",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "« Face aux incertitudes sur la croissance, nous privilégions un positionnement défensif sur le marché du crédit »",
-    "lien": "https://www.agefi.fr/news/economie-marches/face-aux-incertitudes-sur-la-croissance-nous-privilegions-un-positionnement-defensif-sur-le-marche-du-credit",
-    "date": "2026-12-12",
-    "resume": "Andrew Chorlton, directeur des investissements obligataires chez M&G Investments",
-    "categories": [
-      "Economie & Marchés"
-    ]
-  },
-  {
-    "categorie": "finance",
-    "source": "L'Agefi",
-    "titre": "«La capitalisation, un levier utile» pour le financement des retraites, estime Crédit Agricole Assurances",
-    "lien": "https://www.agefi.fr/news/banque-assurance/la-capitalisation-un-levier-utile-pour-le-financement-des-retraites-estime-credit-agricole-assurances",
-    "date": "2026-12-12",
-    "resume": "Si une part de capitalisation paraît nécessaire pour financer le système des retraites français, il n’est nul besoin de faire le grand soir de la capitalisation pour autant, juge Nicolas Denis, le directeur général de Crédit Agricole Assurances. A l’occasion d’un échange avec l’association des journalistes de l’assurance, ce dernier a partagé sa position sur la question du financement des retraites.",
-    "categories": [
-      "Banque & Assurance"
-    ]
-  },
-  {
-    "categorie": "institutions",
-    "source": "Sénat|Textes",
-    "titre": "Environnement numérique responsable pour les enfants (EU Kids act) - texte N° 230",
-    "lien": "http://www.senat.fr/leg/ppr26-230.html",
-    "date": "2026-12-12",
-    "resume": "Proposition de résolution sur la proposition de règlement du Parlement européen et du Conseil relatif à un environnement numérique responsable et digne de confiance dans l'UE pour les enfants (EU KIDS ACT) - COM(2026) 681 final : texte N° 230 de Mme Catherine MORIN-DESAILLY et M. Pierre OUZOULIAS, déposé au Sénat le 3 décembre 2026",
-    "categories": [
-      "proposition de résolution"
     ]
   }
 ]
